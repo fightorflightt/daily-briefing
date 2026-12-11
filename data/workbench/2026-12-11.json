@@ -1,0 +1,2759 @@
+{
+  "date": "2026-12-11",
+  "source": "已通过本地资讯质量校验的当日文件",
+  "sourceHashes": {
+    "ai": "10dbc45c66faf1a7b5e9d3a2211cbc00b9e87f77e29b41691152c7fc2061525f",
+    "zhengce": "fc1a715552139aab01f87cefd7a27c9a98d732549df7aa5cea6d2cd3e15e33da",
+    "fupan": "0c5012103a8913f879a0fe8e6685119588e541e405634e87d848279768bcf8ff"
+  },
+  "limitations": {
+    "ai": [
+      "按既有 follow-builders 原始 feed 翻译，feed 生成时间为 2026-12-11T06:35:26.175Z；16 个 X 来源中保留 14 个可独立理解的正文，每源最多一条；Thibault 与 Peter Steinberger 的上下文不足内容未补全。",
+      "固定新增 YouTube 清单共 14 个独立频道已逐一尝试 yt-dlp，全部返回 CERTIFICATE_VERIFY_FAILED，未读取视频或字幕，不能认定没有更新；YC 与 Lightcone 共用频道去重。",
+      "feed 带一集 Latent Space 播客，但本次未完整阅读 43667 字符转录，因此未输出播客摘要；博客 feed 为零，不另行扩展 X 或博客来源。",
+      "GitHub Trending 页面和 LangBot README 已读；GitHub 公共仓库 API 请求失败，未核验版本发布和星数变化，因此不宣称今日新版本。",
+      "产品和技术卡分别使用已读、有明确日期的官方页面；未安装、运行外部项目或更改设置。"
+    ],
+    "zhengce": [
+      "按固定清单访问 68 个配置入口、66 个独立官网；官网入口读取不等于所有子栏目与动态列表均完整覆盖。只从入口可识别的日期链接继续打开；未穷尽分页、历史深层目录或全部微信公众号。",
+      "实际打开 335 个候选页面，按正文日期核对 2026-12-09 至 2026-12-11，结合过去 14 天链接和同事件去重，最终保留 202 条。访问失败或未完整读取不视为没有更新。",
+      {
+        "entryResults": [
+          {
+            "url": "https://www.gov.cn",
+            "name": "中国政府网",
+            "readAt": "2026-12-11T06:47:55.103198+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.ndrc.gov.cn",
+            "name": "国家发展和改革委员会",
+            "readAt": "2026-12-11T06:47:55.108720+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.moe.gov.cn",
+            "name": "教育部",
+            "readAt": "2026-12-11T06:47:55.111387+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.most.gov.cn",
+            "name": "科学技术部",
+            "readAt": "2026-12-11T06:47:55.111827+00:00",
+            "status": "unreadable_or_empty",
+            "error": ""
+          },
+          {
+            "url": "https://www.miit.gov.cn",
+            "name": "工业和信息化部",
+            "readAt": "2026-12-11T06:47:55.114900+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.mof.gov.cn",
+            "name": "财政部",
+            "readAt": "2026-12-11T06:47:55.118654+00:00",
+            "status": "unreadable_or_empty",
+            "error": ""
+          },
+          {
+            "url": "https://www.mohrss.gov.cn",
+            "name": "人力资源和社会保障部",
+            "readAt": "2026-12-11T06:47:55.127121+00:00",
+            "status": "unreadable_or_empty",
+            "error": ""
+          },
+          {
+            "url": "https://www.mca.gov.cn",
+            "name": "民政部",
+            "readAt": "2026-12-11T06:47:55.131920+00:00",
+            "status": "fetch_failed",
+            "error": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to www.mca.gov.cn:443 \n"
+          },
+          {
+            "url": "https://www.mnr.gov.cn",
+            "name": "自然资源部",
+            "readAt": "2026-12-11T06:47:55.146733+00:00",
+            "status": "fetch_failed",
+            "error": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to www.mnr.gov.cn:443 \n"
+          },
+          {
+            "url": "https://www.mohurd.gov.cn",
+            "name": "住房和城乡建设部",
+            "readAt": "2026-12-11T06:47:55.152640+00:00",
+            "status": "fetch_failed",
+            "error": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to www.mohurd.gov.cn:443 \n"
+          },
+          {
+            "url": "https://www.mot.gov.cn",
+            "name": "交通运输部",
+            "readAt": "2026-12-11T06:47:55.163768+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.moa.gov.cn",
+            "name": "农业农村部",
+            "readAt": "2026-12-11T06:47:55.169501+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.mofcom.gov.cn",
+            "name": "商务部",
+            "readAt": "2026-12-11T06:47:56.731496+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.mct.gov.cn",
+            "name": "文化和旅游部",
+            "readAt": "2026-12-11T06:47:56.787860+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.nhc.gov.cn",
+            "name": "国家卫生健康委员会",
+            "readAt": "2026-12-11T06:47:57.004043+00:00",
+            "status": "fetch_failed",
+            "error": "curl: (22) The requested URL returned error: 412\n"
+          },
+          {
+            "url": "https://www.audit.gov.cn",
+            "name": "审计署",
+            "readAt": "2026-12-11T06:47:57.033025+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.sasac.gov.cn",
+            "name": "国务院国有资产监督管理委员会",
+            "readAt": "2026-12-11T06:47:57.345551+00:00",
+            "status": "fetch_failed",
+            "error": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to www.sasac.gov.cn:443 \n"
+          },
+          {
+            "url": "https://www.samr.gov.cn",
+            "name": "国家市场监督管理总局",
+            "readAt": "2026-12-11T06:47:57.375580+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.stats.gov.cn",
+            "name": "国家统计局",
+            "readAt": "2026-12-11T06:47:58.594892+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.nhsa.gov.cn",
+            "name": "国家医疗保障局",
+            "readAt": "2026-12-11T06:47:58.608964+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.nda.gov.cn",
+            "name": "国家数据局",
+            "readAt": "2026-12-11T06:47:58.627534+00:00",
+            "status": "unreadable_or_empty",
+            "error": ""
+          },
+          {
+            "url": "https://www.fujian.gov.cn",
+            "name": "福建省人民政府",
+            "readAt": "2026-12-11T06:47:58.664905+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://fgw.fujian.gov.cn",
+            "name": "福建省发展和改革委员会",
+            "readAt": "2026-12-11T06:47:58.919864+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://jyt.fujian.gov.cn",
+            "name": "福建省教育厅",
+            "readAt": "2026-12-11T06:47:58.997628+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://kjt.fujian.gov.cn",
+            "name": "福建省科学技术厅",
+            "readAt": "2026-12-11T06:47:59.247623+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://gxt.fujian.gov.cn",
+            "name": "福建省工业和信息化厅",
+            "readAt": "2026-12-11T06:47:59.382420+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://czt.fujian.gov.cn",
+            "name": "福建省财政厅",
+            "readAt": "2026-12-11T06:47:59.778487+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://rst.fujian.gov.cn",
+            "name": "福建省人力资源和社会保障厅",
+            "readAt": "2026-12-11T06:47:59.854660+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://mzt.fujian.gov.cn",
+            "name": "福建省民政厅",
+            "readAt": "2026-12-11T06:48:00.234068+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://zrzyt.fujian.gov.cn",
+            "name": "福建省自然资源厅",
+            "readAt": "2026-12-11T06:48:00.661051+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://sthjt.fujian.gov.cn",
+            "name": "福建省生态环境厅",
+            "readAt": "2026-12-11T06:48:00.949692+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://zjt.fujian.gov.cn",
+            "name": "福建省住房和城乡建设厅",
+            "readAt": "2026-12-11T06:48:01.045889+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://nynct.fujian.gov.cn",
+            "name": "福建省农业农村厅",
+            "readAt": "2026-12-11T06:48:01.896741+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://swt.fujian.gov.cn",
+            "name": "福建省商务厅",
+            "readAt": "2026-12-11T06:48:02.029499+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://wlt.fujian.gov.cn",
+            "name": "福建省文化和旅游厅",
+            "readAt": "2026-12-11T06:48:02.080240+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn",
+            "name": "福建省卫生健康委员会",
+            "readAt": "2026-12-11T06:48:02.145514+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://sjt.fujian.gov.cn",
+            "name": "福建省审计厅",
+            "readAt": "2026-12-11T06:48:02.325631+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://gzw.fujian.gov.cn",
+            "name": "福建省人民政府国有资产监督管理委员会",
+            "readAt": "2026-12-11T06:48:02.438408+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://scjgj.fujian.gov.cn",
+            "name": "福建省市场监督管理局",
+            "readAt": "2026-12-11T06:48:02.670865+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://tjj.fujian.gov.cn",
+            "name": "福建省统计局",
+            "readAt": "2026-12-11T06:48:02.944504+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://ybj.fujian.gov.cn",
+            "name": "福建省医疗保障局",
+            "readAt": "2026-12-11T06:48:03.303290+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://fgw.fujian.gov.cn",
+            "name": "福建省数据管理局",
+            "readAt": "2026-12-11T06:48:03.849813+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://www.xm.gov.cn",
+            "name": "厦门市人民政府（补充）",
+            "readAt": "2026-12-11T06:48:04.332063+00:00",
+            "status": "fetch_failed",
+            "error": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to www.xm.gov.cn:443 \n"
+          },
+          {
+            "url": "https://www.quanzhou.gov.cn",
+            "name": "泉州市人民政府",
+            "readAt": "2026-12-11T06:48:04.438870+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://fgw.quanzhou.gov.cn",
+            "name": "泉州市发展和改革委员会",
+            "readAt": "2026-12-11T06:48:04.751320+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://jyj.quanzhou.gov.cn",
+            "name": "泉州市教育局",
+            "readAt": "2026-12-11T06:48:05.182315+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://kj.quanzhou.gov.cn",
+            "name": "泉州市科学技术局",
+            "readAt": "2026-12-11T06:48:05.295370+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://gxj.quanzhou.gov.cn",
+            "name": "泉州市工业和信息化局",
+            "readAt": "2026-12-11T06:48:05.499449+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://czj.quanzhou.gov.cn",
+            "name": "泉州市财政局",
+            "readAt": "2026-12-11T06:48:05.772661+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://rsj.quanzhou.gov.cn",
+            "name": "泉州市人力资源和社会保障局",
+            "readAt": "2026-12-11T06:48:06.138736+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://mzj.quanzhou.gov.cn",
+            "name": "泉州市民政局",
+            "readAt": "2026-12-11T06:48:06.838742+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://zyghj.quanzhou.gov.cn",
+            "name": "泉州市自然资源和规划局",
+            "readAt": "2026-12-11T06:48:07.120998+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://sthjj.quanzhou.gov.cn",
+            "name": "泉州市生态环境局",
+            "readAt": "2026-12-11T06:48:07.579848+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://zfjsj.quanzhou.gov.cn",
+            "name": "泉州市住房和城乡建设局",
+            "readAt": "2026-12-11T06:48:07.631387+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://jtj.quanzhou.gov.cn",
+            "name": "泉州市交通运输局",
+            "readAt": "2026-12-11T06:48:07.663150+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://slj.quanzhou.gov.cn",
+            "name": "泉州市水利局",
+            "readAt": "2026-12-11T06:48:08.578903+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://nyncj.quanzhou.gov.cn",
+            "name": "泉州市农业农村局",
+            "readAt": "2026-12-11T06:48:09.178384+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://qzbofcom.quanzhou.gov.cn",
+            "name": "泉州市商务局",
+            "readAt": "2026-12-11T06:48:09.428915+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://cbtb.quanzhou.gov.cn",
+            "name": "泉州市文化广电和旅游局",
+            "readAt": "2026-12-11T06:48:09.648393+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://health.quanzhou.gov.cn",
+            "name": "泉州市卫生健康委员会",
+            "readAt": "2026-12-11T06:48:09.668462+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://yjj.quanzhou.gov.cn",
+            "name": "泉州市应急管理局",
+            "readAt": "2026-12-11T06:48:10.227436+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://xxgk.quanzhou.gov.cn",
+            "name": "泉州市审计局",
+            "readAt": "2026-12-11T06:48:10.884170+00:00",
+            "status": "unreadable_or_empty",
+            "error": ""
+          },
+          {
+            "url": "https://gzw.quanzhou.gov.cn",
+            "name": "泉州市人民政府国有资产监督管理委员会",
+            "readAt": "2026-12-11T06:48:11.055894+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://scjgj.quanzhou.gov.cn",
+            "name": "泉州市市场监督管理局",
+            "readAt": "2026-12-11T06:48:12.330462+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://tjj.quanzhou.gov.cn",
+            "name": "泉州市统计局",
+            "readAt": "2026-12-11T06:48:12.414597+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://qzybj.quanzhou.gov.cn",
+            "name": "泉州市医疗保障局",
+            "readAt": "2026-12-11T06:48:13.723308+00:00",
+            "status": "entry_read",
+            "error": ""
+          },
+          {
+            "url": "https://xxgk.quanzhou.gov.cn",
+            "name": "泉州市数据管理局",
+            "readAt": "2026-12-11T06:48:13.899477+00:00",
+            "status": "unreadable_or_empty",
+            "error": ""
+          },
+          {
+            "url": "https://www.huian.gov.cn",
+            "name": "惠安县人民政府（补充）",
+            "readAt": "2026-12-11T06:48:13.981875+00:00",
+            "status": "entry_read",
+            "error": ""
+          }
+        ]
+      },
+      {
+        "excludedOrUnread": [
+          {
+            "url": "https://www.moe.gov.cn/jyb_xwfb/s6052/moe_838/202612/t20261210_1461856.html",
+            "articleId": 9,
+            "reason": "同政策或事件的重复发布、已有报道或已合并到正文原文"
+          },
+          {
+            "url": "http://www.moe.gov.cn/srcsite/A05/s3040/202612/t20261210_1461869.html",
+            "articleId": 12,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "http://www.moe.gov.cn/srcsite/A12/s7060/202612/t20261209_1461638.html",
+            "articleId": 13,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_924673280d9e42b4a784a88ed97f0fdf.html",
+            "articleId": 34,
+            "reason": "同政策或事件的重复发布、已有报道或已合并到正文原文"
+          },
+          {
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+            "articleId": 92,
+            "reason": "同政策或事件的重复发布、已有报道或已合并到正文原文"
+          },
+          {
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088269.htm",
+            "articleId": 93,
+            "reason": "同政策或事件的重复发布、已有报道或已合并到正文原文"
+          },
+          {
+            "url": "https://www.audit.gov.cn/n6/n10019363/c10837058/content.html",
+            "articleId": 105,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://www.audit.gov.cn/n6/n10019363/c10836818/content.html",
+            "articleId": 106,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://www.audit.gov.cn/n6/n10019363/c10836803/content.html",
+            "articleId": 107,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html",
+            "articleId": 131,
+            "reason": "同政策或事件的重复发布、已有报道或已合并到正文原文"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261211_7261716.htm",
+            "articleId": 137,
+            "reason": "同政策或事件的重复发布、已有报道或已合并到正文原文"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/xwdt/mszx/202612/t20261211_7261733.htm",
+            "articleId": 143,
+            "reason": "同政策或事件的重复发布、已有报道或已合并到正文原文"
+          },
+          {
+            "url": "https://jyt.fujian.gov.cn/gzcy/zxft/wqft/202612/t20261209_7261010.htm",
+            "articleId": 162,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://czt.fujian.gov.cn/jdhy/zcjd/spjd/202612/t20261211_7261910.htm",
+            "articleId": 186,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://czt.fujian.gov.cn/jdhy/zcjd/spjd/202612/t20261211_7261827.htm",
+            "articleId": 187,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://czt.fujian.gov.cn/jdhy/zcjd/spjd/202612/t20261211_7261821.htm",
+            "articleId": 188,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261210_7261229.htm",
+            "articleId": 199,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261210_7261213.htm",
+            "articleId": 202,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://sthjt.fujian.gov.cn/gzcy/zxft/fthz_gb/202612/t20261210_7261187.htm",
+            "articleId": 215,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://zjt.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261209_7261092.htm",
+            "articleId": 221,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://swt.fujian.gov.cn/xxgk/swdt/tpxw/202612/t20261210_7261445.htm",
+            "articleId": 229,
+            "reason": "同政策或事件的重复发布、已有报道或已合并到正文原文"
+          },
+          {
+            "url": "https://swt.fujian.gov.cn/xxgk/flfg/dwmyx/202612/t20261210_7261469.htm",
+            "articleId": 244,
+            "reason": "官方页面标题与正文主题不一致，未据此形成条目"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261210_7261172.htm",
+            "articleId": 258,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261210_7261141.htm",
+            "articleId": 259,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261209_7261079.htm",
+            "articleId": 261,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/202612/t20261211_3351206.htm",
+            "articleId": 288,
+            "reason": "同政策或事件的重复发布、已有报道或已合并到正文原文"
+          },
+          {
+            "url": "https://fgw.quanzhou.gov.cn/zwgk/tjsj/jghq/mrxq/202612/t20261211_3351214.htm",
+            "articleId": 296,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://fgw.quanzhou.gov.cn/zwgk/tjsj/jghq/hbsj/202612/t20261211_3351217.htm",
+            "articleId": 299,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://scjgj.quanzhou.gov.cn/xxgk/zcjd/202612/t20261210_3351016.htm",
+            "articleId": 322,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          },
+          {
+            "url": "https://qzybj.quanzhou.gov.cn/xwzx/ybdt/202612/t20261210_3351044.htm",
+            "articleId": 326,
+            "reason": "图片、附件、视频或动态正文未完整读取；不能仅据标题补写"
+          }
+        ]
+      },
+      "全部 PDF、Word、Excel、图像和视频附件未逐项下载或阅读；正文能独立支撑的部分才概括，涉及名单、技术参数和未读附件不作补写。",
+      "官方个别页面的发布时间、文件落款、生效元数据及公示天数存在差异，已在条目区分；标题与正文错配的商务厅贸易页面被排除。",
+      "未收录的图片资讯包括教育经费公告、部分审计视频、财政图读、健康图解、泉州价格日报和医保图读等，均为读取限制，不能理解为部门未发布新消息。"
+    ],
+    "fupan": [
+      "当前会话按本次已读来源和本周现存资讯生成复盘；今天是周五，含每日成长复盘、每周政策与岗位复盘、每周成长周报各三条。",
+      "12 月 10 日本地四类简报缺失，未补造历史日报或声称周报覆盖完整七天；复盘是问题和建议，不把资讯发布或建议行动当作用户已完成的成果。",
+      "实际生成模式为当前 Codex 会话，model=null，不表示已调用配置中的 gpt-6-luna。"
+    ]
+  },
+  "ai": [
+    {
+      "subcategory": "AI Builder",
+      "title": "Swyx · 2026-12-10 · builder-follow",
+      "body": "Swyx 想在旧金山举办 NeurIPS 2027 的卫星活动，询问该与谁对接，并表示他们擅长举办会议。这是公开表达的举办意愿，并非活动已经确定。",
+      "urls": [
+        "https://x.com/swyx/status/2131082118365319305"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Josh Woodward · 2026-12-10 · builder-follow",
+      "body": "Josh Woodward 介绍当天开售的眼镜：重量 41 克，单次充电最长可用 9 小时，支持 70 多种语言实时翻译，并配有实体关闭开关。他还表示，音频适合外出通话与听音乐。",
+      "urls": [
+        "https://x.com/joshwoodward/status/2131074439009947711"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Boris Cherny · 2026-12-10 · builder-follow",
+      "body": "Boris Cherny 说，他散步时会与 Duet 讨论待办事项，回家时 Claude 往往已经准备好可运行的 PR，或者代码已经合入。同一个会话还能启动 Project、Claude Code 会话，或查看电脑上正在执行的任务。他表示 Duet 已扩大开放，在可用地区的 Pro、Max、Ultra 和 Team 套餐上无需排队。",
+      "urls": [
+        "https://x.com/bcherny/status/2131105499487887415"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Peter Yang · 2026-12-11 · builder-follow",
+      "body": "Peter Yang 抱怨 LinkedIn 上充斥低质量 AI 内容，并说自己在 X 上至少能借助 Grok 机器人屏蔽类似回复。他担忧，如果这种状况无法控制，社交媒体会受到严重影响。这是他的个人观察与判断。",
+      "urls": [
+        "https://x.com/petergyang/status/2131199082932977989"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Nan Yu · 2026-12-10 · builder-follow",
+      "body": "Nan Yu 表示，团队听到了应用变得过于复杂的反馈，设计团队已经进行一轮大幅简化；他认为 Codex 的使用感受正在改善，并表示团队会继续提高质量与易用性。",
+      "urls": [
+        "https://x.com/thenanyu/status/2131080812401737931"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Madhu Guru · 2026-12-11 · builder-follow",
+      "body": "Madhu Guru 用反讽口吻调侃：模型能力不断增长，社交平台上的人却往往在重大数学话题出现后迅速装作专家。若生物、医学与材料科学也不断取得突破，人们又得在几小时内对更多领域形成强烈意见。他是在讽刺追逐热点时的虚假专业感。",
+      "urls": [
+        "https://x.com/realmadhuguru/status/2131193127457403283"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Amjad Masad · 2026-12-11 · builder-follow",
+      "body": "Amjad Masad 主张，用公共数据训练的 AI 应当成为公共资源。他回顾 Replit 在 2022 至 2023 年训练编程模型时，认为既然模型使用了开源代码，模型本身也应该开放。他提出的最低要求是公开预训练基础模型，而使用私有数据与环境做后训练的模型可以保持私有。",
+      "urls": [
+        "https://x.com/amasad/status/2131273343470915880"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Guillermo Rauch · 2026-12-10 · builder-follow",
+      "body": "Guillermo Rauch 表示，Vercel 联合 Harbor 为 Next.js 制作了更难、保密的评测，案例来自内部代码中曾造成产品缺陷的复杂边界问题。他称评测结果支持自己对 Fable 能力和 Neon 性价比的判断，但也强调模型仍有很长的路要走，团队工作正在从开发体验工程转向评测工程。模型优劣是作者对这套评测的解读。",
+      "urls": [
+        "https://x.com/rauchg/status/2131082259918938388"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Aaron Levie · 2026-12-10 · builder-follow",
+      "body": "Aaron Levie 认为，AI 技术和最佳实践变化太快，企业既要追赶模型、Agent 编排与安全机制，也要改造自己的业务流程，因此把前沿能力真正带进企业存在很大的机会。他列举企业内部 AI 与 FDE 岗位、帮助落地的部署公司、提供端到端方案的应用公司，以及直接交付结果的 Agent 原生服务公司。",
+      "urls": [
+        "https://x.com/levie/status/2130921538115469704"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Garry Tan · 2026-12-11 · builder-follow",
+      "body": "Garry Tan 呼吁继续允许开放权重模型合法存在。",
+      "urls": [
+        "https://x.com/garrytan/status/2131265227027312837"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Matt Turck · 2026-12-10 · builder-follow",
+      "body": "Matt Turck 调侃数据基础设施公司的竞争关系：Datadog 把数据库做到 ClickHouse 的领域，ClickHouse 也向 Datadog 的领域扩张，两者又与 Databricks、Snowflake 交叉竞争；微软则一边与这些公司竞争，一边与它们合作。",
+      "urls": [
+        "https://x.com/mattturck/status/2131170165882773775"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Nikunj Kothari · 2026-12-11 · builder-follow",
+      "body": "Nikunj Kothari 说，终于要回到家乡艾哈迈达巴德，感觉已经离开了很久；这条消息是在飞机上借助 Starlink 发出的。",
+      "urls": [
+        "https://x.com/nikunj/status/2131236854351704359"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Dan Shipper · 2026-12-10 · builder-follow",
+      "body": "Dan Shipper 认为，每家公司都需要一支探索前沿能力的团队。",
+      "urls": [
+        "https://x.com/danshipper/status/2131080867108069781"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Claude · 2026-12-10 · builder-follow",
+      "body": "Claude 官方表示，Claude Duet 已提供 iOS、Android、Mac 和网页版本。Enterprise 客户可通过销售团队申请私有测试访问；团队还在推动它接下来进入欧洲经济区、英国和瑞士。",
+      "urls": [
+        "https://x.com/claudeai/status/2131090980371575010"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "GitHub 精选",
+      "title": "langbot-app/LangBot：在既有聊天工具里运行 AI 助手与工作流",
+      "body": "LangBot 是一个开源聊天机器人与 Agent 平台，可把知识库问答、工具调用和可视化工作流接入企业微信、公众号、飞书、钉钉、Slack 等聊天入口。项目 README 展示了选择聊天平台、连接模型、发送测试消息的入门流程，也支持复用 Dify、Coze 和 n8n 应用，或通过 MCP 扩展工具。工作台提供会话、模型调用与用量记录，便于将客服答疑或团队例行任务放进用户已有的沟通场景。今日从 GitHub Trending 发现并阅读项目说明；这不是对某个新版本的发布宣告，社区维护适配器与官方适配器的测试覆盖不同。",
+      "urls": [
+        "https://github.com/langbot-app/LangBot"
+      ],
+      "metadata": "信息日期：2026-12-11；来源主体：langbot-app；内容类型：开源项目"
+    },
+    {
+      "subcategory": "产品灵感",
+      "title": "GitHub Issue 状态：把跨看板同步做成显式开关",
+      "body": "产品做法：Issue 状态与项目 Status 字段是否同步由用户选择，新旧项目默认关闭；在 Workflows 开启后，从下一次状态变化、条目移动或内置工作流更新开始同步。看板列还能隐藏后恢复，固定视图集中管理。\n可抄作业：给跨页面状态联动增加清楚的开关，并说明从哪一步开始生效；将会关闭任务的状态单独分组。\n适用位置：项目工作台的任务状态设置、多看板视图与关闭任务菜单。",
+      "urls": [
+        "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "产品灵感",
+      "title": "GitHub Issue artifacts：让计划与原型跟着任务长期保存",
+      "body": "产品做法：将 Agent 生成的计划、调研、链接和可视化产物直接附在 Issue 上，支持全屏查看；Copilot 应用里生成的计划或 HTML 原型可自动挂到当前 Issue。\n可抄作业：在任务详情增加成果区，让产物和讨论留在同一个上下文中，并提供全屏检查入口。\n适用位置：AI 编程任务详情、产品需求协作与原型评审页。",
+      "urls": [
+        "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "产品灵感",
+      "title": "Vercel Deployment Checks：验证通过后再提升线上版本",
+      "body": "产品做法：新部署准备好后先运行要求的 CI 检查，原生产域名继续服务已有版本，只有检查通过才自动提升；检查可按部署包及依赖，或按指定名称的任务筛选。\n可抄作业：把生成完成、验证通过与正式生效分为可观察的阶段，并允许用户知道当前卡在哪个检查。\n适用位置：自动发布工作台、AI 生成页面验收与版本上线进度。",
+      "urls": [
+        "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "技术资讯",
+      "title": "Copilot 程序化工具调用：用一段 JavaScript 串联多次工具操作",
+      "body": "新增能力：公共预览支持 run_program，在受限本地 JavaScript 环境中串联依赖调用、循环和过滤，仅返回需要的结果；原有权限、hooks 与沙箱设置仍适用。\n怎么接入：Copilot CLI 需 v1.0.123+，运行 `/settings programmaticToolCalling on` 后重启；SDK v2.0.11+ 在会话选项中启用 `tools.programmaticToolCalling.enabled`。默认关闭，组织策略仍然生效。\n适用场景：批量读取、过滤大量工具输出以及步骤固定的 Agent 工作流。",
+      "urls": [
+        "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "技术资讯",
+      "title": "Vercel Passport Python SDK：在 Python 后端验证登录身份",
+      "body": "新增能力：Python 获得与 JavaScript SDK 对应的同步和异步身份辅助函数；get_identity 验证请求 token，序列化输出不包含 bearer token。Passport 当前面向 Enterprise 套餐。\n怎么接入：安装 `vercel-passport`，在 FastAPI 路由调用 `get_identity()`；接收另一后端传来的身份时，用 `verify_identity(request, project_id=..., environment=...)` 验证。\n适用场景：Python API 与前端共享登录身份、跨后端身份校验及本地身份测试。",
+      "urls": [
+        "https://vercel.com/changelog/vercel-passport-python"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "技术资讯",
+      "title": "Vercel Board MCP Events：收到事件后唤醒 Agent 继续处理",
+      "body": "新增能力：Agent 可订阅看板、频道或线程；签名 webhook 只带消息指针，不包含正文与附件，Agent 再通过原有 MCP 权限读取线程。\n怎么接入：连接 `https://mcp.vercel.com`，授权具备看板读取和团队 webhook 管理权限的账户；客户端接好 webhook 后，调用 `events/subscribe` 订阅 `messageboard.message.posted`。\n适用场景：构建失败事件触发修复、等待队友回复后继续处理，以及减少定时轮询。",
+      "urls": [
+        "https://mcp.vercel.com`，授权具备看板读取和团队",
+        "https://vercel.com/changelog/vercel-board-now-supports-mcp-events"
+      ],
+      "metadata": ""
+    }
+  ],
+  "zhengce": [
+    {
+      "subcategory": "全国视野",
+      "title": "国家发展和改革委员会：2026年12月10日国内成品油价格不作调整",
+      "body": "国家发展改革委公布，12 月 10 日国内汽油、柴油价格维持不变。自上次调价以来，国际原油价格波动，但按现行机制计算的每吨调价金额不足 50 元，因此本轮不作调整，未调金额留待下一轮累加或冲抵。通知同时要求炼化和销售企业保障生产调运、执行国家价格政策，相关部门加强市场监管；消费者可通过 12315 举报价格违法行为。",
+      "urls": [
+        "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261210_1410525.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：国家发展和改革委员会；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家发展和改革委员会：支持澳门全面参与和助力“一带一路”建设第八次联席会议在北京召开",
+      "body": "国家发展改革委披露，支持澳门参与和助力共建“一带一路”的第八次联席会议于 12 月 7 日在北京召开。会议回顾澳门与共建国家的经贸、金融和人文合作，结合澳门未来五年规划讨论重点方向，并回应特区政府提出的诉求。下一步将发挥澳门连接葡语国家的平台优势，完善金融合作机制、深化区域协同，支持经济适度多元发展；本次发布属于会议动态。",
+      "urls": [
+        "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261210_1410518.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：国家发展和改革委员会；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "教育部：中央经济工作会议部署 2027 年扩大内需、就业与科技创新重点工作",
+      "body": "中央经济工作会议于 12 月 9 至 10 日在北京举行，回顾 2026 年经济工作并部署 2027 年重点任务。会议提出把扩大内需和就业优先摆在突出位置，实施更加积极有效的财政政策和适度宽松的货币政策，提升财政资金使用效益，支持科技创新、民营和中小微企业、服务消费等领域。会议还要求深入推进“人工智能+”、整治“内卷式”竞争，并加强对 AI 就业影响的监测评估。",
+      "urls": [
+        "http://www.moe.gov.cn/jyb_xwfb/s6052/moe_838/202612/t20261211_1461996.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：教育部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "教育部：与会同志谈贯彻落实中央经济工作会议精神",
+      "body": "教育部转载新华社对中央经济工作会议与会人士的采访，介绍有关部门对明年经济形势和政策落实的认识。报道强调在复杂外部环境与国内转型压力下坚定发展信心，发挥市场、产业、人才和基础设施优势，把更加积极有效的财政政策落实到支出结构优化、资金效益提升和民生改善之中。内容属于会议后的认识与落实讨论，不是新增的个人补贴申领通知。",
+      "urls": [
+        "http://www.moe.gov.cn/jyb_xwfb/moe_1946/2026/202612/t20261211_1462032.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：教育部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "教育部党组书记、部长怀进鹏接受《人民日报》采访：以高质量党建引领教育事业高质量发展",
+      "body": "教育部发布怀进鹏接受《人民日报》采访的内容，围绕高质量党建如何引领教育发展解释党的二十届五中全会有关部署。采访从政治、人民和战略属性阐述学校党建，提出坚持党的全面领导和社会主义办学方向，把立德树人、教育公平与质量提升结合起来，办好人民满意的教育。这是一篇政策认识与工作方向的访谈，未把学校党建要求转化为个人申请事项。",
+      "urls": [
+        "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261210_1461853.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：教育部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
+      "body": "工信部转载消息称，《军队战略规划工作条例》已发布，将于 2027 年 1 月 1 日起施行。条例共 10 章 60 条，明确战略规划工作的管理体制和体系架构，分别规范规划编制、执行、评估的程序与配套机制，并健全监督制度。其重点是统筹需求、规划与资源配置，提升战略管理效能，为解放军和武警部队开展战略规划工作提供制度依据；当前属于正式发布、尚待生效阶段。",
+      "urls": [
+        "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_73402c9f8f0441069cc3d4e265152d6f.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：工业和信息化部；内容类型：官方发布；政策状态：正式发布，2027-01-01 起施行；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：习近平致电祝贺内韦斯当选连任佛得角总统",
+      "body": "工信部转载新华社消息，国家主席习近平于 12 月 8 日致电若泽·内韦斯，祝贺其当选连任佛得角总统。贺电回顾中佛建交 50 年来双方在相互尊重、平等相待和涉及核心利益问题上的支持，肯定各领域务实合作成果，并表达继续推动中佛战略伙伴关系深化、增进两国人民福祉的意愿。该页面于 12 月 9 日发布，属于外交工作动态，不涉及项目申报。",
+      "urls": [
+        "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_d383d16c490e47efa12b2ce9d857265e.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：工业和信息化部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：国际电信联盟通过通信海缆新决议",
+      "body": "工信部介绍，国际电信联盟全权代表大会通过关于通信海缆、地面网络和卫星系统等基础设施韧性的新决议。决议要求相关部门在海缆设计、开发、部署及维护环节推广良好做法，重点向发展中国家提供技术援助。我国与巴西等国共同提交有关提案，并参与磋商。该安排旨在提升全球海缆连接与保护水平、缩小数字鸿沟，为后续规则、标准和国际合作提供框架。",
+      "urls": [
+        "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_fda2f3b964d84ae1a8a7160ddf87b925.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：工业和信息化部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：电器电子产品有害物质限制使用（中国RoHS）信息报送情况（截至2026年11月30日）",
+      "body": "工信部公布中国 RoHS 公共服务平台截至 2026 年 11 月底的信息报送情况。按照现行规定，电冰箱、洗衣机、电视机等十类产品需开展有害物质限制使用合格评定并报送结果；平台累计有 1517 家企业上传 21860 条合格评定信息，涉及 34826 种产品。平台提供报送、查询和统计等功能，供企业履行产品合规义务、社会查询结果使用；新增目录产品的要求仍需逐类核对原文。",
+      "urls": [
+        "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_507c3eb8d0ee441ea4f01c7743052cba.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：工业和信息化部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：贵州通信管理局召开学习贯彻党的二十届五中全会精神宣讲会",
+      "body": "贵州省通信管理局于 12 月 3 日召开学习贯彻党的二十届五中全会精神宣讲会，工信部于 12 月 10 日发布相关动态。会议围绕全面从严治党部署作专题解读，要求把原原本本学习、领导干部宣讲和联系通信监管实际结合起来，制定具体贯彻方案、明确党建举措，并统筹年度收官与明年工作谋划。内容属于部门学习及内部工作部署，不是面向企业的新增申请政策。",
+      "urls": [
+        "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_aaeddd6fdd2b46bea9595801d2a6e70a.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：工业和信息化部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：西藏通信管理局召开党组会传达学习全国信息通信监管工作座谈会精神",
+      "body": "西藏通信管理局召开党组会议，传达全国信息通信监管工作座谈会精神并研究落实措施。会议要求结合高原实际完善通信网络，补齐边境和偏远农牧区网络短板，推进电信反诈、数字适老和数字西藏建设，同时强化网络与数据安全、干部专业能力和人工智能素养。该动态于 12 月 10 日发布，反映地方落实行业监管要求的安排，与其他省份的同类会议分别记录。",
+      "urls": [
+        "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_585cd86f154647818c41d21d13781afb.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：工业和信息化部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部关于公布第八批产业技术基础公共服务平台名单的通知",
+      "body": "工信部公布第八批产业技术基础公共服务平台名单，经申报、评审和公示后，确定北京市产品质量监督检验研究院等 53 家单位入选。通知要求入选单位持续加强平台建设、扩大服务范围，提高服务质量和产业技术基础支撑能力。文件落款为 12 月 9 日，官网于 12 月 11 日发布，属于名单正式公布阶段；本次未读取 PDF 附件全名单，不据此推断具体福建机构是否入选。",
+      "urls": [
+        "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_2f385d9d07a34ca59affb1f191ad39e2.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：工业和信息化部；内容类型：官方发布；政策状态：名单正式公布；附件未完整核验；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：工信部公布第三批符合印染行业规范条件的企业名单",
+      "body": "工信部发布 2026 年第 34 号公告，公布第三批符合《印染行业规范条件（2023 版）》的企业名单。名单形成经过企业自主申报、省级主管部门核实推荐、专家评审、征求生态环境部意见及社会公示等环节，体现对印染行业规范发展的管理要求。公告落款为 12 月 8 日，页面于 12 月 11 日公开；正文未列出逐家企业，本次未展开附件，不补写入选数量或个别企业名称。",
+      "urls": [
+        "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_c95d0232340746de945fcc3c3d80e9ab.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：工业和信息化部；内容类型：官方发布；政策状态：名单正式公告；附件未完整核验；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部办公厅关于开展电子认证业务规则规范合规改造检查工作的通知",
+      "body": "工信部部署电子认证业务规则规范合规改造检查，覆盖经许可的 58 家 CA 机构自 2026 年 10 月 31 日起提供的电子认证服务。检查以机构公布的 CPS 为依据，重点核对证书分类分级、告知与身份查验、意愿确认、服务协议、材料保存及停服项目落实情况，并关注高风险业务是否签发相应等级证书。该通知属于行业合规检查部署，不能把检查对象名单理解成新一轮资格申报。",
+      "urls": [
+        "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_cbbf7c11a69f4815b68d3ccfedea8674.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：工业和信息化部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部办公厅关于开展工业互联网平台培育培优工作的通知",
+      "body": "工信部启动工业互联网平台培育培优，以智能化升级、数据模型和 AI 应用为重点，推动平台“聚数据、用模型、出智能体”。体系划分三种类型、四个层级，服务商和制造企业自用平台均可按条件申报。各地负责基础级、成长级认定，原则上于 2027 年 3 月 31 日前完成并在十个工作日内备案。该日期是地方认定节点，不是所有企业统一申报截止，企业须进一步核对属地通知。",
+      "urls": [
+        "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_f24f8f067ea946f5976f0ee0508d3b4a.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：工业和信息化部；内容类型：官方发布；政策状态：培育培优部署；属地申报时间另核；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：地方认定原则上 2027-03-31 前；企业申请截止看属地通知；主题：数字经济"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：2026年度（第一批）纺织产业集聚区名单公示",
+      "body": "工信部对 2026 年度第一批拟确定的纺织产业集聚区名单进行公示。名单经过集聚区自愿申报、省级工信主管部门推荐和专家评审形成，目前仍为拟认定结果，尚不能视为最终确认。公示期为 12 月 10 日至 16 日，有异议者应向消费品工业司反馈并提供证明材料。正文未展开附件中的各集聚区名单，本次不推断某地是否入选，也不把公示当作新的申报窗口。",
+      "urls": [
+        "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_9f2aa6f77d75433f832f91dd178c1ec8.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：工业和信息化部；内容类型：官方发布；政策状态：拟认定名单公示中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-16，未注明具体时刻"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：关于公开征求工业和信息化部超硬材料标准化技术委员会等2个标准化技术委员会第一届委员名单意见的公示",
+      "body": "工信部公开征求超硬材料、智能制造两个标准化技术委员会第一届委员名单的意见。有关单位已提出组建方案，现将拟任委员名单向社会公示，以进一步听取各方意见。公示期为 2026 年 12 月 11 日至 2027 年 1 月 9 日，异议可反馈至科技司，并按原文要求标明电子邮件主题。当前属于委员名单征求意见阶段，不能视为委员会名单已最终确定；附件人员信息未逐项展开。",
+      "urls": [
+        "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_577094460cff4f90b1b15a40bac3fe23.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：工业和信息化部；内容类型：官方发布；政策状态：委员名单征求意见中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2027-01-09，未注明具体时刻；主题：数字经济"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：关于公开征求《半导体器件的机械标准化 第4部分：半导体器件封装外形的分类和编码体系》等20项推荐性国家标准报批意见的公示",
+      "body": "工信部就《半导体器件的机械标准化 第 4 部分：半导体器件封装外形的分类和编码体系》等 20 项推荐性国家标准报批稿公开征求意见。有关技术组织已完成编制，社会各界可到工业和信息化标准信息服务平台的“项目公示”栏目查阅完整文本并反馈意见。公示期为 12 月 11 日至 17 日；这是报批前的意见征集，不表示这 20 项标准已经发布实施，具体技术条款本次未展开。",
+      "urls": [
+        "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_46c7c2bab41a4b509d47dba501fa832e.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：工业和信息化部；内容类型：官方发布；政策状态：标准报批稿征求意见中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-17，未注明具体时刻"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：关于公开征求《信息技术 程序设计语言 Rust编码规则》等8项行业标准报批意见的公示",
+      "body": "工信部就电子行业《信息技术 程序设计语言 Rust 编码规则》等 8 项行业标准报批稿征求社会意见。相关标准化技术组织已按计划完成编制，完整稿件需在工业和信息化标准信息服务平台“项目公示”栏目阅览。公示时间为 2026 年 12 月 11 日至 2027 年 1 月 9 日，有意见者应在期限内反馈。当前为报批稿公示，不能当作已经施行的强制编码规范，也不据标题补写未读技术条款。",
+      "urls": [
+        "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_e848e1f54f454ea89245d9d7a398a6c5.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：工业和信息化部；内容类型：官方发布；政策状态：行业标准报批稿征求意见中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2027-01-09，未注明具体时刻；主题：数字经济"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：关于公开征求《电信网和互联网安全防护基线配置要求及检测要求 操作系统》等41项行业标准报批意见的公示",
+      "body": "工信部对《电信网和互联网安全防护基线配置要求及检测要求 操作系统》等 41 项通信行业标准报批稿进行公示。相关技术组织已完成编制，拟通过公开征求意见完善文本；详细内容在工业和信息化标准信息服务平台“项目公示”栏目查阅。公示期为 2026 年 12 月 11 日至 2027 年 1 月 9 日。此阶段属于报批意见征集，并非标准已生效，本次没有逐项读取 41 份技术文件。",
+      "urls": [
+        "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_a90f46b55f1a437988df538d18ddf351.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：工业和信息化部；内容类型：官方发布；政策状态：行业标准报批稿征求意见中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2027-01-09，未注明具体时刻"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：2026年11月汽车工业经济运行情况",
+      "body": "工信部发布 11 月汽车工业运行数据：当月汽车产量 317.2 万辆、销量 309 万辆，同比分别下降 10.2% 和 9.9%；新能源汽车产量 210.9 万辆、销量 205 万辆，分别增长 12.2% 和 12.5%，新车销量占比达 66.4%。1 至 11 月汽车累计产销同比均下降 5.6%。数据反映整体车市与新能源细分市场走势分化，属于月度行业统计发布，不构成汽车消费补贴申领通知。",
+      "urls": [
+        "https://www.miit.gov.cn/gxsj/tjfx/zbgy/qc/art/2026/art_cd92b17515fc4b64a96e7e830a92c299.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：工业和信息化部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：湖北鄂州长江大桥正式通车运营",
+      "body": "交通运输部发布湖北鄂州长江大桥正式通车的消息，大桥于 12 月 11 日投入运营，连接鄂州和黄冈，是大广高速通道的重要组成部分。桥梁采用主跨 1860 米的双层钢桁梁悬索结构，上层为双向六车道高速公路，下层为双向四车道普通公路。通车后，黄冈到鄂州花湖国际机场的行车时间预计由 40 分钟缩至 15 分钟，有助于加强鄂州、黄冈、黄石之间的交通联系。",
+      "urls": [
+        "https://www.mot.gov.cn/xinwen/tupianxinwen/202612/t20261211_4229656.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：重庆凤来大溪河特大桥主体完工",
+      "body": "交通运输部介绍，重庆武隆至两江新区高速公路凤来大溪河特大桥于 12 月 6 日完成全部 T 梁施工，主体工程完工。该桥是武两高速控制性工程，主跨 580 米，桥面距河面最大高差超过 310 米，用钢量约 2.58 万吨。目前引桥架梁和桥面湿接缝施工仍在推进，全线架梁预计于 12 月底完成。主体完工属于建设节点，不能据此认定高速公路已经具备正式通车条件。",
+      "urls": [
+        "https://www.mot.gov.cn/xinwen/tupianxinwen/202612/t20261210_4229590.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：第十六届全国交通运输行业职业技能大赛闭幕",
+      "body": "第十六届全国交通运输行业职业技能大赛闭幕，决赛汇集 31 个省区市及两家部属单位的 689 名选手。大赛围绕行业核心岗位设置八个赛项，首次增加起重装卸机械智能控制员和智能网联汽车测试员，拓展到港口远控、汽车智能测试等数智化岗位。赛事产生职工组、学生组和团体奖项，反映交通技能人才培养方向；本次是竞赛结果及行业动态，不是仍可报名的新招聘公告。",
+      "urls": [
+        "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261211_4229631.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：海南洋浦港与香港港缔结伙伴港口关系 双枢纽携手，打开哪些合作空间？",
+      "body": "海南洋浦港与香港港建立伙伴港口关系，交通运输部刊文分析两地航运枢纽合作空间。洋浦依托海南自贸港政策和西部陆海新通道，香港则具备国际航运服务网络、成熟规则和自由港优势。双方合作涉及货物选港出口、东南亚航线互补等方面，目标是形成联动的双枢纽格局。报道同时回顾两港既有吞吐量和服务基础，属于港口合作机制介绍，未公布面向企业的补贴申请安排。",
+      "urls": [
+        "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261211_4229651.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：粤港澳大湾区非公约船舶检查将实现协同互认",
+      "body": "内地、香港、澳门海事部门于 12 月 10 日签署大湾区非公约船舶协同检查合作安排，推动检查标准协调、程序统一和结果互认。此类船舶不适用国际公约强制规定，过去跨区域往返面临重复检查。三方将建设检查信息系统并开展执法培训，形成信息共享机制。原文测算落地后每年可减少检查超过 4000 艘次、节约近千万元成本；这些是预期成效，不能作为已实现的统计结果。",
+      "urls": [
+        "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261211_4229649.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：湖北加快打造内陆开放枢纽",
+      "body": "湖北解读现代综合交通运输体系“十五五”规划，提出完善枢纽集群、枢纽城市和枢纽港站体系，提升内陆开放能力。到 2030 年，计划使江海联运、江海直达和近洋直航年开行规模达到 2900 航次，机场国际及地区客货运航线达到 100 条，中欧亚班列年开行超过 1500 列。规划着重武汉及黄冈、鄂州、黄石协同，并支持襄阳、宜昌等枢纽建设；这些指标属于规划目标。",
+      "urls": [
+        "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261211_4229654.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：全国首个专业货运机场配套综保区将落地鄂州",
+      "body": "交通运输部披露，国务院近日批复设立鄂州空港综合保税区，规划面积 1.19 平方公里，依托鄂州花湖国际机场发展空港与水港联动。综保区实行封闭管理，可开展保税加工、物流和维修等业务，为临空产业集聚提供平台。该区是在机场对外开放、保税物流中心等已有基础上进一步补齐开放功能。本次是设立获批消息，尚不能将其等同于区内所有业务已完成验收并全面运行。",
+      "urls": [
+        "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261211_4229653.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：越来越多国际船舶愿意在舟山停留",
+      "body": "交通运输部介绍舟山吸引国际船舶停留的服务与产业基础：截至 12 月 1 日，今年船舶出入境港总量超过 2.1 万艘次，同比增长逾 6%；前三季度保税燃料油加注 624 万吨。报道结合不同税号铁矿石保税混配、修造船业务和综保区扩区验收，说明港口正由单一装卸向综合服务延伸。相关数字分别对应不同统计时段，应区分累计数据、前三季度数据与仍在推进的开放平台进度。",
+      "urls": [
+        "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261211_4229655.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：交通运输系统法治宣传教育拟通报表扬名单公示",
+      "body": "交通运输部公示交通运输系统法治宣传教育拟通报表扬名单，针对已完成的“八五”普法工作中表现突出的集体和个人征求社会意见。公示期为 12 月 11 日至 17 日，认为有关对象不适宜受表扬的，可向部法制司实名反映。当前是拟表扬结果公示，不是已最终授奖，也不是组织新一轮参评申报。名单列于附件，本次未对全部单位和个人逐项核验。",
+      "urls": [
+        "https://xxgk.mot.gov.cn/jigou/fgs/202612/t20261211_4229657.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：拟表扬名单公示中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-17，未注明具体时刻"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部关于发布《冷藏集装箱运输温控管理技术要求》等9项交通运输行业标准的公告",
+      "body": "交通运输部发布《冷藏集装箱运输温控管理技术要求》等九项行业标准，作为 2026 年第十三批标准对外公告。正文说明这批标准均为推荐性标准，经过审查通过，将由人民交通出版社出版并在交通运输部网站公开。各标准编号、主要内容及相关安排列于附件表格；本次只核验到公告正文，没有逐项展开附件，因此不把九项标准的实施日期合并推断为同一天，也不补写具体温控参数。",
+      "urls": [
+        "https://xxgk.mot.gov.cn/jigou/kjs/202612/t20261210_4229608.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：交通运输部；内容类型：官方发布；政策状态：推荐性行业标准正式发布；逐项实施日未核验；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部办公厅关于开展2027年度交通运输标准建设经费项目申报工作的通知",
+      "body": "交通运输部启动 2027 年度标准建设经费项目申报，支持标准制定修订、研究及工作支撑，重点涵盖多式联运、安全应急、数智化、碳足迹和新能源运输等方向，不含工程建设标准。申报单位和负责人须具备相关研究经验，项目不得滞后；同年度负责人主持项目含在研不得超过两项。单位须在 12 月 18 日前向推荐单位报材料并在系统提交，推荐单位于 12 月 25 日前报送推荐材料。",
+      "urls": [
+        "https://xxgk.mot.gov.cn/jigou/kjs/202612/t20261210_4229603.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：交通运输部；内容类型：官方发布；政策状态：申报中；适用主体：有交通运输标准化研究经验的单位及项目负责人；截止日期：申报单位 2026-12-18 前；推荐单位 2026-12-25 前，未注明时刻"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部关于发布《复合式高速公路设计规范》的公告",
+      "body": "交通运输部公告发布《复合式高速公路设计规范》，标准编号 JTG/T 3312--2026，为公路工程推荐性行业标准，明确自 2027 年 2 月 1 日起施行。规范管理权和解释权归交通运输部，日常管理与解释由主编单位中交第一公路勘察设计研究院负责。官网公开日期为 12 月 9 日，当前处于正式发布、等待实施阶段；公告正文未展开技术章节，本次不依据标题推断具体设计参数。",
+      "urls": [
+        "https://xxgk.mot.gov.cn/jigou/glj/202612/t20261209_4229546.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：交通运输部；内容类型：官方发布；政策状态：正式发布，2027-02-01 起施行；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部关于发布《公路排水设计规范》的公告",
+      "body": "交通运输部发布新版《公路排水设计规范》，编号 JTG/T 3333--2026，性质为公路工程推荐性行业标准，自 2027 年 1 月 1 日起施行，原 2012 版规范同时废止。管理与解释权归交通运输部，日常解释由主编单位中交基础设施养护集团负责。官网于 12 月 9 日公开公告，实施日与公开日需要区分；本次未读取规范全文，不额外补写排水设计计算或工程参数。",
+      "urls": [
+        "https://xxgk.mot.gov.cn/jigou/glj/202612/t20261209_4229545.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：交通运输部；内容类型：官方发布；政策状态：正式发布，2027-01-01 起施行；届时废止旧版；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：2026年12月11日14时近海海区天气预报",
+      "body": "交通运输部公布 12 月 11 日 14 时近海海区天气预报，分海区列出不同时效的天气、风向、风力、浪高和能见度。已读表格显示，渤海未来 12 小时预报为晴、北风三级至四级、浪高约一米，东海北部同期有小雨，能见度相对较低。该信息供航行与作业安排参考，各海区条件和有效时段不同，应结合实时更新判断，不能将预报表视为航线停复航或港口开放的决定。",
+      "urls": [
+        "https://www.mot.gov.cn/fuwu/yujingtishi/jinhaihaiqutqyb/202612/t20261211_4229658.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：2026年12月11日珠江水情信息",
+      "body": "交通运输部发布 12 月 11 日珠江水情信息，列示珠江流域各站当天 8 时的水位与部分流量数据。梧州站水位为 2.58 米、流量 1670 立方米每秒，柳州站水位 77.43 米、流量 220 立方米每秒，表内还包括迁江、贵港、高要等测站。不同测站采用各自观测基准，水位数值不可直接横向比较；本条属于时点水文监测，不将其推断为实时航道通航等级或灾害预警。",
+      "urls": [
+        "https://www.mot.gov.cn/fuwu/yujingtishi/zhujiangshuiqingxx/202612/t20261211_4229646.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：2026年12月11日08时近海海区天气预报",
+      "body": "交通运输部发布 12 月 11 日 8 时近海海区天气预报，以海区及时效划分未来天气条件，并同时给出风向、风力、浪高和能见度。已读部分显示，渤海起始十二小时有小雪，东北风四级至五级，随后时段转晴；更远时效仍可能出现雨夹雪与风力变化。信息属于当天较早批次的海况预报，应与后续批次区分使用，不能把单个海区或单一时段的条件外推到所有近海作业。",
+      "urls": [
+        "https://www.mot.gov.cn/fuwu/yujingtishi/jinhaihaiqutqyb/202612/t20261211_4229633.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：2026年12月11日8时长江水位",
+      "body": "交通运输部发布 12 月 11 日 8 时长江水位表，按沿江测站列出水位及较前次的涨落。已读数据中，宜宾合江门站水位 2.01 米、下降 0.79 米，重庆寸滩站 12.71 米、下降 0.12 米，汉口武汉关站 3.47 米、上涨 0.01 米。沿线站点变化并不一致，不同站点的测量基准和航道条件也有差别；本条记录水情数据，不据此判断某类船舶一定可通航。",
+      "urls": [
+        "https://www.mot.gov.cn/fuwu/yujingtishi/cjshuiweichaowei/202612/t20261211_4229659.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：2026年12月11日06时海洋天气公报",
+      "body": "交通运输部转发 12 月 11 日 6 时海洋天气公报，提示我国近海部分海域有较强风。公报预报 11 日 8 时至 12 日 8 时，台湾海峡东北风七级至八级、阵风九级，台湾以东洋面、巴士海峡和南海东北部有六级至七级风、阵风八级；其他部分海域也有较大风力。内容为限定时段的气象预报，应结合港航部门实时安排使用，不将其自动解释为统一停航通知。",
+      "urls": [
+        "https://www.mot.gov.cn/fuwu/yujingtishi/haiyangtianqigb/202612/t20261211_4229632.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：交通运输部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "农业农村部：12月11日：“农产品批发价格200指数”比昨天上升0.18个点",
+      "body": "农业农村部监测显示，12 月 11 日农产品批发价格 200 指数为 114.81，比前一日上升 0.18 点；“菜篮子”指数为 115.01。当天 14 时前的全国批发市场均价中，猪肉为每公斤 15.02 元，鸡蛋 9.06 元，重点监测 28 种蔬菜均价 4.37 元。猪肉、鸡蛋价格较前日下降，蔬菜均价略升。数据反映全国批发环节的日度变化，不能等同泉州零售价格，也不是政府指导销售价。",
+      "urls": [
+        "https://www.moa.gov.cn/xw/zxfb/202612/t20261211_6490165.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：农业农村部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "农业农村部：12月10日：“农产品批发价格200指数”比昨天上升0.18个点",
+      "body": "农业农村部发布 12 月 10 日农产品价格监测，农产品批发价格 200 指数为 114.63，较前日上升 0.18 点，“菜篮子”指数为 114.79。全国批发市场猪肉均价每公斤 15.18 元、鸡蛋 9.08 元，重点监测蔬菜均价 4.36 元、水果 6.78 元；各品类涨跌不一。本条补收前一天未归档的日度监测，需与 12 月 11 日的数据分别对照，不能将全国批发均价作为本地门店的统一零售价。",
+      "urls": [
+        "https://www.moa.gov.cn/xw/zxfb/202612/t20261210_6490138.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：农业农村部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "农业农村部与江西省委省政府举行工作会谈",
+      "body": "农业农村部与江西省委省政府于 12 月 10 日举行工作会谈，讨论粮食生产、精准帮扶、农业科技和乡村建设等工作。部方表示将支持江西提升农业综合生产能力，抓好高标准农田建设运营管护，强化科技装备支撑，推动粮油均衡增产，并健全联农带农机制。双方提出加强部省协同，推进农业强省和革命老区乡村振兴；此次属于工作会谈部署，未公布可直接申报的具体资金项目。",
+      "urls": [
+        "https://www.moa.gov.cn/xw/zwdt/202612/t20261210_6490151.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：农业农村部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "农业农村部：2026中国水产学会范蠡学术大会在浙江德清召开",
+      "body": "中国水产学会范蠡学术大会于 12 月 8 至 9 日在浙江德清举行，围绕渔业科技前沿与产业需求交流。会议强调以创新驱动数字化、智能化和绿色转型，聚焦水产种业、智慧渔业、深远海养殖、疫病防控、营养饲料等领域开展关键技术攻关，通过装备升级和科技产业融合改善生产方式，同时加强青年科技人才队伍建设。本次是行业科技工作动态，不把大会方向当作已开放的科研项目申报。",
+      "urls": [
+        "https://www.moa.gov.cn/xw/zwdt/202612/t20261210_6490147.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：农业农村部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "农业农村部介绍北京平谷深化农业中关村与农科创新港建设",
+      "body": "农业农村部转载北京平谷深化农业中关村建设的消息，提出以国家农业科技创新港为核心，推进成果转化中试、产业研究院和高水平农业工厂建设。当地计划深化政府、科研机构和企业合作，推动设施农业、智慧农业等应用场景落地，并发展“农食一体、农医联动”的现代农业产业。有关安排属于区域发展方向，报道没有提供统一面向个人或企业的报名入口，具体项目仍需后续正式通知。",
+      "urls": [
+        "https://www.moa.gov.cn/xw/qg/202612/t20261210_6490162.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：农业农村部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "农业农村部：[河北]耕海牧渔，建设“蓝色粮仓”",
+      "body": "农业农村部转载河北唐山海洋牧场建设进展。当地依托近 230 公里海岸线和海域资源推进传统渔业转型，已创建七家国家级海洋牧场，覆盖约 4250 公顷，配套多功能平台和监测设备。下一步将优化海上牧场布局，发展资源养护、生态修复、种苗繁育、水产加工流通及服务保障等业态。报道反映既有建设与产业发展方向，没有发布面向个人的养殖补贴或新增招录条件。",
+      "urls": [
+        "https://www.moa.gov.cn/xw/qg/202612/t20261209_6490134.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：农业农村部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "农业农村部介绍榨菜国际标准确立通用名称 Zhacai",
+      "body": "农业农村部转载重庆涪陵榨菜产业博览会发布消息，国际标准 ISO 25166:2026 对榨菜规格与测试方法作出规定，并确立拼音名称“Zhacai”。该标准配套多语种译本，旨在改善国际贸易中名称、产品质量、规格与检测口径不统一的问题。活动同时披露年度订单和新品情况。资讯重点是标准与产业合作进展，不把企业订单等同于已实现收入，也不据未读标准正文补写具体检验限值。",
+      "urls": [
+        "https://www.moa.gov.cn/xw/qg/202612/t20261210_6490135.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：农业农村部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "农业农村部发布水生野生动物利用管理办法，2027 年 3 月起施行",
+      "body": "农业农村部公布《中华人民共和国水生野生动物利用管理办法》，旨在规范利用活动、保护并可持续利用相关资源。办法经 11 月 11 日部务会议审议通过，部长令落款为 12 月 4 日，官网于 12 月 11 日发布，正文明确自 2027 年 3 月 1 日起施行。页面元数据另将 12 月 4 日标作生效日期，与正文存在差异，本条以正文规定说明实施安排，具体许可等要求仍应查阅完整条文。",
+      "urls": [
+        "https://www.moa.gov.cn/govpublic/YYJ/202612/t20261211_6490163.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：农业农村部；内容类型：官方发布；政策状态：正式发布；正文规定 2027-03-01 施行，元数据日期有差异；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "农业农村部公告非主要农作物品种登记、变更与撤销结果",
+      "body": "农业农村部依据种子法和非主要农作物品种登记办法，公布第 1088 号公告：对马铃薯、油菜、花生、茶树等 27 种作物共 1486 个品种予以登记，对 15 种作物的 156 个品种变更登记，对黄瓜、番茄、西瓜、甜瓜、花生等五种作物的 90 个品种撤销登记。三类处理结果不能混为新增品种许可，具体品种应核对正式清单；本次不依据公告总量推断个别种子的销售或使用资格。",
+      "urls": [
+        "https://www.moa.gov.cn/govpublic/nybzzj1/202612/t20261210_6490144.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：农业农村部；内容类型：官方发布；政策状态：登记结果正式公告；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "商务部等8部门关于印发《数字贸易重点领域指导目录》的通知",
+      "body": "商务部等八部门印发《数字贸易重点领域指导目录》，用于明确数字贸易发展导向，供各地、各部门结合实际开展支持工作参考。通知在 12 月 9 日公开，文件落款为 11 月 25 日，相关主体包括商务、宣传、网信、工信、文旅、金融、数据和外汇部门。目录另以 PDF 附件提供，本次未读取全部分类细项；该通知不是补贴兑现细则，不能直接据此认定某项业务已经获得资金资格。",
+      "urls": [
+        "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_1a2a252556fb4ff9be75feed4d038acf.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：商务部；内容类型：官方发布；政策状态：正式印发；目录附件未完整核验；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "商务部服贸司负责人解读《数字贸易重点领域指导目录》",
+      "body": "商务部服贸司解读数字贸易重点领域指导目录，说明该目录是落实数字贸易改革创新意见的配套举措，可供部门推进工作、企业识别业态模式时参考。解读指出，云计算、大模型、生成式 AI 等新业态不断出现，数字贸易的内涵和范围正在扩展，发布目录意在形成更清晰的发展指引。此条记录政策出台背景这一新增解释，不把目录本身等同市场准入许可或具体财政扶持承诺。",
+      "urls": [
+        "https://www.mofcom.gov.cn/zwgk/zcjd/art/2026/art_1ec2167b04074bc6b3bac9b457b7d17d.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：商务部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "文化和旅游部：我国新增4个联合国旅游组织“最佳旅游乡村”",
+      "body": "文化和旅游部发布消息，联合国旅游组织于 12 月 10 日在阿根廷公布 2026 年“最佳旅游乡村”名单，浙江径山村、安徽西溪南村、海南博后村、云南芒景村四个中国乡村入选，全国累计达到 23 个。报道结合禅茶、徽文化、黎族民居等资源，介绍文化保护、民宿、研学与乡村产业融合的实践。本次属于国际评选结果发布，不是正在受理的村庄申报通知，也不代表所有示范经验可直接复制。",
+      "urls": [
+        "https://www.mct.gov.cn/whzx/whyw/202612/t20261211_967903.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：文化和旅游部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "文化和旅游部：全国星级饭店服务技能竞赛在南宁举办",
+      "body": "2026 年全国星级旅游饭店服务技能竞赛总决赛在南宁结束，来自 31 个省区市及新疆生产建设兵团的 32 支代表队、128 名选手参赛。活动自 7 月启动，带动近 60 万从业人员岗位练兵，强调以赛促学、促训与促建，提升高品质住宿及入境旅游接待服务。该发布反映技能人才培养与行业服务质量建设进展，赛事已进入结果报道阶段，不作为仍可报名的竞赛或招聘机会推送。",
+      "urls": [
+        "https://www.mct.gov.cn/whzx/qgwhxxlb/gx/202612/t20261210_967892.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：文化和旅游部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "文化和旅游部：山东谋划文旅产业发展量质齐升",
+      "body": "山东印发 2026 至 2030 年文化和旅游发展行动计划，提出推动产业智能化、绿色化和融合化，盘活存量资源、创新产品业态。重点包括提升景区与度假区品质、发展邮轮游艇和海岛度假、以文旅赋能城市更新，并丰富城郊微度假、银发和亲子产品。文化和旅游部本次介绍的是省级产业发展部署，2030 年为规划目标节点，具体项目申报、奖补标准和资格仍需另查正式实施文件。",
+      "urls": [
+        "https://www.mct.gov.cn/whzx/qgwhxxlb/sd/202612/t20261209_967886.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：文化和旅游部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "文化和旅游部：江苏推出丰富产品促冬季文旅消费",
+      "body": "江苏部署冬季文旅消费，自即日起至 2027 年 2 月底推出八类主题产品，安排七千余项活动、两千五百余场演出，并配套超亿元的平台补贴。内容覆盖非遗迎春、乡村年俗、演艺、美食、滑雪和温泉等场景，还推出十三条“寻味江苏”线路与团圆年味地图。报道的总补贴规模不等于每位游客可领取的额度，各平台和项目的具体参与条件、时间与领取规则仍需逐项核实。",
+      "urls": [
+        "https://www.mct.gov.cn/whzx/qgwhxxlb/js/202612/t20261209_967885.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：文化和旅游部；内容类型：官方发布；政策状态：冬季活动开展中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：活动总体持续至 2027 年 2 月底；具体补贴期限另核"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "文化和旅游部转发 12 月 10 日至 11 日全国公路气象预报",
+      "body": "文化和旅游部转发覆盖 12 月 10 日 20 时至 11 日 20 时的全国主要公路气象预报，提示西藏、新疆南疆西部山区、吉林东部等地有降雪或雨夹雪，部分西藏地区有暴雪；广东、福建南部、海南等地有中到大雨，广东局部沿海有暴雨，部分省区有雾。信息用于出行风险参考，属于限定时效的预报。具体道路是否封闭、车辆能否通行仍以当地交通实时管制为准。",
+      "urls": [
+        "https://www.mct.gov.cn/ggfw/cxts/glqxyb/202612/t20261211_967898.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：文化和旅游部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "文化和旅游部转载 12 月 9 日至 10 日公路气象预报，时效已结束",
+      "body": "文化和旅游部补发覆盖 12 月 9 日 20 时至 10 日 20 时的主要公路气象预报，记录东北部分地区大雪、华南沿海降雨和多地雾情，并列出可能受影响的高速及国道路段。该时效在本次 12 月 11 日检索时已结束，本条作为三天窗口内新公开的历史气象发布留存，不能用于判断今天道路状况。当天出行应查询后续预报和地方交通管制，不将旧预报包装成仍有效的即时提醒。",
+      "urls": [
+        "https://www.mct.gov.cn/ggfw/cxts/glqxyb/202612/t20261210_967888.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：文化和旅游部；内容类型：官方发布；政策状态：预报有效时段已结束；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：海南打造三条育人路径服务自贸港建设",
+      "body": "海南市场监管部门整合政府、高校和企业资源，探索标准化人才培养的三条路径：本科通识课程、专业内嵌微专业及职业教育产教融合。海南师范大学牵头的通识试点规划四门公共选修课，已有三门开课，突出阅读、实践与编写规程；三亚学院则在法学专业中增设市场监管标准化课程。该信息介绍教育试点落地，不是面向社会公开招录，也不据首届人数推断后续招生名额。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/df/art/2026/art_f6fa5a8f7d5f4826949935f7ea203c34.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：广州持续擦亮“食在广州”金字招牌",
+      "body": "广州市场监管部门将食品安全监管与企业服务结合，围绕标签合规、生产许可、委托生产和行业标准开展辅导。2026 年以来已举办九期现场培训，覆盖食品企业、小作坊管理人员及质量负责人四千五百余人，并针对高温杀菌乳等品类完善许可审查支持。报道同时介绍“湾区标准”参与情况，重点是靠前服务与风险预防；具体企业适用哪项标准，仍需结合产品类型和正式文本判断。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/df/art/2026/art_dd50c8456a8d47cc8a51188a874c9d99.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：长三角深化共治筑牢质量安全防线",
+      "body": "长三角召开产品质量安全共治会商会，交流区域联动抽查和获证企业证后监管经验。2026 年围绕纸餐具、学生服、安全帽、头盔、燃气调压器、探测器、充电器、电线电缆八类产品抽查 1992 批次，发现 73 批次不合格，并推进跨区域协同处置。三省一市还组织十四个市级局结对互查。内容属于监管成效与合作机制发布，不代表所有在售同类产品均存在相同问题。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/df/art/2026/art_d3c8f1f3353a4aadb881140a8d127d3d.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：贵州深入推进居民水电气计量收费专项整治",
+      "body": "贵州持续整治居民水、电、气计量收费问题，针对物业违规转供加价、表具漏检和部门职责交叉等难点，建立专班统筹和多部门协同机制。工作采用周调度、旬研判、月复盘及分级包片推进整改，并把计量科普、价格宣传和纠纷处置带进社区。报道反映自 2025 年以来的治理进展，本次不是全省统一调整水电气价格的通知，也未公布可普遍适用的退费金额。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/df/art/2026/art_136d9db8e6064e8882fbff300ec821ba.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：江西持续深化养老服务领域虚假宣传问题治理",
+      "body": "江西市场监管局印发通知，持续推进养老服务领域虚假宣传治理，将“护老防骗”由事后查处向事前预防延伸。举措包括在社区和养老机构探索监测点、把宣传纳入日常监管，揭示溯源旅游、封闭会销及私域直播中的诈骗套路，并通过 12315 和“你拍我查”等渠道征集线索。通知聚焦常态化防范与协同治理，不能把普通老年消费活动一概认定为违法，也不是新的养老补贴政策。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/df/art/2026/art_071930e9331142dbb196c8fceb1b05cf.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：河北扎实推动《条例》落地见效",
+      "body": "河北推动《市场监督管理所条例》落实，围绕标准化、规范化和专业化建设，形成省级统筹、市级衔接、县级落实的工作机制。省市场监管部门对接编制、财政、人社等部门，梳理二十余项具体举措，逐项明确责任与期限，并同步开展干部培训和社会宣传。该发布主要说明基层监管能力建设及实施安排，不是新设市场监管岗位的招考公告，也没有对外发布统一企业申请事项。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/df/art/2026/art_b57fe02d765e42b483abf4a243db27e6.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：让老年人的养老钱花得更明白--广西深入推进保健食品护老提升专项行动综述",
+      "body": "广西介绍保健食品护老提升专项行动，建立监管、执法、宣传和产业服务等协同机制，对全链条风险分类分级、闭环处置。工作一方面严把生产许可与备案入口，为企业提供前置指导，另一方面聚焦直播、私域、旅游和会议销售等涉老场景开展监测与执法，累计监测保健食品广告二万余条。报道呈现监管与优质供给并重的做法，不把保健食品等同药品或疾病治疗方案。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/df/art/2026/art_ae12a67fc8c34fac9f6fcbf62f42d0ae.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：川渝特殊食品安全突发事件应急处置演练在重庆举行",
+      "body": "川渝在重庆举行特殊食品安全突发事件应急处置演练，以保健食品非法添加造成群体不适为模拟情景，检验跨省协同与多部门处置能力。演练设置监测预警、信息报告、先期处置、检验溯源、跨省执法和善后等环节，结合视频、现场实演与知识竞赛开展。需要注意，报道中的受害情景为演练设定，并非本次发布了真实群体性事件；信息重点是完善应急流程和区域联动机制。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/df/art/2026/art_45d9621f83f04b3f8e9cb3d79800d806.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：宁夏因地制宜优化消费环境",
+      "body": "宁夏开展“优化消费环境月”，将制度规范、放心消费主体培育、普法和执法整治结合，提升区域消费环境。市场监管部门出台依法处置牟利性投诉举报认定规则，区分正常维权与恶意索赔，同时推动放心消费单元及集聚区培育，试运行全国 12315 平台相关功能，将地理标志产品经营主体纳入重点培育范围。该发布介绍地方治理安排，不意味着普通消费者依法投诉的权利受到普遍限制。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/df/art/2026/art_e88f60b8508946af94a21f14229ae5f8.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：鄂湘赣市场监管协同3年跨区域调处消费纠纷170余件",
+      "body": "鄂湘赣三省市场监管协同会议总结三年工作，已累计调处跨区域消费纠纷一百七十余件，并审议通过 2027 年重点事项清单，发布十一项典型实践。合作涉及营商环境、质量基础支撑、市场安全和放心消费等领域，旨在形成长江中游区域联动机制。上述成效对应自 2023 年以来的累计情况，不能理解为本月新增案件；新年度清单属于部门协同安排，不等同企业奖补政策。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/df/art/2026/art_63ac15d78c91420384bde6bfac13ced9.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：市场监管总局以“一表一码、一表一档”推进电能表智慧管理",
+      "body": "市场监管总局印发电能表计量智慧管理工作指南，从基本信息、属地管理、用量分析、状态预警和问题销号五个维度明确生产、检定、管理、使用各环节责任。供电企业需为每只电表建立唯一电子档案，保障数据真实完整，并实施分级访问控制与操作审核；管理和监管平台按统一接口共享必要信息。指南重点在事前预防、动态监测与闭环处置，不是电价调整通知或普遍更换电表的要求。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/mtjj/art/2026/art_52b60551543e4bdc91d4cd70752b9c54.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：我国强化婴幼儿服装化学物质限量管控",
+      "body": "市场监管总局发布《机织婴幼儿服装》国家标准 GB/T 33271--2026，适用于 36 个月及以下婴幼儿的相关服装。标准从绳带附件、化学物质和服用质量三个维度加强要求，重点控制重金属、邻苯二甲酸酯等物质，并规范面辅料、拉链与装饰物使用，考核附件连接牢固性及洗后表现。当前资讯仅说明推荐性国家标准的发布内容，具体实施日期和检验数值应再查标准全文。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/mtjj/art/2026/art_5baf926ecee944f58f279ba346e32e02.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：消费品国家标准升级方案发布 以标准提振消费",
+      "body": "市场监管总局发布 2026 至 2028 年消费品国家标准升级工作方案，提出到 2028 年制修订重点标准四百项以上，新修订升级比例超过 30%，主要消费品标准与国际标准一致性程度保持在 95% 以上。任务覆盖家具纺织、智能家居、户外与宠物用品、节能降碳等方向，通过品质、安全和绿色要求支撑消费升级。这些是未来工作目标，不应当作四百项标准已经全部发布或即刻强制实施。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/mtjj/art/2026/art_a3a7badb18104b2c8d658e2a8a21428d.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-09；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：市场监管总局发布海口市建筑业协会组织22家混凝土生产企业达成并实施垄断协议案行政处罚决定书",
+      "body": "市场监管总局公布海口市建筑业协会组织 22 家混凝土企业达成并实施垄断协议案的行政处罚决定书。案件由海南市场监管部门于 2019 年 9 月立案调查，2026 年 11 月 9 日作出处罚，本次于 12 月 10 日对外发布相关文书。当前属于执法决定公开阶段，与新规征求意见或企业申报不同；具体处罚对象、认定事实和罚款金额载于附件，本次未展开，因而不推算处罚总额或各企业责任。",
+      "urls": [
+        "https://www.samr.gov.cn/zw/xzcfjd/art/2026/art_249bd82bf936475eab7427d9557028f7.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：行政处罚决定公开；附件未完整核验；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家统计局公布 2026 年粮食产量同比增长 1.0%",
+      "body": "国家统计局公布，全国 2026 年粮食总产量约 7.22 亿吨，比上年增加约 747 万吨、增长 1.0%；粮食播种面积增长 0.2%，单位面积产量增长 0.9%，表明面积稳定与单产提升共同支撑增产。公告同时列出分季节、分品种和分省数据，并说明部分数据因修正和四舍五入存在细微差异。相关结果基于全国三十一个省区市调查，不可直接外推为每一种作物或每一个地区都同步增产。",
+      "urls": [
+        "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261211_1966059.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：国家统计局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家统计局解读粮食丰收：面积稳定、单产提升与玉米增产发挥作用",
+      "body": "国家统计局农村司解读全年粮食生产，指出价格、补贴和保险等收益保障，以及耕地保护、优良品种、水肥一体化和农机技术共同支持增产。全国粮食亩产首次突破 400 公斤，玉米面积和产量增长是重要因素，但豆类面积、单产与总产量均有所下降。解读为产量公告补充原因与结构变化，不能把既有支持措施理解成今天新开放的补贴申请，也不将全国均值当作单户收益保证。",
+      "urls": [
+        "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261211_1966058.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-11；来源主体：国家统计局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家医疗保障局：关于2026年第三批参照药预沟通药品信息公示",
+      "body": "国家医保局公示 2026 年第三批参照药预沟通药品信息，拟择期组织沟通工作，本次名单覆盖截至 11 月底企业申请的药品。公示时间为 12 月 10 日至 17 日，社会各界可对资格条件与相关信息实名提出意见，并附证明材料。当前是名单信息公示，不是医保目录纳入、价格批准或药品上市许可；附件未逐项展开，不能据此认定某药已取得参照药资格或医保报销资格。",
+      "urls": [
+        "https://www.nhsa.gov.cn/art/2026/12/10/art_109_23623.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：国家医疗保障局；内容类型：官方发布；政策状态：药品信息公示中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-17，未注明具体时刻"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家医疗保障局举办学习贯彻党的二十届五中全会精神专题培训班",
+      "body": "国家医保局于 11 月 23 日至 12 月 4 日举办两期专题培训，每期五天，通过授课、自主学习、现场教学与学员论坛结合，学习党的二十届五中全会精神。培训要求把理论学习与医疗、医保、医药协同治理、多层次保障体系和改革任务相结合，补齐履职能力短板，守牢基金与民生底线。该信息于 12 月 10 日发布，属于已结束的内部培训，不是公众正在报名的课程或新的报销政策。",
+      "urls": [
+        "https://www.nhsa.gov.cn/art/2026/12/10/art_14_23625.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-10；来源主体：国家医疗保障局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：“何以青年”省直机关青年专题学习会在榕举办",
+      "body": "福建省直机关青年专题学习会于 12 月 8 日在福州举行，近百名机关团干部与青年代表参加，七名代表结合岗位实践交流纪律作风、基层履职和廉洁干事体会。活动围绕党的二十届五中全会及省第十二次党代会精神，强调把理论学习转化为岗位建功和解决群众具体问题的行动。该信息于 12 月 11 日公开，属于机关学习活动记录，不包含面向社会青年统一报名或招录安排。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261211_7261717.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：学习贯彻福建省第十二次党代会精神省委宣讲团在泉州、南平、龙岩、厦门钨业、团省委宣讲",
+      "body": "福建省委宣讲团在泉州、南平、龙岩及相关企业、群团单位开展省第十二次党代会精神宣讲。泉州报告会于 12 月 10 日举行，结合过去五年成效、未来发展形势及目标任务进行解读，提出传承发展“晋江经验”、立足现代产业集群和县域产业链，以数智赋能促进民营经济与创新发展。报道属于多地贯彻落实动态，不把宣讲中提出的产业方向当作已经公布的专项申报条件。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261211_7261719.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：我省前11个月出口突破万亿元大关",
+      "body": "福建前 11 个月外贸进出口 1.88 万亿元，同比增长 9%，其中出口 1.09 万亿元、增长 3.3%，进口 7869.6 亿元、增长 18%。民营企业进出口 1.19 万亿元，占比 63.2%，对共建“一带一路”国家进出口超过万亿元。11 月单月进出口同比增长 16%，延续两位数增势。数据来自福州、厦门海关统计，反映不同统计周期的贸易表现，不等同于所有行业或企业订单同步增长。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261211_7261720.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：平潭水下文物保护立新规",
+      "body": "平潭旅文、公安、海事与海警四方于 12 月 10 日签署水下文物保护执法协作协议，明确线索共享、联合巡查、案件移送协办和应急联动流程。当地将围绕海坛海峡水下遗址等重点区域，推动涉水监控与船舶信息共享，健全人防、物防、技防协同体系。该信息是跨部门保护机制的新进展，协议并不意味着相关海域向公众开放采集或水下作业，具体活动仍需遵守文物与海域管理要求。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/mszx/202612/t20261211_7261738.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：福建育成首个鲜食余甘子新品种",
+      "body": "福建省农科院果树研究所自主选育的“福饼 5 号”鲜食余甘子在惠安通过现场考察鉴定。专家认为该品种中熟、较丰产稳产，果实大、质脆，酸涩味较淡；现场测产中，高接四年树平均株产 15.4 公斤、亩产 924 公斤，比对照品种增产约 79%。它被认为适宜泉州、漳州等产区。上述产量来自特定试验条件，不代表各地种植均可达到，也不把现场鉴定等同完整商业推广承诺。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/mszx/202612/t20261211_7261737.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：“侯官文化与新时代卓越工程师培养”分论坛举办",
+      "body": "“侯官文化与新时代卓越工程师培养”分论坛在福州大学举行，围绕科学精神、工程实践和人才培养展开讨论。嘉宾结合福建船政学堂“厂校合一”等历史经验，探讨大中小学贯通的科创育人路径，并通过结对科技工坊及专题报告推动青少年实践。此次发布反映论坛活动与教育探索，不能据此认定已开设新的学历专业、招生计划或面向社会的工程师认证课程。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/mszx/202612/t20261211_7261732.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：我省出台校企合作实施办法",
+      "body": "福建六部门联合印发职业院校校企合作实施办法，适用于省内依法设立的中高等职业学校、职业本科院校及登记注册企业。办法提出建立职业教育供需信息共享与预警机制，发布产业人才需求和专业设置预警，支持围绕人才培养、技术创新、就业创业等事项合作，并设置闽台合作条款。该安排旨在规范产教融合与协同育人，具体项目支持需结合配套细则，不能直接推断所有合作均有财政补贴。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/mszx/202612/t20261211_7261731.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：返乡路上，福建邮政送出六份“暖心礼”",
+      "body": "福建启动返乡人员关爱活动，持续至 2027 年 3 月，面向返乡人员和快递从业者提供交通、寄递等服务。邮政方面定向向快递员提供最高 500 元返乡火车票补贴，共三千份；另有持返乡交通凭证抽奖、指定支付购票优惠和包裹寄递补贴。各项对象、名额与条件不同，不能把最高额度当作人人可领。原文未列出每项精确办理截止时刻，应向具体网点核实，不作为立即申领承诺。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/mszx/202612/t20261211_7261727.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省人民政府；内容类型：官方发布；政策状态：活动已启动；各子项目具体条件待核；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：总体持续至 2027 年 3 月；未给出各项精确截止日"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：第九届珠江流域水生态环境研讨会在榕举行",
+      "body": "第九届珠江流域水生态环境研讨会在福州召开，围绕陆海统筹、流域治理与跨区域协作交流。主旨报告讨论水环境综合治理、美丽河湖、智慧监测等方向，专题研讨涉及生态修复、面源污染防治和科研技术服务协同。联合研究院由八省区相关研究机构及珠江南海局监测科研机构组建，旨在支撑流域治理。该信息属于学术与技术协作动态，不包含新一轮项目申报额度或采购条件。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/mszx/202612/t20261211_7261726.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：翔安国际机场领到《国境口岸卫生许可证》",
+      "body": "厦门机场海关向翔安国际机场候机厅核发公共场所国境口岸卫生许可证，表明其相关卫生指标达到国家标准，为后续开航运营提供保障。该许可属于对外开放口岸内有关公共场所经营服务的法定准入凭证。报道还介绍首期商业面积约 2.5 万平方米、商业项目一百六十余个及装修进度。取得卫生许可只是运营准备的一项条件，不能据此认定机场已经全面开航或所有商业项目均已营业。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/mszx/202612/t20261210_7261127.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府关于G1534厦金高速厦门本岛至大嶝岛段（厦门第三东通道）车辆通行费收费标准的批复",
+      "body": "福建省政府批复厦金高速厦门本岛至大嶝岛段车辆通行费标准。本岛至翔安机场、翔安欧厝至机场区间，客车单程每标准车次 25 元，货车及专项作业车 20 元；本岛至欧厝区间分别为 15 元、12 元。车型分类、收费系数、计费和差异化政策按现行高速公路规定执行。上述金额是标准车次基准，具体车型实际费用需结合系数与行驶区间计算，不能认定所有车辆一律同价。",
+      "urls": [
+        "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261209_7260912.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省人民政府；内容类型：官方发布；政策状态：收费标准获批；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府关于古田县2026年度第十批次农用地转用和土地征收的批复",
+      "body": "福建省政府批复古田县 2026 年第十批次农用地转用和土地征收，同意约 41.17 公顷农用地及少量未利用地转为建设用地，涉及大甲镇山里村、小甲村等集体土地，征收总面积约 41.52 公顷。批复要求按法定程序组织实施，做好补偿、安置和社会保障，依法缴纳相关费用并遵守供地政策。批准用地不等于征地补偿已完成，具体权利人与金额仍应依据后续实施公告核对。",
+      "urls": [
+        "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261209_7260898.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省人民政府；内容类型：官方发布；政策状态：用地转用与征收获批；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省发展和改革委员会 福建省民政厅 福建省财政厅关于进一步规范殡葬服务收费管理的通知",
+      "body": "福建发改、民政、财政部门进一步规范殡葬服务收费，实行项目清单与基础、非基础分类管理，禁止在清单外另立项目收费。遗体接运、存放、告别、火化和骨灰寄存等基础殡仪服务实行政府指导价，地方依法细化相关项目管理。通知自印发日起执行，有效期十年。具体收费金额仍由适用层级的价格政策确定，本条不能当作全省所有殡葬服务统一一个价格，也不能据未读附件推断全部项目免费。",
+      "urls": [
+        "https://fgw.fujian.gov.cn/zwgk/fgzd/sfgwgfxwj/202612/t20261210_7261624.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省发展和改革委员会；内容类型：官方发布；政策状态：已印发执行，有效期十年；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省教育厅：全省教育系统消防安全专项整治工作视频会议召开",
+      "body": "福建教育厅召开全省教育系统消防安全专项整治视频会议，部署岁末年初校园风险防控，强调压实学校主要负责人及全员消防责任。会议针对冬春用火用电集中、隐患交织等情况，要求落实教育系统安全生产管理责任，把消防工作贯穿办学治校全过程，避免重特大校园事故。该信息属于专项整治与风险防范部署，未提供统一面向社会的项目采购或招录条件，也不代表全省学校出现相同隐患。",
+      "urls": [
+        "https://jyt.fujian.gov.cn/jyyw/jyt/202612/t20261210_7261152.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省教育厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省教育厅关于公布福建省大学生创新大赛(2026)获奖名单的通知",
+      "body": "福建教育厅公布 2026 年大学生创新大赛获奖结果，涵盖高教主赛道、青年红色筑梦之旅、产业命题、职教和萌芽等赛道。高教主赛道评出金奖 110 项、银奖 121 项、铜奖 120 项；其他赛道另有项目和导师奖励。结果经过高校组织、专家评审和网站公示形成，目的是促进创新创业教育和实践。当前为正式获奖名单发布，不是新一轮报名，本次不把获奖项目与财政资助金额直接对应。",
+      "urls": [
+        "https://jyt.fujian.gov.cn/xxgk/zywj/202612/t20261210_7261498.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省教育厅；内容类型：官方发布；政策状态：获奖结果正式公布；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省教育厅关于开展2027年福建省高职院校分类考试招生职业技能赋分工作的通知",
+      "body": "福建启动 2027 年高职分类考试招生职业技能赋分网上申报，平台于 12 月 10 日开放，考生须在 2027 年 1 月 10 日前提交，逾期或截止后取得的证明不作当年赋分依据。建档单位于 1 月 15 日前审核、1 月 30 日前完成公示，并于 2 月 1 日前上报。申请仅适用于符合相关考试与技能条件的考生，不是普通职业资格积分；个人应尽早提交，给材料补正预留时间。",
+      "urls": [
+        "https://jyt.fujian.gov.cn/xxgk/zywj/202612/t20261209_7260887.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省教育厅；内容类型：官方发布；政策状态：申报中；适用主体：符合高职分类考试职业技能赋分条件的考生；截止日期：考生 2027-01-10 截止，原文未注明时刻；建档单位另有节点"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省教育厅：福建教育厅公示本科高校教育教学研究项目拟立项名单",
+      "body": "福建教育厅对 2026 年省级本科高校教育教学研究项目拟立项结果进行公示，范围包括委托项目与国赛激励项目。名单经过高校推荐和专家评审形成，公示时间为 12 月 10 日至 16 日。单位或个人有异议须提交实名书面意见和证据，单位意见还需盖章。当前仅为拟立项公示，不能视作项目全部正式获批或经费已经到账；详细项目与人员情况仍应逐项核对公开名单。",
+      "urls": [
+        "https://jyt.fujian.gov.cn/xxgk/gggs/202612/t20261210_7261368.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省教育厅；内容类型：官方发布；政策状态：拟立项公示中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-16，未注明具体时刻"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省教育厅：厅直属机关迅速兴起学习宣传贯彻党的二十届五中全会精神和省第十二次党代会精神热潮（二）",
+      "body": "福建教育厅介绍直属单位学习贯彻有关会议精神的工作安排。电化教育馆强调以信息化、数字化支持教学改革和教育治理；教育评估研究中心聚焦分类评价、专业与产业适配、成果转化绩效及职业院校办学能力评价；职教机构则结合岗位推动党建业务融合。该信息体现不同单位的职责落地，不是新发布的学校考核结果，也没有形成可供个人直接申报的新教育项目。",
+      "urls": [
+        "https://jyt.fujian.gov.cn/xxgk/jgdj/202612/t20261210_7261635.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省教育厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省科学技术厅：省科技厅研究部署安全生产工作",
+      "body": "福建科技厅研究部署系统安全生产，听取重点实验室、创新实验室和科技类校外培训机构等领域的风险情况汇报。会议指出，虽然总体形势平稳，仍须针对薄弱环节落实底线思维，防止麻痹侥幸与被动应付，将安全责任与日常管理结合。内容反映 12 月 8 日会议的工作要求，官网于 12 月 9 日发布，属于科技系统内部监管部署，不据此认定实验室已停运或培训机构被统一处罚。",
+      "urls": [
+        "https://kjt.fujian.gov.cn/xxgk/kjyw/stdt/202612/t20261209_7261119.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省科学技术厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省科学技术厅关于征集2027香港国际创科展参展项目和技术合作需求的通知",
+      "body": "福建科技厅征集参加 2027 香港国际创科展的项目及闽港技术合作需求，展会定于 2027 年 4 月 13 至 16 日举行，聚焦 AI、机器人、低空出行及未来科技。省内创新主体可填报征集表，将 Word 文件与盖章扫描件在 12 月 28 日前发送至通知指定邮箱。展位、运输和差旅由参展单位自理，支持政策需另行核对。这里是参展及技术合作征集，不是免费参展或保证获得补贴的承诺。",
+      "urls": [
+        "https://kjt.fujian.gov.cn/xxgk/tzgg/202612/t20261209_7261077.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省科学技术厅；内容类型：官方发布；政策状态：征集中；适用主体：福建高校、科研院所、企业等创新主体；截止日期：2026-12-28，未注明具体时刻"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省工业和信息化厅：闽台光电企业携手布新局",
+      "body": "福建工信厅介绍闽台光电产业链合作，以友达厦门厂区与两岸供应链为例，说明港口物流、生产距离和营商环境如何支持前后段协同。厦门火炬高新区新型显示产业链已集聚一百多家规上企业，本地配套率超过一半，台湾企业在面板和精益制造方面的积累与大陆产业配套形成互补。报道属于产业案例与合作趋势，不提供可直接申请的企业入驻条件，也不构成具体投资回报承诺。",
+      "urls": [
+        "https://gxt.fujian.gov.cn/zwgk/xw/jxyw/202612/t20261210_7261394.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省工业和信息化厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省工业和信息化厅：海峡风正劲 向智启新程",
+      "body": "2026 两岸企业家峰会年会于 12 月 8 至 9 日在厦门举行，八百余名工商界人士围绕产业数智化、制造、生物科技、现代服务、通信和能源环保等领域交流。报道聚焦“十五五”背景下的产业合作与转型机遇，强调通过两岸优势互补形成成长新动能。该发布反映峰会讨论和合作方向，不能把与会者观点等同政府已出台的新扶持措施，也不据此补写未公布的项目名单和申报额度。",
+      "urls": [
+        "https://gxt.fujian.gov.cn/zwgk/xw/jxyw/202612/t20261210_7261393.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省工业和信息化厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省工业和信息化厅：工业文化系列活动第二场走进三明",
+      "body": "福建工业文化系列活动第二场于 12 月 8 日走进三明，一百八十余名冶金、新材料企业负责人及劳模工匠交流行业精神与创业经验。活动结合三钢、厦门钨业等企业实践，并回顾省内工业遗产认定、工业旅游基地和融合项目建设。信息说明福建正在利用工业文化资源支持产业传承与文旅融合，不是工业遗产新一轮申报公告，报道中的累计认定数量也不能视为本次活动新增项目数。",
+      "urls": [
+        "https://gxt.fujian.gov.cn/zwgk/xw/jxyw/202612/t20261210_7261391.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省工业和信息化厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省工业和信息化厅：关于2026年福建省纺织鞋服新产品（第二批）的公示",
+      "body": "福建工信厅公示 2026 年第二批纺织鞋服新产品，经过组织申报、初审和专家审核，拟将丝韵亲肤紧赛纱等 25 款产品列入名单。公示期为 12 月 10 日至 16 日，有异议可向消费品工业处等渠道反馈。当前是拟入选结果公示，并非仍在接收新产品申报，也不能理解为所有拟入选产品均获得同一金额奖励。本次未完整展开附件清单，具体企业和产品仍应对照原文。",
+      "urls": [
+        "https://gxt.fujian.gov.cn/zwgk/gsgg/202612/t20261210_7261433.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省工业和信息化厅；内容类型：官方发布；政策状态：拟入选名单公示中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-16，未注明具体时刻"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省工业和信息化厅关于省级专精特新中小企业复核结果的公示",
+      "body": "福建工信厅公示省级专精特新中小企业到期复核结果：406 家企业拟通过并继续认定，282 家拟复核不通过并取消称号。名单内企业应核对名称及变更信息，必要时在梯度培育平台同步更新；公示期为 12 月 9 日至 15 日，异议须实名并附佐证。该阶段尚属拟处理结果，不能提前断言全部取消决定已生效；本次未逐家核验附件，企业应查询自身记录。",
+      "urls": [
+        "https://gxt.fujian.gov.cn/zwgk/gsgg/202612/t20261209_7261002.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省工业和信息化厅；内容类型：官方发布；政策状态：复核结果公示中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-15，未注明具体时刻；主题：数字经济"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省工业和信息化厅：2026年漳州市无线电管理局技术设备维修项目采购结果公告",
+      "body": "漳州市无线电管理局公布技术设备维修项目采购结果，12 月 10 日评审的三家供应商报价文件均通过资格与符合性审查，确定泉州川越科技有限公司中标，金额 17.64 万元。原采购公告于 12 月 1 日发布，本次属于采购流程进入结果公告阶段，与此前更正公告的信息性质不同。结果公示为一天，现已不宜作为仍可投标的机会；中标金额也不等同合同履行完毕或资金已经支付。",
+      "urls": [
+        "https://gxt.fujian.gov.cn/zwgk/czzj/xmaphzjxd/202612/t20261210_7261356.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省工业和信息化厅；内容类型：官方发布；政策状态：采购结果已公告；非投标窗口；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省工业和信息化厅：关于福建省人才政策综合宣讲会暨企业引才推介活动宣传保障项目采购的公告",
+      "body": "福建工信厅采购三所高校人才政策宣讲暨引才推介的宣传保障服务，预算不超过 7.82 万元，要求具备人力资源服务许可和相关活动经验，团队至少六人，并满足快速设计制作交付要求。密封报价须于今天 12 月 11 日 20 时前送达省工信厅人事处。项目是机构服务采购而非学生或个人招聘；时间紧且资质要求明确，不能仅凭产品或内容工作经验认定符合供应商条件。",
+      "urls": [
+        "https://gxt.fujian.gov.cn/zwgk/czzj/xmaphzjxd/202612/t20261209_7261113.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省工业和信息化厅；内容类型：官方发布；政策状态：采购报价中，今天截止；适用主体：有人力资源服务许可、三校同类活动经验及足够执行团队的机构；截止日期：2026-12-11 20:00"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省工业和信息化厅：工业和信息化部批准《人工智能 产品服务 模型管理平台技术要求》等213项行业标准",
+      "body": "福建工信厅转发工信部批准 213 项行业标准和 151 项行业计量技术规范的信息。标准包括《人工智能 产品服务 模型管理平台技术要求》，涉及化工、石化、有色、纺织、电子和通信等行业，其中通信标准 185 项；计量规范涉及光伏测试等多个产业。正文是批准事项的汇总，具体编号、技术内容及实施日期需要逐项查标准文件，不能把所有标准视为同一时点生效或统一为强制要求。",
+      "urls": [
+        "https://gxt.fujian.gov.cn/jdhy/gxsth/s/gxsd/202612/t20261209_7261058.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省工业和信息化厅；内容类型：官方发布；政策状态：行业标准及计量规范获批；逐项文本未展开；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省财政厅：省财政厅举行宪法宣誓仪式",
+      "body": "福建财政厅于 12 月 8 日举行宪法宣誓，十一名新任处级领导干部参加。仪式后要求增强宪法意识和依法理财能力，把法治要求贯穿财政资源配置、资金管理和履职用权，推动学习成果转化为治理效能。官网于 12 月 9 日发布这一机关活动动态，信息重点是干部依法履职与责任教育，不包含新设财政收费、税率调整或面向个人企业的补贴申请条件。",
+      "urls": [
+        "https://czt.fujian.gov.cn/zwgk/czxw/202612/t20261209_7260954.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省财政厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省财政厅：《福建省“十五五”财政规划》印发 部署五大领域重点任务",
+      "body": "福建财政厅印发“十五五”财政规划，围绕高质量发展、畅通宏观经济循环、共同富裕、治理效能以及统筹发展安全五大领域部署任务。规划强调发展财源、优化资金分配、提高使用效率、防范风险和从严管理，并与国家及省级发展规划衔接。它是未来五年财政改革和保障体系的总体安排，不代表每项资金已下达；企业或个人能否获得支持，仍须查具体预算和专项实施通知。",
+      "urls": [
+        "https://czt.fujian.gov.cn/zwgk/czxw/202612/t20261211_7261806.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省财政厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省财政厅：福建以制度创新为基层财政“减压赋能”",
+      "body": "福建财政介绍为基层减压赋能的制度探索，通过增加财力下沉、优化统筹和保障机制缓解部分市县财政紧平衡。省对市县均衡性转移支付由 2021 年约 151.75 亿元增至 2026 年约 200.67 亿元，县级基本财力保障奖补也持续增加，并探索专项资金统筹使用试点。报道反映跨年度财政管理安排，不是面向居民发放现金的新政策，也不意味着所有市县可自由改变专项资金用途。",
+      "urls": [
+        "https://czt.fujian.gov.cn/zwgk/czxw/202612/t20261209_7260952.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省财政厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省民政厅举行宪法宣誓仪式并举办宪法专题讲座",
+      "body": "福建民政厅举行宪法宣誓并举办专题讲座，面向新提任处级干部与新入职公务员开展法治教育，强调坚持法定职责和程序，用法治思维处理民政领域难题。活动结合党的有关会议部署，要求将宪法意识落实到履职、为民服务和依法行政中。该条是 12 月 8 日机关活动的公开记录，不是民政部门新一轮招聘，也不涉及新增社会救助补贴金额或领取程序。",
+      "urls": [
+        "https://mzt.fujian.gov.cn/yw/tpxw/202612/t20261209_7261096.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省民政厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省民政厅：省民政厅召开安全生产专题会议",
+      "body": "福建民政厅部署民政领域安全生产，要求压实监管部门与养老、儿童福利、救助管理、殡葬等机构的主体责任。排查重点包括消防设施、电气线路、燃气、食品卫生、疏散通道和易燃物，突出整治违规动火、消防值守不到位及生命通道占用等问题，建立责任人与整改时限台账。该信息是机构安全治理要求，不意味着全省机构被统一停业，也不能据此认定具体机构已经发生事故。",
+      "urls": [
+        "https://mzt.fujian.gov.cn/yw/mzdt/202612/t20261211_7261758.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省民政厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省自然资源厅：福建省委政研室发表文章：奋力谱写新福建建设实践续篇时代新篇",
+      "body": "福建自然资源厅转载省委政研室文章，系统解读省第十二次党代会报告的主题与未来五年工作要求。文章回顾此前新福建建设进展，强调持续围绕既定目标和新阶段任务推进中国式现代化福建实践，深化对发展形势、总体要求与重点任务的理解。该发布属于省级发展部署的理论阐释，不是独立的土地、海域或资金审批通知，不能据文章中的方向性要求推断个人或企业已经取得申请资格。",
+      "urls": [
+        "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261210_7261357.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省自然资源厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省自然资源厅：龙岩一储量中型银矿采矿权证获颁发",
+      "body": "龙岩市为连城县冠诚矿业坪上银矿颁发首次登记采矿权证，矿山银资源达到中型储量规模，并伴生金、铜、铅、锌等矿种。自然资源部门在储量地质报告、矿区范围划定和登记审批环节提前介入，提供探转采政策指导，支持资源转化为产业要素。该条反映特定矿山完成登记的进展，不代表周边矿区均可开采；后续生产仍须依法满足环保、安全和其他经营许可要求。",
+      "urls": [
+        "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261210_7261413.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省自然资源厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省自然资源厅：【一图一故事】冬闲田不眠 退果还耕忙",
+      "body": "福建自然资源厅介绍平和县芦溪镇推进“退果还耕”的做法，通过镇村分片包联、摸排低效园地和入户讲解政策，解决实施中的堵点并引导村民自愿申请。当地今年已落实相关面积 875 亩，报道展示冬闲期间整理种植现场。信息属于耕地保护与农业用地治理实践，不是所有果园必须统一退出的通知，也未给出可普遍领取的补偿标准，具体实施仍需对应地块与正式程序。",
+      "urls": [
+        "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261210_7261218.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省自然资源厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省自然资源厅：要素审批典型经验｜漳州：深耕窗口服务微改革 构建自然资源要素保障审批新范式",
+      "body": "漳州自然资源审批窗口公布要素保障服务改革经验，梳理规划许可、用地用海、矿业权和土地供应等事项，精简非必要材料，将原 62 大项 104 子项优化为 29 大项 72 子项，并统一办事指南。改革同时关注流程重塑、服务模式和内部管理，目标是提高重大项目落地效率。减少事项口径不等于取消必要许可或法定审查，申请人仍应按现行指南提供相应材料。",
+      "urls": [
+        "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261210_7261209.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省自然资源厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省自然资源厅关于注销厦门市陆海达测绘有限公司等3家单位测绘资质的公告",
+      "body": "福建自然资源厅公告，厦门市陆海达测绘、寿宁县中信测绘和福州福农勘测三家单位主动申请注销乙级测绘资质，主管部门依据管理规定予以注销。原证书涉及工程测量、不动产测绘或海洋测绘等不同业务范围。该处理属于申请注销，不能写成因违法而吊销；资质注销后的业务承接资格应重新核验，不可仅凭原证书曾在有效期内就继续认定其具备相关服务能力。",
+      "urls": [
+        "https://zrzyt.fujian.gov.cn/zwgk/gsgg/202612/t20261210_7261573.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省自然资源厅；内容类型：官方发布；政策状态：测绘资质已注销；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省自然资源厅关于中化明达（福建）地质勘测有限公司等6家单位测绘资质审批结果的公告",
+      "body": "福建自然资源厅公布六家单位测绘资质审批结果，涉及中化明达福建地质勘测等两家单位甲级资质延续，以及泉州市规划勘测研究院等四家单位乙级资质延续。经依法审查符合条件，主管部门决定准予许可，公告逐项列出证书、有效期与业务范围。不同单位许可等级和专业范围并不相同，不能把延续许可理解成全面新增所有测绘资格，采购或委托服务仍需核对具体许可项目。",
+      "urls": [
+        "https://zrzyt.fujian.gov.cn/zwgk/gsgg/202612/t20261210_7261571.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省自然资源厅；内容类型：官方发布；政策状态：延续许可获批；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省自然资源厅关于厦门亿力吉奥信息科技有限公司等9家单位测绘资质审批结果的公告",
+      "body": "福建自然资源厅对厦门亿力吉奥等九家单位测绘资质申请作出准予许可决定，其中两家为甲级延续、六家为乙级延续，另有一家申请专业类别变更。公告按单位公开证书有效期和业务范围，部分甲级资质包含航空摄影、地理信息系统、地图编制及互联网地图服务等。应区分延续与类别变更，不把九家单位的权限合并推断；具体项目是否可承接仍由各自证书范围决定。",
+      "urls": [
+        "https://zrzyt.fujian.gov.cn/zwgk/gsgg/202612/t20261210_7261570.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省自然资源厅；内容类型：官方发布；政策状态：资质延续及类别变更许可获批；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省自然资源厅：福建省海陆勘测有限公司等17家单位申请测绘资质主要信息公开",
+      "body": "福建自然资源厅公开福建省海陆勘测等十七家单位申请测绘资质的主要信息，内容涵盖甲乙级资质延续、专业类别变更等事项，并接受社会书面异议。名单中包括省内多地测绘与数字信息企业，公告逐一列明申请内容。当前属于申请信息公开，不等于这些申请均已审批通过，也不意味着原有范围自动扩大；异议办理和最终许可结果仍应以主管部门后续正式决定为准。",
+      "urls": [
+        "https://zrzyt.fujian.gov.cn/zwgk/gsgg/202612/t20261210_7261567.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省自然资源厅；内容类型：官方发布；政策状态：申请信息公开，尚非最终许可结果；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省生态环境厅：“砺兵-2026”福建省辐射技能大比武在榕举办",
+      "body": "福建在福州举办辐射技能大比武，来自核电企业、监测机构和生态环境部门的三十二支队伍、六十四名选手参赛。竞赛设置实验分析、现场监测和安全检查三个赛道，以实际监管场景考查能谱分析、失联放射源搜寻、污染测量及法规应用等能力，旨在提升辐射监管与应急实战水平。报道中的失联源搜寻属于模拟考题，不表示当地新发生真实放射源丢失事件。",
+      "urls": [
+        "https://sthjt.fujian.gov.cn/zwgk/sthjyw/stdt/202612/t20261210_7261657.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省生态环境厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省生态环境厅：十年砺剑铸铁军 八闽生态启新程--福建生态环境保护执法大练兵十周年创新实践（中国日报网）",
+      "body": "福建生态环境厅介绍十年执法大练兵实践，强调通过持续训练、能力建设和制度创新提升执法治理水平，服务生态保护与经济发展协同。报道回顾厦门筼筜湖、莆田木兰溪等治理基础，并披露相关练兵考评连续十年位居全国前三、部分举措获全国推广。内容属于跨年度经验总结，不能将累计成绩当作今年新增排名，也不据此认定所有地方环境风险已被消除。",
+      "urls": [
+        "https://sthjt.fujian.gov.cn/zwgk/sthjyw/jcdt/202612/t20261210_7261180.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省生态环境厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省生态环境厅人事信息掌上应用服务项目比选结果公示 2026-12-10",
+      "body": "福建生态环境信息中心公布人事信息掌上应用服务项目比选结果，12 月 10 日组织比选，推荐北京北大软件工程股份有限公司为供应商，价格 19.7 万元。公告说明此前比选信息于 12 月 7 日发布，结果公示期为一个工作日。该项目是机关人事信息应用服务采购，不是面向社会招聘工作人员；“推荐供应商”也应与合同签订、验收和付款分别区分，不把公告金额视为已完成支出。",
+      "urls": [
+        "https://sthjt.fujian.gov.cn/zwgk/gsgg/202612/t20261210_7261656.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省生态环境厅；内容类型：官方发布；政策状态：比选结果公示，非新采购报名；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省生态环境厅：生态环境部公布2026年10月全国环境空气质量状况 2026-12-11",
+      "body": "福建生态环境厅转发 2026 年 10 月全国空气质量情况，三百三十九个地级及以上城市 PM2.5 平均浓度为每立方米 23.4 微克，与上年同期持平；PM10 和臭氧平均浓度同比上升。平均优良天数比例为 90.1%，同比下降 3.6 个百分点，重度及以上污染天数比例为 0.5%。该数据对应十月份和全国平均，不代表福建今天的实时空气状况，也不能据单一污染物推断所有城市同步变化。",
+      "urls": [
+        "https://sthjt.fujian.gov.cn/zwgk/ywxx/dqhjgl/202612/t20261211_7261920.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省生态环境厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省住房和城乡建设厅：城市更新 生活“向新” | 高质量推进城市更新是城市现代化建设的重要抓手--关于上海历史性解决老城区居民“拎马桶”问题的调查与思考",
+      "body": "福建住建厅转载关于上海解决老城区无独立卫生设施住房问题的调查，讨论城市更新如何从居民具体需求出发，统筹空间改造、治理和生活品质提升。文章强调问需、问计和问效于民，把看似细小的如厕条件改善作为城市现代化的重要民生抓手。官网于 12 月 10 日转载，原文为 9 月报道，应区别首次发表与此次公开时间；其中上海做法不等于福建已出台相同改造补贴政策。",
+      "urls": [
+        "https://zjt.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261209_7261091.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省住房和城乡建设厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省住房和城乡建设厅：省住建厅开展全省“十五五”城市更新规划暨城市更新重要政策宣贯培训",
+      "body": "福建住建厅开展“十五五”城市更新规划和重要政策宣贯培训，围绕规划指标、重点任务及重大行动进行解读，并邀请台湾专家分享“问需、问计、问效于民”的实践。培训涵盖城市体检、老旧危旧住宅自主更新、完整社区和小微公共空间改造，还演示省级项目管理工具。该信息属于政策实施培训，不是新增资金申报窗口；地方推进项目仍应按各项正式文件和居民协商程序执行。",
+      "urls": [
+        "https://zjt.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261209_7261093.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省住房和城乡建设厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省住房和城乡建设厅建筑业安全韧性发展提升技术指导和评估服务项目中标公告",
+      "body": "福建住建厅公布建筑业安全韧性发展提升技术指导与评估服务项目中标结果，供应商为赛迪顾问，金额 39.6 万元。服务覆盖智能建造产业链调查、企业与园区培育、技术推广、招商政策研究、现场支持及评估成果等，要求在 2027 年 12 月 31 日前提交成果。此日期为服务交付期限，不是供应商报名截止；当前已经进入中标公告阶段，不能继续作为开放投标项目推荐。",
+      "urls": [
+        "https://zjt.fujian.gov.cn/xxgk/tzgg/202612/t20261210_7261322.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省住房和城乡建设厅；内容类型：官方发布；政策状态：中标结果公布；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：省商务厅推动对非零关税政策落地 助力闽企抢抓非洲市场新机遇",
+      "body": "福建商务厅与福州海关举办对非零关税政策培训，近百名外贸企业和服务机构代表参加，围绕适用范围、原产地规则、通关、单一窗口和金融服务提供辅导。活动帮助企业区分能否享惠、如何办理与风险控制，把政策理解转化为实际贸易操作。报道反映培训与落地服务，不能根据“零关税”标题推断所有涉非商品、所有交易方向或所有企业均自动享受同等待遇，仍需逐票核验原产地与规则。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/swdt/zwdt/202612/t20261210_7261445.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省商务厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅委托开展2026-2027年全省海空口岸数据采集分析运用辅助工作项目市场需求调查公告（二次）",
+      "body": "福建商务厅第二次调查 2026 至 2027 年海空口岸数据采集分析应用辅助项目需求，拟支持九个设区市所涉七个海港、四个航空口岸的报送监测、数据初核、月度分析和系统应用管理。合格供应商须按公告准备密封报价，12 月 16 日 17 时 30 分前送达指定办公室，快递以实际送达为准。该阶段是采购前市场报价与需求调查，不是面向个人招聘，也不代表采购合同已经确定。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/czzj/zbcg/202612/t20261210_7261484.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省商务厅；内容类型：官方发布；政策状态：市场需求调查，非正式中标或岗位招聘；适用主体：符合公告要求的服务供应商；截止日期：2026-12-16 17:30；主题：数字经济"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅委托开展福建空港口岸综合服务项目市场需求调查公告（二次）",
+      "body": "福建商务厅第二次开展空港口岸综合服务市场需求调查，拟在省商务厅与福州长乐机场提供文书流转、联络统筹、现场引导和团组通关辅助保障。预计年度任务量随重大外事活动变化，服务采用单人统筹联动模式。合格供应商须在 12 月 16 日 17 时 30 分前将密封报价送达指定办公室。公告征集的是服务采购报价，不是直接雇用个人，也不保证固定工作量或最终合同金额。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/czzj/zbcg/202612/t20261210_7261480.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省商务厅；内容类型：官方发布；政策状态：市场需求调查，非正式岗位招聘；适用主体：符合公告要求的服务供应商；截止日期：2026-12-16 17:30"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：泰国对涉华酚醛树脂启动反倾销调查",
+      "body": "福建商务厅发布贸易救济提醒，称泰国于 11 月 6 日对原产于中国大陆、台湾地区及印尼的酚醛树脂启动反倾销调查，涉及泰国税号 3909.40.90。公告原定要求利益相关方在发布后 30 日内书面提交意见和证据；按本次 12 月 11 日检索时间，该原定时段已过，不能把省级转载日期当成重新起算点。是否延期或采取后续措施仍需核对泰方正式公告，本条只记录调查动态。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/tzgg/202612/t20261211_7261885.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省商务厅；内容类型：官方发布；政策状态：调查已启动；原定反馈时段已过，后续状态待核；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：泰国对涉华镀锡钢板卷发起第一次反倾销日落复审调查",
+      "body": "福建商务厅通报，泰国于 11 月 13 日对涉中国大陆、台湾地区、欧盟和韩国的镀锡钢板卷发起第一次反倾销日落复审。公告列出相关泰国海关税号，涉及产品既包含卷材也包含非卷材。日落复审是针对既有反倾销措施是否继续的调查程序，与首次征税或立即取消措施不同。省级页面于 12 月 11 日发布，不能将转载日当作案件立案日；具体应诉要求及现行税负仍应核对泰方最新正式文件。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/tzgg/202612/t20261211_7261876.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省商务厅；内容类型：官方发布；政策状态：日落复审调查启动；具体应诉节点待核；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：越南对涉华冷轧不锈钢板启动反倾销调查",
+      "body": "福建商务厅提醒，越南工贸部于 11 月 6 日对原产于中国大陆、印尼和台湾地区、厚度不超过 3.5 毫米的冷轧不锈钢板材、卷材或带材启动反倾销调查。倾销调查期为 2025 年 10 月至 2026 年 9 月，损害调查追溯至 2022 年 10 月。利益相关方的时限按立案生效后工作日计算，不应从本次转载日重新起算；具体登记和答卷要求需核对越方正式公告及后续安排。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/tzgg/202612/t20261211_7261869.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省商务厅；内容类型：官方发布；政策状态：反倾销调查中；工作日期限待按越方规则核算；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：韩国对华固体氢氧化钠征收临时反倾销税",
+      "body": "福建商务厅发布韩国对涉华固体氢氧化钠征收临时反倾销税的信息，韩国相关公告于 11 月 6 日发布，不同大陆生产商和出口商适用税率不同：报道列示部分企业为 3.66%、22.21% 或 19.93%，大陆其他生产商和出口商为 17.58%。税率必须匹配具体企业及交易关系，不能统一套用某一家低税率；临时措施与最终裁定也应区分，实际适用仍须核对韩方最新正式公告。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/tzgg/202612/t20261211_7261832.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省商务厅；内容类型：官方发布；政策状态：临时反倾销措施；具体适用须核对正式税则；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：印度对涉华热转印纸作出反倾销终裁",
+      "body": "福建商务厅通报，印度于 12 月 1 日对涉中国和韩国热转印纸作出反倾销终裁，建议对中国产品征收五年反倾销税，税额为每千平方米 10.89 美元，并建议不对韩国涉案产品征税。公告列出主要与部分相关海关编码。这里是调查机关提出终裁建议，不能仅凭报道认定财政主管机关已经正式落地征税；企业应对照产品范围、税号及后续实施文件，避免把建议与生效措施混淆。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/tzgg/202612/t20261211_7261828.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省商务厅；内容类型：官方发布；政策状态：反倾销终裁建议，正式征税实施状态另核；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：印度对涉华丁基橡胶作出反倾销终裁",
+      "body": "福建商务厅发布印度对卤化丁基橡胶反倾销肯定性终裁信息，涉及中国、新加坡和美国。印度调查机关于 12 月 2 日建议征收五年反倾销税，其中中国生产商建议税额为每吨 358 美元，其他国家不同企业税额分别列示。案件主要涉及 40023900 等税号。该条应区分终裁建议和最终征税公告，不因省级转载就推定措施已全面生效；实际出口应核对产品定义、企业类别及印度后续正式文件。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/tzgg/202612/t20261211_7261825.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省商务厅；内容类型：官方发布；政策状态：反倾销终裁建议，实施文件待核；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：仙游创新模式入选商务部 《农村电商高质量发展案例集》",
+      "body": "仙游县农村电商模式入选商务部 2026 年高质量发展案例集，是福建本次入选的县域案例。当地围绕产业带、电商运营与人才培养建设县乡村服务网络，已有一个县域仓配中心、十个乡镇中转站和 271 个村级站点，并以“仙优汇”区域品牌连接工艺美术、鞋服和农特产品。案例展示公共服务、物流与产业协同，不是新一轮电商补贴通知，也不能据案例入选推断所有经营者均获得品牌授权。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/swdt/swyw/snyw/202612/t20261210_7261705.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省商务厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：作答“品质消费”共治之问",
+      "body": "福建举行“品质消费、共治同行”消费责任对话，监管部门、消协、消费者与企业围绕品质需求和权益保护交流。报道引用中消协调查，显示受访者对高品质商品和服务的付费意愿较高，并讨论如何在消费升级中兼顾供给与治理。相关比例来自特定调查样本，不能当作所有消费者的普遍行为或企业销量预测；本次是议题交流，不是形成了新的强制收费、认证或补贴制度。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/swdt/swyw/snyw/202612/t20261210_7261702.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省商务厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：“科学家精神耀濠江”系列活动在澳门举行",
+      "body": "“科学家精神耀濠江”系列活动在澳门举行，来自北京理工大学的专家围绕前沿科技、安全防护与人才培养开展公开讲座，并与师生交流；同日还有原创科学家精神舞台剧巡演。主办方表示将持续搭建内地与澳门科技交流桥梁，激励青少年学习科学、投身科技事业。该信息反映科普与文化交流活动，不是面向公众的科研岗位招聘，也未提供新的升学或资助资格。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/ztzl/mgahz/202612/t20261210_7261364.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省商务厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：第四届华侨华人助力“一带一路”高质量发展大会在澳门举行",
+      "body": "第四届华侨华人助力“一带一路”高质量发展大会于 12 月 9 日在澳门举行，来自海外侨界、青年与社会各界逾千人参加。大会讨论发挥华侨华人联系广泛的优势，促进经贸合作、文明交流和侨社协作，凝聚参与高质量共建“一带一路”的力量。福建商务厅本次转载的是会议动态与致辞观点，不是面向侨胞或企业的新一轮项目资助，也没有据此形成统一报名或投资承诺。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/ztzl/mgahz/202612/t20261210_7261362.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省商务厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：财政部在香港成功发行2026年第六期90亿元人民币国债",
+      "body": "财政部于 12 月 9 日在香港面向机构投资者招标发行 2026 年第六期人民币国债，总额九十亿元，认购倍数 3.59 倍。期限分为两年、三年、五年和十五年，金额分别为三十、三十、二十和十亿元，对应发行利率为 1.18%、1.20%、1.31% 和 1.83%。该条记录已完成的机构招标发行结果，不是面向个人开放购买的通知，也不能将这些发行利率视为其他理财产品的收益保证。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/ztzl/mgahz/202612/t20261210_7261348.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省商务厅；内容类型：官方发布；政策状态：机构招标发行结果公布；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：关于2026年度牛肉保障措施执行提示信息（十一）",
+      "body": "福建商务厅转载牛肉保障措施执行提示：截至 11 月 24 日，自阿根廷进口的相关牛肉数量已达该来源年度规定量的 80%。按既有公告，达到规定数量 100% 的第三日起，将在现行适用税率上加征 55% 关税。80% 是预警节点，不能据此认定加征已经触发；实际进口应核对后续数量公告和适用日期。本次转载日期与原提示发文日期不同，不把它作为重新计算配额的起点。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/flfg/dwmyx/202612/t20261210_7261475.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省商务厅；内容类型：官方发布；政策状态：进口数量阈值提醒；是否触发加征待查后续公告；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：中钢协表态：坚定支持商务部就欧盟碳关税公开征求意见",
+      "body": "福建商务厅转载中钢协支持商务部就欧盟碳边境调节机制及扩大适用范围征求意见的表态。协会指出，部分默认排放值与中国钢铁企业实际情况存在差距，可能增加合规成本，拟动员会员客观提供材料、反映影响。有关测算与判断属于协会在特定议题上的立场，应与欧盟正式规则和具体企业实测区分。该消息本身未列反馈精确截止日期，不能将其当作完整征求意见办理指南。",
+      "urls": [
+        "https://swt.fujian.gov.cn/jdhy/qtzcwjjd/202612/t20261210_7261487.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省商务厅；内容类型：官方发布；政策状态：行业意见及征求意见线索；精确办理节点待核；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：社评：中国机器人出口管制是“关闸断流”？",
+      "body": "福建商务厅转载评论，解释将部分高性能腿式机器人相关物项纳入出口管制并不等于所有机器人出口被禁止。文章围绕整机重量、速度、续航、跳跃和关节等阈值，讨论军民两用物项许可与普通消费、教学科研场景的区别，并称有关公告拟于 12 月 29 日实施。评论不是商品归类或许可证结论，企业必须逐项核对正式管制清单和性能参数，不能仅凭用途描述认定豁免。",
+      "urls": [
+        "https://swt.fujian.gov.cn/jdhy/qtzcwjjd/202612/t20261210_7261483.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省商务厅；内容类型：官方发布；政策状态：出口管制解读；实施安排及归类须核正式公告；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省商务厅：关于福建省商贸贷外贸贷企业池入池申请第三百一十五批名单的公示",
+      "body": "福建商务厅公示商贸贷、外贸贷企业池第三百一十五批申请入池名单，依据既有实施办法和推进通知进行，公示期为五日，期间单位和个人可以提出异议。当前只是企业池申请名单公示，不等于银行已经审批贷款、保证获得授信或财政资金已经兑现。具体企业载于附件，本次未逐家核验；原文仅写公示五日，没有精确终止时刻，不能自行推算到某个工作日时间点。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/czzj/zdxm/202612/t20261210_7261423.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省商务厅；内容类型：官方发布；政策状态：申请入池名单公示中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：原文为公示期五日，精确结束时刻未列"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省文化和旅游厅：书香暖新业 服务润民心--“八闽书房”建设成果惠及新就业群体",
+      "body": "福建“八闽书房”将数字阅读服务接入骑手阅读角，首批五个点位落地，现场布设智慧阅读平台二维码与主题电子书单。骑手可扫码使用数字资源，内容涉及职业成长、实用技能、权益保障、情绪沟通及文学阅读等，推动公共文化服务适配新就业群体碎片化时间。该发布说明服务场景和建设成果，不是向每位骑手发放现金补贴；具体资源访问仍需按平台实际开放范围使用。",
+      "urls": [
+        "http://wlt.fujian.gov.cn/wldt/btdt/202612/t20261210_7261328.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省文化和旅游厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省卫生健康委员会：福建医科大学附属协和医院思政短视频《心尖上的守护者》登上“思政中国”平台",
+      "body": "福建卫健委介绍协和医院短视频《心尖上的守护者》获“思政中国”平台展播，并回顾滇闽医疗协作救助先心病患儿的过程。文字材料记录此前专家筛查、跨地区转诊、手术救治及公益组织支持交通食宿等环节，呈现医疗与公益协同的做法。本次新信息是视频展播，救助行动发生于 2025 年，不可写作今天新启动的普遍资助项目，也不提供对具体患儿的治疗建议。",
+      "urls": [
+        "https://wjw.fujian.gov.cn/jggk/wsjsfc/sp/202612/t20261209_7261080.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省卫生健康委员会；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省卫生健康委员会：《中医药传统知识保护条例》专题宣传活动在榕举行",
+      "body": "福建开展中医药传统知识保护条例专题宣传，结合养生功法技能活动，通过展板、专家解读、快板和问答介绍保护范围、持有人权利及境外主体管理等内容。活动强调增强依法保护与传承意识，并提醒条例将于 2027 年 1 月 1 日施行。该发布属于法规宣传与实施准备，不是今天新设某项知识产权，也不表示所有民间疗法自动取得认证；具体权利义务应以正式条文为准。",
+      "urls": [
+        "https://wjw.fujian.gov.cn/xxgk/gzdt/wsjsyw/202612/t20261210_7261441.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省卫生健康委员会；内容类型：官方发布；政策状态：条例宣传；2027-01-01 起施行；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省卫生健康委员会：第八届全国卫生健康系统职业技能竞赛结核病防治技能竞赛决赛揭晓！福建代表队多个项目获奖",
+      "body": "福建代表队参加全国结核病防治技能竞赛决赛，六名选手在理论笔试、实践操作和团体竞答中获团体三等奖及部分个人奖项。决赛于 12 月 3 至 4 日在成都举行，参赛者来自疾控和定点医院，前期经过省级选拔与专题集训。该条反映专业队伍能力建设和竞赛结果，不能据获奖判断全省各机构诊疗水平相同，也不是公众正在报名的技能培训或医疗岗位招聘。",
+      "urls": [
+        "https://wjw.fujian.gov.cn/xxgk/gzdt/wsjsyw/202612/t20261209_7261081.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省卫生健康委员会；内容类型：官方发布；政策状态：专业竞赛结果公布；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省卫生健康委员会：沪榕携手 福州第二总医院脑机诊疗面向社会开放",
+      "body": "福建卫健委介绍福州市第二总医院神经精神病防治院的脑机接口与神经调控服务建设。医院在 2026 年 9 月引入上海市精神卫生中心相关名医工作室，并同步建设中心，当前神经调控室已面向社会接诊。正文仅提供机构服务开放信息，未说明适用人群、疗效、费用或医保范围，不能把它理解为所有失眠、焦虑或抑郁患者均适用的新疗法；具体诊疗应由接诊机构评估。",
+      "urls": [
+        "https://wjw.fujian.gov.cn/jggk/wsjsfc/sp/202612/t20261210_7261174.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省卫生健康委员会；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省卫生健康委员会：福建政和：统筹资源深化服务模式变革",
+      "body": "政和县深化医防融合网格化服务，在既有家庭医生签约基础上推出十一款个性化服务包，涵盖体检、体重和慢病管理等。居民按需选择后，可在县级医院获得相应服务，乡镇卫生院承担日常随访和健康教育，形成县乡协同。2026 年上半年十家乡镇卫生院累计签订个性化服务包 475 个。信息属于地方服务模式实践，各包内容和适用条件应单独核对，不能视作全民统一免费项目。",
+      "urls": [
+        "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261210_7261173.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省卫生健康委员会；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省卫生健康委员会：全省孤独症诊疗康复规范化技能培训班在莆举办",
+      "body": "福建在莆田举办儿童孤独症诊疗康复规范化培训，两百余名医疗和康复一线人员参加，围绕筛查、诊断、个体化干预和疑难案例交流。培训以相关筛查干预服务规范为依据，邀请专业机构专家授课，后续计划持续开展规范培训与学术协作。该活动面向从业人员提升能力，不是向所有儿童统一提供治疗或承诺康复效果；家庭如有需求仍应通过专业机构进行正式评估。",
+      "urls": [
+        "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261209_7260801.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省卫生健康委员会；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省卫生健康委员会：福建卫健系统3家单位获批设立博士后创新实践基地",
+      "body": "福建卫健委介绍省内新设博士后创新实践基地情况，本轮全省共有 74 家单位获批，其中卫健系统包括省疾控中心、四川大学华西厦门医院和三明市第一医院三家。基地建设为科研人才培养与实践协作提供平台，公告同时附全省名单。获批设立基地不等于立即公开招收博士后或提供固定待遇，本次未看到各基地具体岗位、人数、报名期限与录用条件，因此不能作为已核实可报名岗位推送。",
+      "urls": [
+        "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261210_7261442.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省卫生健康委员会；内容类型：官方发布；政策状态：基地设立获批，非具体岗位招聘；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省卫生健康委员会：刷手机会“刷”出痴呆吗？ 医生：功能性认知下降与器质性痴呆需区分",
+      "body": "福建卫健委转载医生对“手机痴呆”说法的解释，指出它并非正式医学诊断，应区分过度使用手机相关的功能性认知下降与器质性病变。报道通过临床个案提示，记忆或行为变化不能仅凭生活习惯判断病因，仍需专业检查。个案并不证明手机使用必然导致某种疾病，也不能反过来排除其他原因；本条仅记录官方健康科普发布，不针对个人作诊断或提供药物治疗方案。",
+      "urls": [
+        "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261210_7261140.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省卫生健康委员会；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省卫生健康委员会：全国妇幼保健机构建设发展优秀实践案例发布 福建两家医院入选",
+      "body": "国家卫健委妇幼健康中心公布妇幼保健机构优秀实践案例，二百个申报案例经形式审查与专家评审后选出四十五个，福建的厦门湖里区妇幼保健院、泉州市妇幼保健院入选。案例用于总结建设与服务经验，发挥示范推广作用，提升妇幼服务能力。当前为案例征集结果发布，不是医院综合排名或新项目申报，也不能仅凭入选就判断某家机构所有专科均具有同等优势。",
+      "urls": [
+        "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261209_7260916.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省卫生健康委员会；内容类型：官方发布；政策状态：案例评选结果公布；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省卫生健康委员会：“进医院、入科室、到病例” 中西医协同这么干",
+      "body": "福建卫健委转载综合医院中西医协同能力提升行动方案的信息，提出到 2030 年底基本形成高效协同格局，各省区市综合医院设置中医临床科室比例达到 98%，三级综合医院中药咨询或个体化用药指导等便民服务覆盖达到相关目标。方案同时强调处方点评和旗舰机构示范。以上属于未来能力建设目标，不代表所有医院现已达到，也不能据此自行联合用药，具体诊疗须由专业人员评估。",
+      "urls": [
+        "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261209_7260743.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省卫生健康委员会；内容类型：官方发布；政策状态：行动方案已公布，2030 年为目标节点；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省审计厅：荔城审计：聚焦抽样源头核查 助力筑牢统计数据质量防线",
+      "body": "莆田荔城区审计局在统计部门经济责任审计中，对住户、劳动力和农户投资等抽样调查开展源头核查。工作聚焦辅助调查员选聘培训与补贴、样本轮换替换的审批留档，以及原始记录和统计台账溯源，提出优化队伍、样本全周期管理和内部控制的建议。该信息反映审计监督方法，不是发布新的统计结果，也未确认所有受查样本均有问题，不应把风险排查事项当作既定违法事实。",
+      "urls": [
+        "http://sjt.fujian.gov.cn/zwgk/gzdt/ptdt/202612/t20261211_7261878.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省审计厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省审计厅：涵江审计：紧盯资金防线 护航重建攻坚",
+      "body": "涵江区审计局围绕灾后重建资金拨付、项目实施和补助发放开展监督，结合账实核对、现场踏勘和座谈检查修缮、基础设施抢修等项目。工作重点是资金是否及时规范、补助对象是否精准，并对发现的苗头问题即时反馈、推动制度完善，后续继续跟踪整改。该条属于监督部署与方法介绍，不是新发放救灾补助的申请通知，也未披露可适用于所有受灾家庭的补助额度。",
+      "urls": [
+        "http://sjt.fujian.gov.cn/zwgk/gzdt/ptdt/202612/t20261211_7261879.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省审计厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省审计厅：龙岩审计：以严的基调淬炼红土铁军",
+      "body": "龙岩审计系统介绍市县一体推进从严管理的做法，将党建、廉政和项目监督结合，细化责任清单，完善层级联动和巡察整改机制。不同县区采用周学习、月研判、季度督查或项目廉政包干等方式防范一线履职风险，并通过制度修订巩固整改。报道是系统内部治理经验总结，不是新处罚案件通报；所列风险点也不能直接等同有关地区已经发生的违法事实。",
+      "urls": [
+        "http://sjt.fujian.gov.cn/zwgk/gzdt/lydt/202612/t20261211_7261882.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省审计厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省审计厅：砺能强本领 笃行担使命 --泉州市审计局组织开展干部集中整训",
+      "body": "泉州市审计局组织干部集中整训，围绕政治理论与主责业务设置课程，涵盖经济责任审计、统计、宣传、网络安全、耕地和水土保持审计等重点领域。整训同时安排青年干部交流岗位体会和实践思路，强调补短板、规范工作及学用结合。该活动反映审计队伍能力建设，属于机关内部培训，并非面向公众开放的新职业资格课程，也未提供审计人员招聘名额或报名入口。",
+      "urls": [
+        "http://sjt.fujian.gov.cn/zwgk/gzdt/qzdt/202612/t20261211_7261873.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省审计厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省审计厅：古田审计：抓实审计整改 兜牢民生暖意",
+      "body": "古田县审计局推动民生资金问题整改，将追回违规资金与完善审核机制结合，重点关注借用资质申领、跨部门重复申报、退货不退补和资格把关不足等风险。整改措施包括实名核验、现场查验、学籍户籍比对及规范票据和退补业务，目标是从源头减少漏洞。报道属于已发现问题后的治理进展，不是取消所有正常补贴，也不能把其中列举的风险当作每个申请人均存在的行为。",
+      "urls": [
+        "http://sjt.fujian.gov.cn/zwgk/gzdt/nddt/202612/t20261211_7261871.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省审计厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省审计厅：三元审计：以研究型审计精准发力 抓实水利生态监督",
+      "body": "三元区审计局在水利部门自然资源资产离任审计中，将政策研究、多部门数据比对和现场核查结合，重点检查取水管理、税费征管、水土保持与生态流量保障。审计不仅寻找具体疑点，也分析巡查、执法闭环和制度机制原因，推动监管改进。该信息说明研究型审计如何开展，不是新增水资源收费通知或行政处罚结果，具体问题是否成立仍须以调查和正式认定为准。",
+      "urls": [
+        "http://sjt.fujian.gov.cn/zwgk/gzdt/smdt_15207/202612/t20261211_7261872.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省审计厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省审计厅：德化审计：联学共建聚合力 从严笃行促履职",
+      "body": "德化县审计局联合团县委、城联社举办专题辅导，围绕全面从严治党的战略考虑、总体要求和系统部署开展学习。活动以跨部门联学方式共享理论、经验与工作思路，并提出建立常态学习研讨机制，把纪律作风要求落实到履职。该发布属于机关内部党建与能力建设动态，不是面向企业或个人的审计项目申请，也没有据此形成新的公开招聘或经营许可要求。",
+      "urls": [
+        "http://sjt.fujian.gov.cn/zwgk/gzdt/qzdt/202612/t20261211_7261904.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省审计厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省审计厅：福州连江：深化审计成果运用 推动审计整改融入干部实绩考核",
+      "body": "连江县把审计整改落实纳入干部实绩考核的二十七项重点内容，构建审计、整改、督促、考核和成果运用联动机制。工作将问题、责任与时限清单对应到具体履职事项，统一整改核验标准与复核流程，向组织部门提供可核验的评价材料。信息重点是将监督结果转为责任约束，不能把纳入考核等同某位干部已经被追责，也不表示所有整改仅以一次材料报送就算完成。",
+      "urls": [
+        "http://sjt.fujian.gov.cn/zwgk/gzdt/fzdt/202612/t20261211_7261865.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-11；来源主体：福建省审计厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省市场监督管理局：关于2025年度福建省质量技术专业高级工程师评审结果的公示",
+      "body": "福建市场监管部门公示 2025 年度质量技术专业高级工程师评审结果，经评委会审议，拟确认五十二名人员具备相关任职资格。公示期为 12 月 10 日至 16 日，社会各界可通过信访、电话或来访向人事和纪检部门反映情况。当前属于评审结果公示，不是新的职称申报，也不能提前认为所有资格已完成最终确认；本次不转载全部姓名或推断任何人员的具体聘任待遇。",
+      "urls": [
+        "https://scjgj.fujian.gov.cn/zw/rsxx/202612/t20261210_7261171.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省市场监督管理局；内容类型：官方发布；政策状态：职称评审结果公示中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-16，未注明具体时刻"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省统计局：关于2025年度福建省高级统计师评审结果的公示",
+      "body": "福建统计部门公示 2025 年度高级统计师评审结果，经评审共有十五名人员拟具备任职资格，名单涉及漳州、泉州等地。公示时间为 12 月 9 日至 15 日，原文注明五个工作日，有异议可向统计职改办或纪检部门反映。这里是职称评审结果的社会监督阶段，不是再次开放申报或事业单位岗位招聘；具备职称资格与实际获聘职务、薪酬待遇应分别判断。",
+      "urls": [
+        "https://tjj.fujian.gov.cn/xxgk/rsxx/zcps/202612/t20261209_7260939.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省统计局；内容类型：官方发布；政策状态：职称评审结果公示中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-15，未注明具体时刻"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府关于第十一届福建省专利奖授奖的决定",
+      "body": "福建省政府作出第十一届省专利奖授奖决定，经省专利奖评审委员会评审，共授予四十四项专利奖项，其中特等奖一项、一等奖三项、二等奖十项、三等奖三十项。决定强调发挥获奖集体和个人的示范作用，围绕创新型省份与特色现代化产业体系推动科技和产业融合。当前是正式授奖结果，不能作为下一届报名通知或额外财政奖补已到账的证明；具体获奖项目应核对决定附列名单。",
+      "urls": [
+        "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261210_7261383.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-10；来源主体：福建省人民政府；内容类型：官方发布；政策状态：正式授奖决定；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省工业和信息化厅：当“晋江制造”遇上“世界超市”",
+      "body": "福建工信厅介绍晋江制造与义乌商贸渠道的对接，一年多来已设立三个“超级晋江”义乌选品中心，将本地制造端延伸到贸易选品与商贸前端，探索“制造基地加渠道枢纽”的合作模式。发布以县域制造与全球商贸重镇互补为切入点，展示产业链连接案例；网页可读文字仅有导语，本条据此概括已明确的中心数量与合作方向，不补写未读取的订单、成交额或企业入驻补贴条件。",
+      "urls": [
+        "https://gxt.fujian.gov.cn/jdhy/gxsth/s/gxsd/202612/t20261209_7261059.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省工业和信息化厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省住房和城乡建设厅：福建卫视新闻丨百姓看集中整治：整治物业服务领域突出问题 用心守护万家安居",
+      "body": "福建住建厅转载物业服务突出问题整治报道，文字简介说明纪检监察机关将物业领域群众投诉与矛盾较集中的问题纳入集中整治，通过统筹监督、压实监管责任推动解决服务堵点。网页主要内容为视频，当前仅核验到这段文字介绍，未播放核实各案例和成效数据。因此本条只记录整治主题与工作方向，不推断具体小区、收费金额或全省统一退费安排，也不把标题当作完整政策细则。",
+      "urls": [
+        "https://zjt.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261209_7260937.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省住房和城乡建设厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省住房和城乡建设厅：福州：古厝留侨韵 数字载乡愁",
+      "body": "福建住建厅介绍福州高校青年团队利用数字技术记录侨乡古厝，将三维激光扫描、VR 虚拟展厅与街巷数字还原结合，让传统建筑和地方文化以线上漫游方式展示。网页提供的是视频文字导语，本次仅据此概括技术路径与文化保存场景，未核验视频内具体团队、项目范围或完整成果。它是数字文化实践案例，不是历史建筑改造许可，也没有承诺面向所有村落的资助或免费建模服务。",
+      "urls": [
+        "https://zjt.fujian.gov.cn/xxgk/gzdt/sxdt/202612/t20261209_7260931.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-09；来源主体：福建省住房和城乡建设厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人民政府：增长22.93%！我市水利争取补助资金超11亿元",
+      "body": "泉州市水利局披露，2026 年以来累计争取上级补助资金 11.42 亿元，比 2025 年全年 9.29 亿元增长 22.93%，覆盖排涝、水闸除险、河流治理、水土保持、移民后扶等十九类项目。其中晋江下游区排涝获五亿元、移民后扶约 1.49 亿元。报道同时介绍项目储备和前期要素保障，属于资金争取与工程推进成效，不是个人可统一领取的水利补贴，也不等于全部工程已经完工。",
+      "urls": [
+        "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/202612/t20261211_3351255.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-11；来源主体：泉州市人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人民政府：市领导前往市政务服务中心医保窗口督导推进群众身边不正之风和腐败问题集中整治",
+      "body": "泉州市领导于 12 月 10 日到政务服务中心医保窗口，了解群众身边不正之风和腐败问题集中整治进展，督导医保基金管理突出问题治理。现场要求聚焦群众反映强烈的问题，通过精细服务、制度建设和针对性纠治守护医保资金。该发布是监督检查与治理工作动态，未调整参保资格、报销比例或缴费标准，也不能把督导活动本身作为具体机构发生基金违法行为的证据。",
+      "urls": [
+        "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/202612/t20261211_3351207.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人民政府：代表性示范项目！我市这一建设经验获全省推广",
+      "body": "南安市城区污水提质增效工程入选福建十五个代表性示范项目，建设经验将向全省推广。项目针对处理能力不足、收集不全和进水浓度波动等问题，结合水质净化厂、管网和再生水利用改善治理。此次遴选围绕雨污分流、空白区管网、病害修复、厂站设施及综合水环境等方向，属于示范项目结果发布，不是居民新申报窗口，也不意味着南安所有片区污水治理已全部达标。",
+      "urls": [
+        "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/202612/t20261210_3350792.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人民政府：市领导与泉州国亨化学有限公司董事长曾嘉雄一行座谈交流",
+      "body": "泉州市领导与国亨化学负责人座谈，围绕产业链精准招商、精细化工、新能源和新材料等方向交流，提出政企协同做好强链、补链和延链，并以更细致的政务服务支持产业发展。该信息反映 12 月 9 日的政企沟通与合作意向，没有公布具体新建项目审批、投资额度或财政支持条件，不能据座谈就推断双方已签署合同、项目已经落地或相关企业获得特殊政策。",
+      "urls": [
+        "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/202612/t20261210_3350777.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：泉州市人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人民政府关于印发泉州市“十五五”卫生健康发展规划的通知",
+      "body": "泉州市政府印发“十五五”卫生健康发展规划，依据国家、省市相关规划推进健康泉州建设，以老龄化、少子化等人口变化为重点，推动从治病为中心向人民健康为中心转变。规划强调人才引领、均衡普惠、优质高效和服务环境改善，并设定至 2030 年的发展目标。文件落款为 11 月 20 日，官网于 12 月 9 日公开，属于规划部署，不代表具体医疗服务和财政项目已经全面兑现。",
+      "urls": [
+        "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/zfxxgkml/srmzfxxgkml/ghjh/202612/t20261209_3350448.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：泉州市人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人民政府：关于集中组织开展十二月份全市消防安全夜查行动的通告",
+      "body": "泉州市安排 12 月份消防安全集中夜查，时间为 12 月 9 日及 24 日晚，重点检查人员密集场所和相关单位的严重火灾隐患。内容包括疏散出口和通道、电动自行车违规停放、阻碍逃生救援的门窗设施，以及消防车通道和作业场地等。12 月 9 日场次已过，24 日场次尚待开展；经营场所应持续自查整改，不能把集中检查日期理解为其他时间无需遵守消防要求。",
+      "urls": [
+        "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/202612/t20261209_3350595.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：泉州市人民政府；内容类型：官方发布；政策状态：专项夜查进行中；下一场为 2026-12-24 晚；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市科学技术局：2026-2027年泉州市企业创新能力提升专项 培训辅导（二次）竞争性磋商公告",
+      "body": "泉州市科技局对 2026 至 2027 年企业创新能力提升专项培训辅导开展第二次竞争性磋商，预算 46 万元，不接受联合体，供应商须符合采购及信用要求。磋商文件购买截至 12 月 16 日，每日办公时段办理；响应文件须于 12 月 21 日 15 时前递交，并需参加现场最后报价。项目是向合格机构采购培训服务，不能当作个人免费培训报名，也不代表投标即获得合同。",
+      "urls": [
+        "https://kj.quanzhou.gov.cn/xxgk/tzgg/202612/t20261209_3350516.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：泉州市科学技术局；内容类型：官方发布；政策状态：采购报名及文件获取中；适用主体：符合采购及信用条件的培训服务供应商；截止日期：文件获取 2026-12-16 17:30；响应 2026-12-21 15:00"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市工业和信息化局：泉州市工信局举办二十届五中全会精神专题辅导讲座",
+      "body": "泉州市工信局组织专题辅导，围绕党的二十届五中全会与全面从严治党要求进行解读，局机关和直属事业单位干部参加。会议要求将理论学习与新型工业化结合，聚焦智改数转、专精特新企业培育、工业园区标准化等重点业务，把学习成果落实到产业工作。该条属于部门学习和工作导向，不是这些业务领域新发布的企业申报通知，具体办理仍应以相关专项正式文件为准。",
+      "urls": [
+        "https://gxj.quanzhou.gov.cn/zwgk/gzdt/202612/t20261209_3350544.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：泉州市工业和信息化局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人力资源和社会保障局：泉州市劳动人事争议仲裁委员会泉劳人仲案字〔2026〕第265号公告",
+      "body": "泉州市劳动人事争议仲裁委员会就 2026 年第 265 号赔偿争议案公告送达仲裁裁决书，正文说明已作缺席裁决并驳回相关仲裁请求。公告同时列明领取文书、视为送达及不同当事人的救济途径，表明案件处于裁决送达阶段。该条仅概括公开程序进展，不转载劳动者身份信息，也不代替具体法律意见；各项期限依文书性质与送达时间起算，不能统一从本简报生成日计算。",
+      "urls": [
+        "https://rsj.quanzhou.gov.cn/zwgk/zxdt/tzgg/202612/t20261209_3350609.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：泉州市人力资源和社会保障局；内容类型：官方发布；政策状态：仲裁裁决公告送达；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人力资源和社会保障局：泉州市劳动人事争议仲裁委员会泉劳人仲案字〔2026〕第259号公告",
+      "body": "泉州市劳动人事争议仲裁委员会对 2026 年第 259 号劳动报酬争议案公告送达两份裁决书，其中包括解除劳动合同协议经济补偿等处理。公告区分相关裁决的效力与依法救济路径，并提示生效文书的履行及执行事项。此为针对特定案件的程序公开，不是面向所有劳动者发放补偿的新政策；本条不传播个人身份或逐项金额，具体权利义务和期限仍应核对相应裁决及合法送达情况。",
+      "urls": [
+        "https://rsj.quanzhou.gov.cn/zwgk/zxdt/tzgg/202612/t20261209_3350604.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：泉州市人力资源和社会保障局；内容类型：官方发布；政策状态：两份仲裁裁决书公告送达；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人力资源和社会保障局：泉州市劳动人事争议仲裁委员会泉劳人仲案字〔2026〕第200号公告",
+      "body": "泉州市劳动人事争议仲裁委员会公告送达 2026 年第 200 号裁决书，涉及劳动关系确认、绩效工资与解除劳动关系经济补偿，并对其他请求作出处理。公告针对特定企业与当事人的争议，属于裁决送达和后续履行程序，不是认定同一集团全部人员享有相同补偿。简报不转载劳动者姓名、住址等身份细节，具体责任主体、金额及救济期限须以正式文书与送达情况为准。",
+      "urls": [
+        "https://rsj.quanzhou.gov.cn/zwgk/zxdt/tzgg/202612/t20261209_3350601.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：泉州市人力资源和社会保障局；内容类型：官方发布；政策状态：仲裁裁决公告送达；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市自然资源和规划局：2026年泉州市土地储备专项债券市级审核及巡查技术服务竞争性磋商公告",
+      "body": "泉州市自然资源和规划局采购土地储备专项债券市级审核及巡查技术服务，采用竞争性磋商，要求符合采购、信用及特定资格条件，不接受联合体。磋商文件获取截至 12 月 17 日 17 时 30 分，响应文件截止为 12 月 21 日 14 时 30 分。项目属于专业技术服务采购，不是向公众发行债券或招聘个人；供应商需核对完整文件范围与资格，不将公告名称等同所有机构可无条件参与。",
+      "urls": [
+        "https://zyghj.quanzhou.gov.cn/xxgk/tzgg/202612/t20261209_3350676.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市自然资源和规划局；内容类型：官方发布；政策状态：竞争性磋商采购中；适用主体：符合采购资格及信用条件的供应商；截止日期：文件获取 2026-12-17 17:30；响应 2026-12-21 14:30"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市生态环境局关于泉州福兴220千伏输变电工程生态环境影响报告表的批复",
+      "body": "泉州市生态环境局原则同意福兴 220 千伏输变电工程按环评报告表及批复要求建设，项目位于晋江新塘，包含变电站、约五公里线路及相关间隔扩建。同意的前提是落实生态保护、污染防治和敏感目标避让等措施，具体规模和路径以核定报告表为准。环评批复不等于工程已完工或无需其他法定手续；本次未展开全部技术章节，不能据标题推断项目对所有周边区域均无环境影响。",
+      "urls": [
+        "https://sthjj.quanzhou.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wryjdgl/202612/t20261210_3350773.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市生态环境局；内容类型：官方发布；政策状态：环评报告表获批，附环保条件；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市生态环境局：泉州市晋江生态环境局关于委托开展晋江市海水养殖环境整治基本情况调查技术服务项目的询价公告",
+      "body": "晋江生态环境局询价采购海水养殖环境整治基础调查，最高限价 17 万元，约七万亩图斑，工作涵盖实地调查、APP 录入、矢量数据和报告。供应商须有相关工作经验，不接受联合体，报价材料需在 12 月 14 日 12 时前送达。调查要求年底前完成，报告于 2027 年 1 月 15 日前形成并通过审查；报价期限与成果期限不能混用，本次不是个人养殖补贴或岗位招录。",
+      "urls": [
+        "https://sthjj.quanzhou.gov.cn/xxgk/tzgg/202612/t20261209_3350711.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：泉州市生态环境局；内容类型：官方发布；政策状态：技术服务询价中；适用主体：符合采购条件且具调查能力的技术服务机构；截止日期：2026-12-14 12:00"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市生态环境局已受理建设项目生态环境影响报告书公示（老旧装置更新改造项目）",
+      "body": "泉州市生态环境局受理福建联合石油化工老旧装置更新改造项目环评报告书，项目位于泉港石化工业园区，12 月 10 日受理，12 月 11 至 24 日公示并征求公众意见，原文注明十个工作日。当前是报告书受理公开阶段，不是环评已获批准。报告书全文和公众参与说明在附件，本次未完整读取，不能推断污染控制细节或最终审批结论；公众可按原文渠道反馈意见。",
+      "urls": [
+        "https://sthjj.quanzhou.gov.cn/hjgl/hbsp/hpslqkgk/202612/t20261210_3351076.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市生态环境局；内容类型：官方发布；政策状态：环评受理公示，尚非批准；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-24，未注明具体时刻"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市住房和城乡建设局关于公布2026年度造价咨询企业成果文件质量检查结果的通知",
+      "body": "泉州住建局公布年度造价咨询企业成果文件质量检查情况，检查对象覆盖在泉执业的 227 家咨询企业，从规定期间完成的房建、市政项目中随机抽取可检成果文件 83 宗，其中房建 47 宗、市政 36 宗。检查采用随机选专家与项目方式，针对预算成果质量开展行业监管。检查对象数、可检文件数与问题数量含义不同，不应将全部对象认定不合格；具体评分和整改要求应查结果全文。",
+      "urls": [
+        "https://zfjsj.quanzhou.gov.cn/zwgk/zfxxgkzl/fdzdgknr/hjbhggwsaqscspypcpzldjdjcqk/202612/t20261210_3350845.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市住房和城乡建设局；内容类型：官方发布；政策状态：质量检查结果公布；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市住房和城乡建设局关于公布2026年度房建市政项目招标代理成果文件专项检查结果的通知",
+      "body": "泉州住建局发布房建市政项目招标代理成果文件专项检查结果，85 家企业存在符合时段要求的可检项目，共检查 85 份成果文件。其中评分九十分及以上五十二家，占约 61%，另有二十五家处于八十至八十九分。检查针对招标代理执业和成果文件质量，不是招标项目采购结果。不同评分及后续整改责任应按正式结果区分，不能将检查覆盖企业一概视为存在违法或资质失效。",
+      "urls": [
+        "https://zfjsj.quanzhou.gov.cn/zwgk/zfxxgkzl/fdzdgknr/hjbhggwsaqscspypcpzldjdjcqk/202612/t20261210_3350842.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市住房和城乡建设局；内容类型：官方发布；政策状态：专项检查结果公布；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市住房和城乡建设局：泉州市历史风貌保护利用工作联席会议办公室关于印发泉州市“原点守护”工程实施方案的通知",
+      "body": "泉州市印发“原点守护”工程实施方案，以乡村“原点建筑”为切入点保护城乡历史文化资源，强调保护优先、活态传承、村民主体和多元参与。方案统筹抢救性保护与活化利用、政府引导与社会参与，以及单体修缮和连片推进，守护文化根脉并盘活闲置资源。该条是保护利用工作的总体部署，不是任意改建历史建筑的授权，也未提供一概适用的个人修缮补贴额度。",
+      "urls": [
+        "https://zfjsj.quanzhou.gov.cn/zwgk/zfxxgkzl/fdzdgknr/ghjhfayj/202612/t20261209_3350691.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：泉州市住房和城乡建设局；内容类型：官方发布；政策状态：实施方案正式印发；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市交通运输局：厦门市交通运输局、泉州市交通运输局关于G15沈海高速泉厦段扩容工程特许经营项目市场测试方案的公告",
+      "body": "厦门与泉州交通部门邀请潜在社会资本参加 G15 沈海高速泉厦段扩容特许经营项目市场测试，拟采用 ROT 模式，报名时间为 12 月 11 至 16 日，需提交盖章报名表后按通知领取材料。公告明确测试不是正式招标，方案可修改，参加不获特殊优待，不参加也不影响后续投标资格。当前用于了解市场意愿和完善方案，不能写成已确定资本方或已经授予特许经营权。",
+      "urls": [
+        "https://jtj.quanzhou.gov.cn/zwgk/gsgg/202612/t20261211_3351209.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-11；来源主体：泉州市交通运输局；内容类型：官方发布；政策状态：市场测试，尚非正式招标；适用主体：潜在社会资本方；截止日期：2026-12-16，未注明具体时刻"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市农业农村局：市农业农村局召开2026年绿色食品证后监管工作会",
+      "body": "泉州市农业农村局召开绿色食品证后监管会议，针对部分主体质量体系、投入品使用和生产记录不规范的问题，要求强化动态巡查、年度核查与业务指导。获证主体应完善投入品全流程管理、生产追溯和质量监控，防止重认证轻运行，通过闭环整改维护品牌。该发布强调证后持续合规，不是新一轮绿色食品认证申报，也不能把个别问题外推为全部获证产品存在相同质量风险。",
+      "urls": [
+        "https://nyncj.quanzhou.gov.cn/xxgk/gzdt/202612/t20261210_3351040.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市农业农村局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市农业农村局关于公布2026年泉州市农产品产地初加工项目名单的通知",
+      "body": "泉州市农业农村局公布 2026 年农产品产地初加工项目名单，十家建设主体经自主申报、审核推荐和网上公示后入选，项目包括茶叶初制、蔬果商品化处理等。名单属于年度项目确定结果，不是仍在开放的新增申报，也不等于相关设施已建成验收或所有补助已支付。正文附各县区实施单位与项目类型，具体建设和资金安排仍应对照原申报通知及后续管理要求核实。",
+      "urls": [
+        "https://nyncj.quanzhou.gov.cn/xxgk/zfxxgk/fdzdgknr/tzgg/202612/t20261209_3350643.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：泉州市农业农村局；内容类型：官方发布；政策状态：项目名单正式公布；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市农业农村局关于2027年度市级农产品质量安全监测服务项目第二次事前询价公告",
+      "body": "泉州市农业农村局对 2027 年农产品质量安全监测服务第二次事前询价，监督抽检包含六百批次，涉及果蔬、粮食、茶叶、畜禽产品等，并对参数作调整。报价机构须具独立法人资格、CMA 与 CATL 认证及抽样能力，可按公告提交盖章报价，邮寄或专人送达须在 12 月 15 日 15 时 30 分前到达。该阶段是采购准备，不能视为已签订检测合同，也不是向个人招募检测兼职。",
+      "urls": [
+        "https://nyncj.quanzhou.gov.cn/xxgk/czzj/zfcggk/202612/t20261210_3350815.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市农业农村局；内容类型：官方发布；政策状态：第二次事前询价；适用主体：具独立法人资格、CMA 与 CATL 认证及抽样能力的机构；截止日期：送达 2026-12-15 15:30；电子提交按公告期核对"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市文化广电和旅游局：泉州市旅游饭店星级评定委员会关于2026年三星级饭店复核结果公示",
+      "body": "泉州市旅游星级饭店评定委员会公示三星级饭店复核结果，南安华侨大酒店、金鹿大酒店和中南大酒店三家均通过满五年期的评定性复核。公示期为 12 月 10 日至 16 日，原文注明五个工作日，异议可向委员会办公室书面反馈。该发布是既有三星级资格的复核结果，不是全部升级为更高星级或新一轮酒店申报；对具体服务体验、价格和经营状况也不作统一保证。",
+      "urls": [
+        "https://cbtb.quanzhou.gov.cn/zwgk/gsgg/202612/t20261210_3351034.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市文化广电和旅游局；内容类型：官方发布；政策状态：星级复核结果公示中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-16，未注明具体时刻"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市应急管理局：持之以恒推进全面从严治党 锻造忠诚干净担当应急铁军",
+      "body": "泉州市应急管理局开展专题学习讲座，围绕全面从严治党的战略考虑、任务举措和制度保障进行辅导，局机关与下属党支部干部参加。活动结合历史学习与岗位职责，要求把有关会议精神落实到队伍建设和应急履职中，锻造纪律与专业能力兼备的队伍。官网于 12 月 11 日发布 12 月 7 日活动信息，属于机关内部教育动态，不是新的灾情预警、事故处罚或社会招聘。",
+      "urls": [
+        "https://yjj.quanzhou.gov.cn/yjgz/yjyw/202612/t20261211_3351153.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-11；来源主体：泉州市应急管理局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市市场监督管理局：“你点我检”护食安，放心消费迎新春",
+      "body": "泉州市场监管部门发布春节食品“你点我检”征集信息，省级第十二期问卷于 12 月 9 至 31 日收集公众对生鲜果蔬、糕点、酒水饮料等食品抽检的意见。活动让消费者参与选择关注品类，提升节日期间监管针对性。发布还介绍此前合格备份样品定向捐赠困难群体的安排。参与问卷不等于个人样品一定获得检测，也不是给所有消费者发放食品补贴，具体抽检与捐赠由组织方依法安排。",
+      "urls": [
+        "https://scjgj.quanzhou.gov.cn/xxgk/tzgg/202612/t20261210_3351024.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市市场监督管理局；内容类型：官方发布；政策状态：公众意见征集中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-31，未注明具体时刻"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市市场监督管理局：《涉企收费违法行为处理办法》明年1月1日起施行 向乱收费说“不”！",
+      "body": "泉州市场监管部门解读《涉企收费违法行为处理办法》，该部门规章将于 2027 年 1 月 1 日施行，覆盖行政机关、事业单位、社会团体及特定经营者等收费主体。解读归纳利用行政权力、行政影响力、行业影响力和优势地位乱收费的典型情形，强调健全长效监管与保护企业合法权益。正式发布日和实施日应区分，不能将所有涉企收费一概认定违法，具体仍须看依据、主体和行为事实。",
+      "urls": [
+        "https://scjgj.quanzhou.gov.cn/xxgk/zcjd/202612/t20261210_3351038.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市市场监督管理局；内容类型：官方发布；政策状态：正式发布，2027-01-01 起施行；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市统计局：农普润童心 统计启新程 --丰泽区开展农业普查进校园宣传活动",
+      "body": "泉州丰泽区统计局走进小学开展第四次全国农业普查宣传，通过展板、咨询、折页、趣味问答与“小小普查员”角色体验，介绍普查目的、对象、内容和入户登记流程。活动旨在提升学生与家庭对统计工作的理解，扩大普查社会关注。该发布是校园科普实践，不是公开招募正式普查员，也没有要求学生对外收集居民数据；实际普查仍应遵循法定组织程序和信息保护要求。",
+      "urls": [
+        "https://tjj.quanzhou.gov.cn/ztzl/nypc/xqys/202612/t20261211_3351215.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市统计局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市医疗保障局：市医保局召开党组（扩大）会议传达学习贯彻省第十二次党代会精神",
+      "body": "泉州市医保局召开党组扩大会议，传达省第十二次党代会及有关会议精神，并研究医保领域贯彻措施。会议要求把学习与国家、省市部署贯通，推动多层次保障、基金治理和便民服务，将发展目标转化为具体履职工作。该信息于 12 月 10 日公开，会议本身于 12 月 4 日举行，属于机关部署动态；没有在此调整报销比例、待遇起付线或缴费时限，办理仍应查对应正式政策。",
+      "urls": [
+        "https://qzybj.quanzhou.gov.cn/xwzx/ybdt/202612/t20261210_3351053.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市医疗保障局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市医疗保障局：@所有人 居民医保千万别随便断缴！",
+      "body": "泉州市医保局提醒居民医保中断可能影响待遇，补缴后可能存在等待期，连续参保形成的大病保险激励也可能受影响。发布介绍自 2025 年起与连续参保和零报销挂钩的激励安排，强调保持保障衔接的重要性。具体等待期、是否适用特殊人群例外、年度最高支付限额，应结合参保地规则和个人记录核实；不能把宣传中的一般情形写成所有断缴者一律相同，也不据此代算个人报销金额。",
+      "urls": [
+        "https://qzybj.quanzhou.gov.cn/xwzx/ybdt/202612/t20261210_3351042.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市医疗保障局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市医疗保障局：长护险问答│长期护理保险待遇标准是多少？",
+      "body": "泉州市医保局公开长期护理保险待遇问答，说明符合规定的护理费用不设起付标准。职工居家、社区、机构护理报销比例分别为 70%、68%、65%，居民分别为 60%、58%、55%；年度基金最高支付额不超过当地上年度城乡居民人均可支配收入的一半。比例与服务形式、身份和合规费用相关，不能直接套在所有照护支出上，也不是所有参保人自动获得现金，具体待遇需满足评估与办理条件。",
+      "urls": [
+        "https://qzybj.quanzhou.gov.cn/xwzx/ybdt/202612/t20261210_3351035.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市医疗保障局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市医疗保障局：市医保局召开党组（扩大）会议传达学习贯彻市委十四届二次全会精神",
+      "body": "泉州市医保局于 12 月 8 日研究贯彻市委十四届二次全会精神，强调将全面从严治党与医保业务结合，健全多层次保障体系、加强基金全链条监管、优化便民服务并推进长期护理保险落实。会议要求理论学习与岗位实践贯通，把部署转为群众可感的服务成效。该条是不同于省党代会学习会议的一次市级部署动态，不是新发布的报销参数或参保政策，具体权益仍以现行正式文件为准。",
+      "urls": [
+        "https://qzybj.quanzhou.gov.cn/xwzx/ybdt/202612/t20261210_3351032.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市医疗保障局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "惠安县人民政府：关于2025年度惠安县小微企业招用高校毕业生社保补贴的公示",
+      "body": "惠安县公示 2025 年度小微企业招用高校毕业生社保补贴拟发放情况，审核后五家企业符合条件，合计约 12.49 万元。公示自 12 月 10 日开始，为五个工作日，有异议可向县人社部门反映。当前属于既有申请的审核结果，不是重新开放申报，也不能把总金额视为每家企业或每名毕业生均可获得的额度。本次未展开全部附件名单，个别企业资格应对照正式公示核实。",
+      "urls": [
+        "https://www.huian.gov.cn/zwgk/xwzx/gggs/gsxx/202612/t20261210_3350928.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：惠安县人民政府；内容类型：官方发布；政策状态：补贴拟发放结果公示；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-10 起五个工作日，原文未列精确结束时刻"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "惠安县人民政府：关于行政执法证件遗失的公告",
+      "body": "惠安县住建部门公告五名执法人员证件遗失并作废，明确自公告发布日起，持这些旧证件从事行政执法或其他公务的行为不再具有相应证件依据，公众可按原文渠道核验、拒绝冒用并举报。该事项针对特定遗失证件，不代表有关人员所有职务已经撤销，也不意味着该单位全部行政执法活动暂停。简报不重复证件编号和个人信息，核对具体证件时应直接查官方原始公告。",
+      "urls": [
+        "https://www.huian.gov.cn/zwgk/xwzx/gggs/tzgg/202612/t20261210_3350912.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：惠安县人民政府；内容类型：官方发布；政策状态：遗失执法证件作废；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "惠安县人民政府：惠安县农业农村局关于拨付2026年市级旱稻规模种植等三个项目实施主体补助资金的公示",
+      "body": "惠安县农业农村局公示旱稻、大豆规模种植及蔬菜大棚轮作单季稻等三个项目的补助拟拨付结果。二十七家实施主体已完成验收，拟拨资金 112.32 万元。公示写明 12 月 9 日至 15 日，同时表述为五天，两种口径不完全一致，反馈以官方核实为准。该条是既有项目验收后的拟拨款，不是新申报机会，也不能据公示认定款项已实际到账。",
+      "urls": [
+        "https://www.huian.gov.cn/zwgk/xwzx/gggs/gsxx/202612/t20261210_3351029.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：惠安县人民政府；内容类型：官方发布；政策状态：补助拟拨付公示；公示天数表述需核实；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：原文列 2026-12-09 至 12-15，同时称五天，需官方核实"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "惠安县人民政府：惠安县人力资源和社会保障局关于惠安县2026年度第四批扩大社保补贴的公示",
+      "body": "惠安县人社局公示 2026 年第四批扩大社保补贴拟发放情况，共二百零八人经审核符合条件，拟按个人社保缴费的 25% 给予补贴，合计约 21.54 万元。公示为 12 月 9 至 11 日，今天是所列公示最后一天，异议须向县人社部门反馈。这是已受理申请的审核结果，不是今天才开放的新补贴报名，也不应将名单总额平均推算为每个人的实际待遇。",
+      "urls": [
+        "https://www.huian.gov.cn/zwgk/xwzx/gggs/gsxx/202612/t20261209_3350578.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：惠安县人民政府；内容类型：官方发布；政策状态：拟发放结果公示，今天为所列最后一天；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-11，未注明具体时刻"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "惠安县人民政府：惠安县自然资源局关于《泉州湾崇武海域多参数海洋水文气象3米浮标布放项目海域使用论证报告表》的公示",
+      "body": "惠安县自然资源局受理泉州湾崇武海域多参数海洋水文气象三米浮标布放项目用海预审申请，并公示海域使用论证报告表。申请主体为自然资源部厦门海洋中心，地点位于崇武镇相关海域，报告由厦门理工学院编制，公示期为 12 月 9 至 22 日、十个工作日。当前是论证材料征求公众意见，不等同用海已最终批准；本次未完整阅读报告附件，不能推断实际布放范围或航行影响。",
+      "urls": [
+        "https://www.huian.gov.cn/zwgk/xwzx/gggs/gsxx/202612/t20261209_3350546.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-09；来源主体：惠安县人民政府；内容类型：官方发布；政策状态：用海预审论证公示中；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：2026-12-22，未注明具体时刻"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人民政府：第五届福建省海洋文化论坛在泉州开幕",
+      "body": "第五届福建省海洋文化论坛在石狮举行，发布十项应用型科研成果，并组织深远海智慧养殖、南极磷虾加工等重点项目路演，十家企业带技术需求对接科研团队。论坛结合海丝文化、海洋科技、生物医药及闽台合作，推动文化资源与蓝色产业融合。该条记录具体论坛成果与对接活动，不将路演视为已签约投资，也未核验各项目后续采购或合作准入条件，不作为个人招聘机会。",
+      "urls": [
+        "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/202612/t20261211_3351210.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-10；来源主体：泉州市人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    }
+  ],
+  "fupan": [
+    {
+      "subcategory": "每日成长复盘",
+      "title": "任务成果能否从聊天里回到具体项目",
+      "body": "参考 Issue artifacts，把一次 AI 任务的计划、原型和核验结果放进任务详情的成果区，并检查下次继续工作时能否直接找到。今天可先画清“任务、讨论、产物”之间的关系，再决定是否改现有工作台。此处是设计复盘建议，不替用户创建 Issue、不公开附件，也不把建议写成已经完成的产品改造。",
+      "urls": [
+        "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "每日成长复盘",
+      "title": "自动化结束时能否说明已经走到哪一步",
+      "body": "参考 Vercel 部署检查，将“内容生成、校验通过、远端备份、线上可读”分为可观察阶段，为资讯任务核对一条完整证据链。某个环节成功时只报告该环节，失败时保留可复查记录；本次不修改 CI/CD 配置。这个问题用于检查交付表达与验收，不能以已提交替代已经上线。",
+      "urls": [
+        "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "每日成长复盘",
+      "title": "工具输出是否占用了不必要的上下文",
+      "body": "参考 Copilot 程序化工具调用，挑一个重复读取并筛选的流程，先列出哪些步骤独立、哪些必须串行，以及最终真正需要返回哪些字段。若要尝试，只在独立小任务中观察结果与权限提示，不直接迁移生产流程，也不把官方减少往返的机制说明当成自己项目已获得的性能提升。",
+      "urls": [
+        "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "每周政策与岗位复盘",
+      "title": "口岸数据服务调查：先核资质，再判断是否有团队参与价值",
+      "body": "本周补收的福建海空口岸数据采集分析服务第二次需求调查，与数据整理和系统应用有关，密封报价须于 12 月 16 日 17 时 30 分前送达。它面向合格供应商，不是个人产品岗位。可先阅读完整服务要求，核对机构资质、人员与履约能力，再决定是否进一步研究；不能仅因主题与数字化相关就判断自己符合条件。",
+      "urls": [
+        "https://swt.fujian.gov.cn/xxgk/czzj/zbcg/202612/t20261210_7261484.htm"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "每周政策与岗位复盘",
+      "title": "香港创科展征集：分清合作线索与成本承诺",
+      "body": "福建科技厅正在征集 2027 香港国际创科展参展项目和技术合作需求，12 月 28 日截止，展会计划于明年 4 月举办。可把它作为 AI 与产品展示合作的线索，先核对创新主体身份、展示成果和实际合作需求，再测算展位、运输与差旅成本。原文要求费用自理，是否另有支持必须另核，本次不代报名或承诺获得补贴。",
+      "urls": [
+        "https://kjt.fujian.gov.cn/xxgk/tzgg/202612/t20261209_7261077.htm"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "每周政策与岗位复盘",
+      "title": "教师招聘仍在报名，但专业门槛不能被“事业编”三个字掩盖",
+      "body": "泉州公办学校编制内新任教师招聘报名截至 12 月 14 日 12 时，要求相应学历、学科与教师资格，部分对象限定公费师范生。用户已知背景不足以核实这些条件，因此今天岗位栏保持空白；晚报社旧公告已于 11 月 22 日截止。复盘重点是坚持资格与精确期限双核验，不把未核实匹配或已结束事项当作可立即行动岗位。",
+      "urls": [
+        "https://rsj.quanzhou.gov.cn/zwgk/zxdt/syzk/202612/t20261204_3348999.htm"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "每周成长周报",
+      "title": "本周产品参考集中在上下文、交接和状态可见性",
+      "body": "回看本周已生成的 AI 资讯，覆盖率视图、Inbox、控制权交接、项目文档、自定义命令及今天的 Issue 成果区，反复指向同一个设计问题：用户能否快速知道当前任务、需要自己处理什么、历史结果在哪里。下周可选一个已有工作台场景画出最小流程；这些是来源中的产品做法与待验证方向，不代表用户已完成对应改版。",
+      "urls": [
+        "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "每周成长周报",
+      "title": "本周工程参考需要用一次可复现的小验证收尾",
+      "body": "本周技术卡涉及共享限流、日志保存、短时身份与工具调用编排，说明 Agent 的运行边界和交付证据值得持续关注。下周可任选一个与当前项目直接相关的机制，用独立样例观察正常、失败与权限边界，再决定是否采用。今天没有替用户安装 SDK、改变认证或部署设置，也不将阅读资讯本身记录成已经获得的工程能力。",
+      "urls": [
+        "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "每周成长周报",
+      "title": "政策阅读的卡点是把发布、实施、申报与结果分开",
+      "body": "本周雷达同时包含政策正文、解读、名单公示、采购准备和已结束事项，最容易误读的是把新转载当新政策、把拟认定当已获批、把成果交付时间当报名截止。下周继续先查原始页面、状态和精确时限，再讨论是否适合自己；附件未读或站点失败保留限制，不把这些信息自动升级为已确认知识。",
+      "urls": [
+        "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_f24f8f067ea946f5976f0ee0508d3b4a.html"
+      ],
+      "metadata": ""
+    }
+  ]
+}
