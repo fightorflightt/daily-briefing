@@ -1,0 +1,3131 @@
+{
+  "date": "2026-12-17",
+  "source": "已通过本地资讯质量校验的当日文件",
+  "sourceHashes": {
+    "ai": "0f52d10d5a0cf2b8eafe89ddca441b0383215a71170909461806772be2872691",
+    "zhengce": "44e36360d44e2bffdffc22b9de9e3eca888e57afc2359b95b574e57b1e226556",
+    "fupan": "68356715c41118df8d2946387481e06d0ad1164e62c87b882f952ddcca93223a"
+  },
+  "limitations": {
+    "ai": [
+      "本次读取 follow-builders 中 17 位作者的近期帖子，feed 生成时间为 2026-12-16T06:26:44.997Z，未覆盖该时间后的全部动态。对缺乏原文上下文、已有记录或未达到筛选门槛的内容不补写。",
+      "固定清单中 14 个独立 YouTube 频道均尝试访问，证书校验失败，未取得视频字幕。播客转录未完成阅读。",
+      "实际读取 OpenAI Plugins 仓库 README 及六篇 Vercel 官方正文，按查到的发布日期与产品状态整理。"
+    ],
+    "zhengce": [
+      "按清单访问 68 个政策配置入口，其中 60 个取得正文或入口列表，2 个访问失败，6 个无可用文本。未穷尽分页、动态栏目及官方公众号。",
+      "尝试读取 437 个候选 URL，422 个有文本，15 个无可用文本。初选 236 个，74 个完成逐条摘要，余下 162 个含待查日期、转载重复、正文及附件等。未输出不代表没有更新。",
+      {
+        "entryResults": [
+          {
+            "url": "https://www.gov.cn",
+            "name": "中国政府网",
+            "readAt": "2026-12-17T03:05:10.936031+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.ndrc.gov.cn",
+            "name": "国家发展和改革委员会",
+            "readAt": "2026-12-17T03:05:10.936725+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.moe.gov.cn",
+            "name": "教育部",
+            "readAt": "2026-12-17T03:05:10.936895+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.most.gov.cn",
+            "name": "科学技术部",
+            "readAt": "2026-12-17T03:05:10.939331+00:00",
+            "status": "unreadable_or_empty"
+          },
+          {
+            "url": "https://www.miit.gov.cn",
+            "name": "工业和信息化部",
+            "readAt": "2026-12-17T03:05:10.939714+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.mof.gov.cn",
+            "name": "财政部",
+            "readAt": "2026-12-17T03:05:10.941732+00:00",
+            "status": "unreadable_or_empty"
+          },
+          {
+            "url": "https://www.mohrss.gov.cn",
+            "name": "人力资源和社会保障部",
+            "readAt": "2026-12-17T03:05:10.944075+00:00",
+            "status": "unreadable_or_empty"
+          },
+          {
+            "url": "https://www.mca.gov.cn",
+            "name": "民政部",
+            "readAt": "2026-12-17T03:05:10.948914+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.mnr.gov.cn",
+            "name": "自然资源部",
+            "readAt": "2026-12-17T03:05:10.949723+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.mohurd.gov.cn",
+            "name": "住房和城乡建设部",
+            "readAt": "2026-12-17T03:05:10.950327+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.mot.gov.cn",
+            "name": "交通运输部",
+            "readAt": "2026-12-17T03:05:10.957374+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.moa.gov.cn",
+            "name": "农业农村部",
+            "readAt": "2026-12-17T03:05:10.963012+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.mofcom.gov.cn",
+            "name": "商务部",
+            "readAt": "2026-12-17T03:05:11.269597+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.mct.gov.cn",
+            "name": "文化和旅游部",
+            "readAt": "2026-12-17T03:05:11.396158+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.nhc.gov.cn",
+            "name": "国家卫生健康委员会",
+            "readAt": "2026-12-17T03:05:11.528004+00:00",
+            "status": "fetch_failed",
+            "error": "curl: (22) The requested URL returned error: 412\n"
+          },
+          {
+            "url": "https://www.audit.gov.cn",
+            "name": "审计署",
+            "readAt": "2026-12-17T03:05:11.571340+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.sasac.gov.cn",
+            "name": "国务院国有资产监督管理委员会",
+            "readAt": "2026-12-17T03:05:11.589746+00:00",
+            "status": "fetch_failed",
+            "error": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to www.sasac.gov.cn:443 \n"
+          },
+          {
+            "url": "https://www.samr.gov.cn",
+            "name": "国家市场监督管理总局",
+            "readAt": "2026-12-17T03:05:11.625358+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.stats.gov.cn",
+            "name": "国家统计局",
+            "readAt": "2026-12-17T03:05:11.644683+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.nhsa.gov.cn",
+            "name": "国家医疗保障局",
+            "readAt": "2026-12-17T03:05:11.722502+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.nda.gov.cn",
+            "name": "国家数据局",
+            "readAt": "2026-12-17T03:05:11.857244+00:00",
+            "status": "unreadable_or_empty"
+          },
+          {
+            "url": "https://www.fujian.gov.cn",
+            "name": "福建省人民政府",
+            "readAt": "2026-12-17T03:05:11.877306+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://fgw.fujian.gov.cn",
+            "name": "福建省发展和改革委员会",
+            "readAt": "2026-12-17T03:05:11.893036+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://jyt.fujian.gov.cn",
+            "name": "福建省教育厅",
+            "readAt": "2026-12-17T03:05:12.005493+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://kjt.fujian.gov.cn",
+            "name": "福建省科学技术厅",
+            "readAt": "2026-12-17T03:05:12.095481+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://gxt.fujian.gov.cn",
+            "name": "福建省工业和信息化厅",
+            "readAt": "2026-12-17T03:05:12.118031+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://czt.fujian.gov.cn",
+            "name": "福建省财政厅",
+            "readAt": "2026-12-17T03:05:12.293945+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://rst.fujian.gov.cn",
+            "name": "福建省人力资源和社会保障厅",
+            "readAt": "2026-12-17T03:05:12.308095+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://mzt.fujian.gov.cn",
+            "name": "福建省民政厅",
+            "readAt": "2026-12-17T03:05:12.344472+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://zrzyt.fujian.gov.cn",
+            "name": "福建省自然资源厅",
+            "readAt": "2026-12-17T03:05:12.374969+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://sthjt.fujian.gov.cn",
+            "name": "福建省生态环境厅",
+            "readAt": "2026-12-17T03:05:12.568814+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://zjt.fujian.gov.cn",
+            "name": "福建省住房和城乡建设厅",
+            "readAt": "2026-12-17T03:05:12.837495+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://nynct.fujian.gov.cn",
+            "name": "福建省农业农村厅",
+            "readAt": "2026-12-17T03:05:12.936271+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://swt.fujian.gov.cn",
+            "name": "福建省商务厅",
+            "readAt": "2026-12-17T03:05:13.132513+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://wlt.fujian.gov.cn",
+            "name": "福建省文化和旅游厅",
+            "readAt": "2026-12-17T03:05:13.293862+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn",
+            "name": "福建省卫生健康委员会",
+            "readAt": "2026-12-17T03:05:13.319009+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://sjt.fujian.gov.cn",
+            "name": "福建省审计厅",
+            "readAt": "2026-12-17T03:05:13.565458+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://gzw.fujian.gov.cn",
+            "name": "福建省人民政府国有资产监督管理委员会",
+            "readAt": "2026-12-17T03:05:13.569690+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://scjgj.fujian.gov.cn",
+            "name": "福建省市场监督管理局",
+            "readAt": "2026-12-17T03:05:13.812138+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://tjj.fujian.gov.cn",
+            "name": "福建省统计局",
+            "readAt": "2026-12-17T03:05:13.854801+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://ybj.fujian.gov.cn",
+            "name": "福建省医疗保障局",
+            "readAt": "2026-12-17T03:05:13.864988+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://fgw.fujian.gov.cn",
+            "name": "福建省数据管理局",
+            "readAt": "2026-12-17T03:05:13.985750+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.xm.gov.cn",
+            "name": "厦门市人民政府（补充）",
+            "readAt": "2026-12-17T03:05:13.986748+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://www.quanzhou.gov.cn",
+            "name": "泉州市人民政府",
+            "readAt": "2026-12-17T03:05:14.166110+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://fgw.quanzhou.gov.cn",
+            "name": "泉州市发展和改革委员会",
+            "readAt": "2026-12-17T03:05:14.333770+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://jyj.quanzhou.gov.cn",
+            "name": "泉州市教育局",
+            "readAt": "2026-12-17T03:05:14.355935+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://kj.quanzhou.gov.cn",
+            "name": "泉州市科学技术局",
+            "readAt": "2026-12-17T03:05:14.406855+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://gxj.quanzhou.gov.cn",
+            "name": "泉州市工业和信息化局",
+            "readAt": "2026-12-17T03:05:14.411334+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://czj.quanzhou.gov.cn",
+            "name": "泉州市财政局",
+            "readAt": "2026-12-17T03:05:14.441407+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://rsj.quanzhou.gov.cn",
+            "name": "泉州市人力资源和社会保障局",
+            "readAt": "2026-12-17T03:05:14.469569+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://mzj.quanzhou.gov.cn",
+            "name": "泉州市民政局",
+            "readAt": "2026-12-17T03:05:14.576489+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://zyghj.quanzhou.gov.cn",
+            "name": "泉州市自然资源和规划局",
+            "readAt": "2026-12-17T03:05:14.611508+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://sthjj.quanzhou.gov.cn",
+            "name": "泉州市生态环境局",
+            "readAt": "2026-12-17T03:05:14.646230+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://zfjsj.quanzhou.gov.cn",
+            "name": "泉州市住房和城乡建设局",
+            "readAt": "2026-12-17T03:05:14.750940+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://jtj.quanzhou.gov.cn",
+            "name": "泉州市交通运输局",
+            "readAt": "2026-12-17T03:05:14.789718+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://slj.quanzhou.gov.cn",
+            "name": "泉州市水利局",
+            "readAt": "2026-12-17T03:05:14.808786+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://nyncj.quanzhou.gov.cn",
+            "name": "泉州市农业农村局",
+            "readAt": "2026-12-17T03:05:14.823017+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://qzbofcom.quanzhou.gov.cn",
+            "name": "泉州市商务局",
+            "readAt": "2026-12-17T03:05:14.855451+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://cbtb.quanzhou.gov.cn",
+            "name": "泉州市文化广电和旅游局",
+            "readAt": "2026-12-17T03:05:14.868926+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://health.quanzhou.gov.cn",
+            "name": "泉州市卫生健康委员会",
+            "readAt": "2026-12-17T03:05:14.878595+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://yjj.quanzhou.gov.cn",
+            "name": "泉州市应急管理局",
+            "readAt": "2026-12-17T03:05:15.189139+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://xxgk.quanzhou.gov.cn",
+            "name": "泉州市审计局",
+            "readAt": "2026-12-17T03:05:15.220198+00:00",
+            "status": "unreadable_or_empty"
+          },
+          {
+            "url": "https://gzw.quanzhou.gov.cn",
+            "name": "泉州市人民政府国有资产监督管理委员会",
+            "readAt": "2026-12-17T03:05:15.239527+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://scjgj.quanzhou.gov.cn",
+            "name": "泉州市市场监督管理局",
+            "readAt": "2026-12-17T03:05:15.303395+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://tjj.quanzhou.gov.cn",
+            "name": "泉州市统计局",
+            "readAt": "2026-12-17T03:05:15.321553+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://qzybj.quanzhou.gov.cn",
+            "name": "泉州市医疗保障局",
+            "readAt": "2026-12-17T03:05:15.347574+00:00",
+            "status": "entry_read"
+          },
+          {
+            "url": "https://xxgk.quanzhou.gov.cn",
+            "name": "泉州市数据管理局",
+            "readAt": "2026-12-17T03:05:15.352669+00:00",
+            "status": "unreadable_or_empty"
+          },
+          {
+            "url": "https://www.huian.gov.cn",
+            "name": "惠安县人民政府（补充）",
+            "readAt": "2026-12-17T03:05:15.377911+00:00",
+            "status": "entry_read"
+          }
+        ]
+      },
+      {
+        "pending": [
+          {
+            "url": "https://www.ndrc.gov.cn/fzggw/wld/zsj/zyhd/202612/t20261216_1410658.html",
+            "title": "持续用力加快建设现代化产业体系",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.ndrc.gov.cn/wsdwhfz/202612/t20261216_1410639.html",
+            "title": "焦点访谈 | 把准六大问题 抓好明年经济",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.ndrc.gov.cn/wsdwhfz/202612/t20261216_1410637.html",
+            "title": "东方时空丨2027年经济工作怎么干？透过三个关键词划重点",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.ndrc.gov.cn/wsdwhfz/202612/t20261216_1410635.html",
+            "title": "【专家观点】“六张网”加快织就",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.ndrc.gov.cn/wsdwhfz/202612/t20261216_1410634.html",
+            "title": "【专家观点】抓住智能网联机遇迈进汽车强国",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.moe.gov.cn/jyb_xwfb/s6052/moe_838/202612/t20261216_1462557.html",
+            "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.moe.gov.cn/jyb_xwfb/s6052/moe_838/202612/t20261216_1462567.html",
+            "title": "习近平总书记重要论述指引我国高校思政工作开创新局面",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.moe.gov.cn/jyb_xwfb/s6052/moe_838/202612/t20261215_1462473.html",
+            "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_16f4d790aca04e92b27ec3f21c3af336.html",
+            "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_b7eaf2ada1c04d46b5fd63aa76aa08a6.html",
+            "title": "习近平会见巴西总统卢拉",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_f622d4fde7b647debbf83601aa56993b.html",
+            "title": "习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_96e0943ad41b4128bcbc22d09c4b4458.html",
+            "title": "江西通信管理局党组传达学习贯彻全国信息通信监管工作座谈会精神",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mca.gov.cn/n152/n166/c1662004999980015536/content.html",
+            "title": "让养老服务高质量发展成色更足——2026年养老服务工作综述",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mca.gov.cn/n152/n166/c1662004999980015534/content.html",
+            "title": "甘肃发布会宁5.8级地震抗震救灾捐赠倡议书",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mca.gov.cn/n152/n166/c1662004999980015532/content.html",
+            "title": "“北京普惠银龄意外险”发布",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mca.gov.cn/n152/n166/c1662004999980015531/content.html",
+            "title": "让社会救助更精准、更高效、更温暖",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.gov.cn/home/toutu/202612/content_7089120.htm",
+            "title": "习近平出席美国总统特朗普举行的晚宴",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mnr.gov.cn/dt/ywbb/202612/t20261215_2944912.html",
+            "title": "自然资源部贯彻落实习近平总书记重要指示...",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mnr.gov.cn/dt/ywbb/202612/t20261217_2945240.html",
+            "title": "自然资源部系统青年干部读书交流活动举行",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mnr.gov.cn/dt/ywbb/202612/t20261217_2945239.html",
+            "title": "自然资源系统积极应对震后次生地灾风险",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mnr.gov.cn/dt/ywbb/202612/t20261217_2945238.html",
+            "title": "以全面从严治党成效提升自然资源执法履职水平",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mnr.gov.cn/dt/ywbb/202612/t20261215_2944944.html",
+            "title": "各地各部门落实总书记重要指示全力开展会...",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mnr.gov.cn/dt/ywbb/202612/t20261215_2944914.html",
+            "title": "以全面从严治党新成效推动海洋信息事业高...",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://vod.mnr.gov.cn/spxw/202612/t20261216_2945108.htm",
+            "title": "我国矿业权出让登记等制度全面落地",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://vod.mnr.gov.cn/spxw/202612/t20261215_2944918.htm",
+            "title": "2026年中国土地学会全国国土空间规划年会在湖北武汉开幕",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://vod.mnr.gov.cn/spxw/202612/t20261215_2944917.htm",
+            "title": "我国北斗产业应用规模持续拓展",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://vod.mnr.gov.cn/spxw/202612/t20261215_2944916.htm",
+            "title": "《进一步推进海域分层立体利用的通知》印发 新规全面规...",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mohurd.gov.cn/xinwen/dfxx/art/2026/art_9fe2fad132f84bbc9ff974c269b1afb3.html",
+            "title": "宁夏回族自治区住房城乡建设厅组织专家赶赴地震灾区开展抗震救灾工作",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mohurd.gov.cn/xinwen/dfxx/art/2026/art_d77752272eb942daaa57a6887ae3563f.html",
+            "title": "海南：博鳌零碳示范区已形成可复制推广路径",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mohurd.gov.cn/xinwen/dfxx/art/2026/art_b4f44489f3ae4ea3a56d1aec0e28e6a7.html",
+            "title": "海南三亚强化高频重大事故隐患排查整治",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2026/art_b6fd1ea75ac4412f9860d2dd3ab0a0e5.html",
+            "title": "城市体检管理暂行办法",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2026/art_8530079377d3493b8cc01eccdf2f5daf.html",
+            "title": "住房城乡建设部行政复议办法",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_5a077bc2d8674834a81e1977f57710e1.html",
+            "title": "关于房地产开发企业申请延续或晋升一级资质评审结果的公示",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mot.gov.cn/xinwen/tupianxinwen/202612/t20261217_4230022.html",
+            "title": "云南昭通邵女坪渡口新建渡船“云水富渡0999”轮投运",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mot.gov.cn/xinwen/tupianxinwen/202612/t20261216_4229940.html",
+            "title": "安徽应急力量物资装备预置“跟着雪情走”",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261217_4230005.html",
+            "title": "交通运输部召开党组会",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261217_4230006.html",
+            "title": "交通运输部召开部务会",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261217_4230007.html",
+            "title": "交通运输部点对点调度重点地区 继续做好主动管控铲冰除雪物资储备",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261217_4230008.html",
+            "title": "湖北抢抓雨雪间歇期补足应急处置力量",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261217_4230010.html",
+            "title": "湖南强化主动管控严防交通拥堵",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261217_4230009.html",
+            "title": "安徽落实工作指引加强跨部门会商",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://xxgk.mot.gov.cn/jigou/glj/202612/t20261215_4229883.html",
+            "title": "交通运输部关于公布公路工程监理企业资质许可决定的公告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mot.gov.cn/gongkai/zcjd/202612/t20261215_4229898.html",
+            "title": "【图解】一图读懂《交通运输部办公厅 国家数据局综合司 关于开展交通运输行业高质量数据集建设 “百数争先”创新行动的通知》",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mot.gov.cn/fuwu/yujingtishi/zhujiangshuiqingxx/202612/t20261217_4230027.html",
+            "title": "2026年12月17日水情信息",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mot.gov.cn/fuwu/yujingtishi/cjshuiweichaowei/202612/t20261217_4230012.html",
+            "title": "2026年12月17日长江潮位",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mot.gov.cn/fuwu/yujingtishi/cjhangdaotonggao/202612/t20261217_4230004.html",
+            "title": "长江武汉航道局关于蕲春水道航标失常的航道通告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261216_6490358.htm",
+            "title": "农业农村部发布2027年国家主要粮油作物优... 12-16",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089193.htm",
+            "title": "习近平圆满结束出席二十国集团领导人第二十...",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089052.htm",
+            "title": "习近平在二十国集团领导人迈阿密峰会第三阶...",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mct.gov.cn/whzx/zsdw/zggjhy/202612/t20261216_967945.html",
+            "title": "“伟大的长征”美术作品展亮相贵州遵义",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mct.gov.cn/whzx/qgwhxxlb/hb_7730/202612/t20261216_967948.htm",
+            "title": "湖北举办红色故事讲解员大赛",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.mct.gov.cn/ggfw/cxts/glqxyb/202612/t20261217_967955.htm",
+            "title": "中国气象局与交通运输部2026年12月16日联...",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088902.htm",
+            "title": "习近平会见英国首相伯纳姆",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088859.htm",
+            "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.samr.gov.cn/xw/df/art/2026/art_f21c4ac8366345eb93258df4c26bd439.html",
+            "title": "甘肃全力服务抗震救灾工作",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.samr.gov.cn/xw/df/art/2026/art_02d16b509fad4c7ba4923d103cb4efcc.html",
+            "title": "河北邯郸“小而美”工程让“菜篮子”拎得舒心买得放心",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.samr.gov.cn/xw/df/art/2026/art_16288e28dc0f4a4f8c9c860d5c8677bc.html",
+            "title": "江西新增两个省级产业计量测试中心",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.samr.gov.cn/xw/mtjj/art/2026/art_56b2c5ab8b9147e4934c3d8efd3e8699.html",
+            "title": "市场监管总局曝光4起售卖论文违法经营主体典型案例",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.nhsa.gov.cn/art/2026/12/16/art_287_23681.html",
+            "title": "共治聚合力 共管守底线——成都市探索医保员体系建设",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.nhsa.gov.cn/art/2026/12/16/art_287_23676.html",
+            "title": "聚力“三维赋能”机制 推进医保经办管理服务智能跃升",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.nhsa.gov.cn/art/2026/12/16/art_14_23664.html",
+            "title": "集采合理价带量中选，最低价中选获最大量早已是“老黄历”了",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/sylm/szyw/202612/t20261215_7266215.htm",
+            "title": "习近平关于“增长和去监管”议题的讲话（全文）",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/sylm/szyw/202612/t20261216_7267418.htm",
+            "title": "关于“能源富足”议题的讲话（全文）",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/sylm/szyw/202612/t20261216_7267419.htm",
+            "title": "关于“创新”议题的讲话（全文）",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/sylm/szyw/202612/t20261217_7267959.htm",
+            "title": "习近平主席赴美国出席二十国集团领导人第二十一次峰会把脉世界经济、促进大国互动、共商全球治理、共谋发展合作",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261217_7267938.htm",
+            "title": "赵龙郭宁宁会见国家电投集团董事长刘明胜一行",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261217_7267939.htm",
+            "title": "赵龙会见旺旺集团董事长蔡衍明一行",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261217_7267941.htm",
+            "title": "学习贯彻福建省第十二次党代会精神省委宣讲团赴省各民主党派宣讲",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261217_7267945.htm",
+            "title": "平潭检察院深耕“岚检学习”品牌 锻造过硬队伍",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/xwdt/mszx/202612/t20261216_7267495.htm",
+            "title": "一湖碧水，装下乡愁与新生",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/xwdt/mszx/202612/t20261216_7267443.htm",
+            "title": "红土地上的红火日子",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/xwdt/mszx/202612/t20261216_7267460.htm",
+            "title": "五朵“巾帼蓝”：亦柔亦刚，时刻守护",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.fujian.gov.cn/zwgk/rsxx/rqgs/202612/t20261217_7267944.htm",
+            "title": "中共福建省委组织部关于方燕娜等同志任前公示的公告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://fgw.fujian.gov.cn/zwgk/xwdt/sxdt/202612/t20261216_7267725.htm",
+            "title": "[厦门]：为民办实事 给幸福加码（十五）：文化园厚植双拥情 全民赛点燃健身热",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://jyt.fujian.gov.cn/jyyw/ttxw/202612/t20261216_7267676.htm",
+            "title": "叶燊厅长在福建农林大学宣讲省第十二次党代会精神",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://jyt.fujian.gov.cn/xxgk/zywj/202612/t20261216_7267589.htm",
+            "title": "福建省教育厅关于公布第十三届福建省高校师范生教学技能大赛获奖名单的通知",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://jyt.fujian.gov.cn/xxgk/gggs/202612/t20261216_7267578.htm",
+            "title": "关于福建省第十八届运动会大学生部积分表公示",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://kjt.fujian.gov.cn/xxgk/kjyw/zsdwdt/202612/t20261216_7267804.htm",
+            "title": "省科技信息研究所传达学习省第十二次党代会和省委十二届一次全会精神",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://kjt.fujian.gov.cn/xxgk/kjyw/szyw/202612/t20261216_7267758.htm",
+            "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://gxt.fujian.gov.cn/gnllm/tt/202612/t20261215_7266485.htm",
+            "title": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://gxt.fujian.gov.cn/zwgk/xw/jxyw/202612/t20261216_7267896.htm",
+            "title": "“劳模工匠助企行”如何走深走远？",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://gxt.fujian.gov.cn/zwgk/xw/jxyw/202612/t20261216_7267870.htm",
+            "title": "机器老了，厂子“年轻”了",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://gxt.fujian.gov.cn/zwgk/xw/jxyw/202612/t20261216_7267903.htm",
+            "title": "应用场景之变与链上协同之道",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://gxt.fujian.gov.cn/jdhy/gxsth/s/gxsd/202612/t20261216_7267897.htm",
+            "title": "福建：产业链上“制造+服务”的新答卷",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://rst.fujian.gov.cn/zw/xw/szyw/202612/t20261215_7266527.htm",
+            "title": "习近平会见法国总统马克龙",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://rst.fujian.gov.cn/zw/xw/szyw/202612/t20261215_7266526.htm",
+            "title": "会见英国首相伯纳姆",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://mzt.fujian.gov.cn/gk/tzgg/202612/t20261215_7266364.htm",
+            "title": "福建省民政厅关于确定“《福建老区发展手册》（2025年）统计资料收集整理编辑”项目供应商的公告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://mzt.fujian.gov.cn/gk/xzxkgghxzcfgg/202612/t20261215_7266380.htm",
+            "title": "《福建省民政厅行政处罚决定书》《通知书》送达公告（福建省智汇棋牌俱乐部）",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://mzt.fujian.gov.cn/gk/xzxkgghxzcfgg/202612/t20261215_7266379.htm",
+            "title": "《福建省民政厅行政处罚决定书》《通知书》送达公告（福建省詠春拳协会）",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://mzt.fujian.gov.cn/gk/xzxkgghxzcfgg/202612/t20261215_7266378.htm",
+            "title": "《福建省民政厅行政处罚决定书》《通知书》送达公告（福建省向上慈善基金会）",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://mzt.fujian.gov.cn/gk/xzxkgghxzcfgg/202612/t20261215_7266376.htm",
+            "title": "《福建省民政厅行政处罚决定书》《通知书》送达公告（福建省赫兹康氢分子生物科技研究中心）",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://mzt.fujian.gov.cn/gk/xzxkgghxzcfgg/202612/t20261215_7266372.htm",
+            "title": "《福建省民政厅行政处罚决定书》《通知书》送达公告（福建传统詠春拳（海峡）文化发展中心）",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261216_7267609.htm",
+            "title": "省自然资源厅召开党组（扩大）会议 传达学习中央经济工作会议精神",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261216_7267580.htm",
+            "title": "【一图一故事】高效服务解难题 登记赋能促发展",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261216_7267579.htm",
+            "title": "要素审批典型经验｜莆田：聚焦要素强保障 聚力审批优服务",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/gsgg/202612/t20261215_7266898.htm",
+            "title": "关于符合城乡规划编制单位乙级资质条件的单位名单（第五十九批）的公示",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://sthjt.fujian.gov.cn/zwgk/sthjyw/jcdt/202612/t20261216_7267713.htm",
+            "title": "福州市生态环境局开展第二片区（马尾、长乐）生态环境监测工作调研交流",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://sthjt.fujian.gov.cn/zwgk/sthjyw/jcdt/202612/t20261216_7267592.htm",
+            "title": "扎实开展行政执法警示教育 筑牢规范廉洁执法防线",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://sthjt.fujian.gov.cn/zwgk/sthjyw/stdt/202612/t20261216_7267503.htm",
+            "title": "省生态环境厅党组（扩大）会议、理论学习中心组学习会召开",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://sthjt.fujian.gov.cn/zwgk/ywxx/hyhjgl/202612/t20261216_7267515.htm",
+            "title": "「理响中国·幸福有“理”」数字技术赋能福建海洋保护开发的实践与经验\n                                                             \n                                                                2026-12-15",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zjt.fujian.gov.cn/inc/szyw/202612/t20261217_7268077.htm",
+            "title": "快讯：习近平同美国总统特朗普举行会晤",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zjt.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261216_7267717.htm",
+            "title": "闽疆台乡建乡创模式落地呼图壁",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zjt.fujian.gov.cn/xxgk/tzgg/202612/t20261216_7267864.htm",
+            "title": "建筑业安全生产许可证数字化监管及建设工程企业资质电子证照国标化实施服务项目中标（成交）结果公告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zjt.fujian.gov.cn/xxgk/tzgg/202612/t20261216_7267590.htm",
+            "title": "数智赋能场景培育和科技成果转化评估服务成交结果公告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zjt.fujian.gov.cn/xxgk/tzgg/202612/t20261216_7267588.htm",
+            "title": "施工图数字化智能化审查知识图谱成交结果公告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zjt.fujian.gov.cn/xxgk/tzgg/202612/t20261216_7267586.htm",
+            "title": "全省建筑能领域碳排放总量与强度核算评估服务成交结果公告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zjt.fujian.gov.cn/xxgk/tzgg/202612/t20261216_7267584.htm",
+            "title": "基于“好房子”产业链的住房品质提升技术服务成交结果公告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zjt.fujian.gov.cn/xxgk/tzgg/202612/t20261216_7267581.htm",
+            "title": "福建省城市更新地方标准体系构建和评估服务成交结果公告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://nynct.fujian.gov.cn/tpxw/202612/t20261215_7266479.htm",
+            "title": "2026年福建省突发重大动物疫情应急演练在福清市举行",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://nynct.fujian.gov.cn/xxgk/czzj/zfcg/cggg/202612/t20261217_7268091.htm",
+            "title": "福建省农产品质量安全检验检测中心关于氮气发生器维修服务的比选采购公告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://nynct.fujian.gov.cn/xxgk/tjxx/tjsj/scpfscjg/202612/t20261217_7268094.htm",
+            "title": "2026年12月第3周蔬菜批发市场主要品种价格",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://swt.fujian.gov.cn/xxgk/swdt/zwdt/202612/t20261216_7267755.htm",
+            "title": "“上市公司漳州行”投资对接交流会举行",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/mzdyzc/gbxx_553/202612/t20261215_7266499.htm",
+            "title": "智利矿业部聘请世界银行评估智矿业制度架构",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/mzdyzc/gbxx_553/202612/t20261215_7266494.htm",
+            "title": "智利生产与商业联合会预计智2026年GDP将小幅萎缩",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/mzdyzc/gbxx_553/202612/t20261215_7266481.htm",
+            "title": "智利环境部门批准SQM1.11亿美元可再生能源配套项目",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/mzdyzc/gbxx_553/202612/t20261215_7266462.htm",
+            "title": "智利学者批评政府人工智能法案实为去监管框架",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://wlt.fujian.gov.cn/wldt/btdt/202612/t20261217_7268039.htm",
+            "title": "2026年省委和省政府为民办实事项目公众评议开启",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://wlt.fujian.gov.cn/wldt/btdt/202612/t20261216_7267806.htm",
+            "title": "福韵街巷焕新彩 八闽艺趣满城欢 第六届“街艺福见”福建省街头文化艺术展演活动与您相约漳州古城",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://wlt.fujian.gov.cn/wldt/btdt/202612/t20261216_7267803.htm",
+            "title": "邂逅“双遗之省” 畅享“闽式生活”——“清新福建 闽式生活”展馆精彩亮相2026中国国际旅游交易会",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://wlt.fujian.gov.cn/wldt/btdt/202612/t20261215_7266952.htm",
+            "title": "省文旅厅党组理论学习中心组集中学习研讨《中国共产党思想政治工作条例》",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://wlt.fujian.gov.cn/wldt/btdt/202612/t20261215_7266949.htm",
+            "title": "福建博物院社会教育部荣获全国青年文明号称号",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://wlt.fujian.gov.cn/wldt/btdt/202612/t20261215_7266519.htm",
+            "title": "2026“智创未来”福建文旅高质量发展研讨活动在泉州举办",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/wsjsyw/202612/t20261215_7266191.htm",
+            "title": "传承弘扬“四下基层”优良作风 坚定走好新时代党的群众路线",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/wsjsyw/202612/t20261216_7267437.htm",
+            "title": "福建省冬春季传染病与突发公共卫生事件风险评估会商会在榕召开",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/jggk/wsjsfc/sp/202612/t20261215_7266187.htm",
+            "title": "福建卫视新闻丨闽藏同行路：高原上的医疗“接力”",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261216_7267608.htm",
+            "title": "厦门医改实践：让资源跟着患者走，让医疗成为城市温度",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261216_7267509.htm",
+            "title": "厦心医院携手厦航探索空地急救响应联动",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261216_7267508.htm",
+            "title": "厦门市举办海峡托育文化与实践交流学术活动",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261216_7267507.htm",
+            "title": "漳州市医院获全国卒中中心“双A++”",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202612/t20261216_7267506.htm",
+            "title": "莆田市第一医院“互联网+护理”上门服务正式上线",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261215_7266214.htm",
+            "title": "植入式脑机接口手术在榕完成 高位截瘫患者凭“意念”驱动肢体康复",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261215_7266213.htm",
+            "title": "国家级红斑狼疮领航中心落地福建医大附属第二医院",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261215_7266212.htm",
+            "title": "南少林千年“功夫”在这家医院接续传承",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261215_7266211.htm",
+            "title": "福建省孤独症诊疗康复规范化培训班圆满落幕",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261215_7266210.htm",
+            "title": "三价流感疫苗覆盖当前流行的流感病毒株",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/mtbd/202612/t20261215_7266209.htm",
+            "title": "冬季户外活动须防紫外线伤害",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://sjt.fujian.gov.cn/zwgk/gzdt/ptdt/202612/t20261215_7266390.htm",
+            "title": "莆田秀屿：审计唤醒“沉睡”资产",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://sjt.fujian.gov.cn/zwgk/gzdt/ptdt/202612/t20261215_7266387.htm",
+            "title": "荔城审计：党建引领聚合力 协同研审提质效",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://sjt.fujian.gov.cn/zwgk/gzdt/ptdt/202612/t20261215_7266386.htm",
+            "title": "莆田市召开九届市委审计委员会第一次会议",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://sjt.fujian.gov.cn/zwgk/gzdt/zzdt/202612/t20261215_7266382.htm",
+            "title": "漳州审计：抓实审计整改 提升重点项目建管质效",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://sjt.fujian.gov.cn/zwgk/gzdt/qzdt/202612/t20261215_7266371.htm",
+            "title": "泉州永春：高位推动学法用法 筑牢审计法治根基",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://sjt.fujian.gov.cn/zwgk/gzdt/lydt/202612/t20261215_7266370.htm",
+            "title": "龙岩审计：聚焦水源地保护，守护群众饮水安全",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "http://sjt.fujian.gov.cn/zwgk/gzdt/qzdt/202612/t20261215_7266366.htm",
+            "title": "南安审计：聚焦设备安装核查 护航污水提升增效",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://ybj.fujian.gov.cn/xwzx/yw/202612/t20261216_7268098.htm",
+            "title": "普法护航医保民生 法治守护群众健康——省市医保部门联合开展医保法治宣传进社区活动",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.xm.gov.cn/xmyw/202612/t20261217_3030842.htm",
+            "title": "���쵼�Ӵ�Ⱥ������",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.xm.gov.cn/xmyw/202612/t20261217_3030850.htm",
+            "title": "�й����ʮ�ߴδ�������ٿ�",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.xm.gov.cn/szf/szfhy/cwhy/202612/t20261215_3030518.htm",
+            "title": "����������������������������ٿ�",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://gxj.quanzhou.gov.cn/zwgk/qlyx/202612/t20261215_3351921.htm",
+            "title": "泉州市工信局“双随机”抽查实施情况公示...",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://zyghj.quanzhou.gov.cn/xwdt/gzdt/202612/t20261216_3352560.htm",
+            "title": "我市市县两级国土空间总体规划动态维护方案全部获批启用",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://jtj.quanzhou.gov.cn/zwgk/gzdt/bmdt/202612/t20261216_3352362.htm",
+            "title": "“泉州港—高雄港”散杂货班轮新增货种",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://nyncj.quanzhou.gov.cn/xxgk/gzdt/202612/t20261215_3352206.htm",
+            "title": "局领导赴安溪县调研乡村振兴及粮食安全工作",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://nyncj.quanzhou.gov.cn/nks/jgdj/202612/t20261216_3352558.htm",
+            "title": "泉州市农科所党总支组织学习贯彻党的二十届五中全会精神",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://yjj.quanzhou.gov.cn/yjgz/yjyw/202612/t20261217_3352801.htm",
+            "title": "“闽安-2026”防灾减灾救灾综合演练在南平市松溪县举办",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://scjgj.quanzhou.gov.cn/xxgk/tzgg/202612/t20261217_3352820.htm",
+            "title": "泉州市市场监督管理局关于依法注销医疗器械经营许可、取消医疗器械经营备案的公告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://scjgj.quanzhou.gov.cn/xxgk/tzgg/202612/t20261216_3352573.htm",
+            "title": "泉州市市场监督管理局不予行政处罚决定书送达公告",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://qzybj.quanzhou.gov.cn/xwzx/ybdt/202612/t20261215_3351947.htm",
+            "title": "长护险问答│如何申请享受长期护理保险待遇？",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://qzybj.quanzhou.gov.cn/xwzx/ybdt/202612/t20261215_3351942.htm",
+            "title": "慌啥子嘛，慢慢来~办好参保安心在",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.huian.gov.cn/zwgk/xwzx/gggs/gsxx/202612/t20261215_3352265.htm",
+            "title": "惠安县人力资源和社会保障局关于惠安县2026年第五批拟认定为泉州市第六至第七层次人才对象名单的公示",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.huian.gov.cn/zwgk/xwzx/gggs/gsxx/202612/t20261215_3352186.htm",
+            "title": "关于惠安县2026年第五十六批就业困难人员拟认定名单的公示",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.huian.gov.cn/zwgk/xwzx/haxw/202612/t20261215_3352154.htm",
+            "title": "政协第十六届惠安县委员会第一次会议开幕",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.huian.gov.cn/zwgk/rsxx/zkzp/202612/t20261215_3352297.htm",
+            "title": "关于办理2027年惠安县部分公办学校公开招聘编制内新任教师笔试加分手续的通知",
+            "status": "候选待逐条核验，不表示无新增"
+          },
+          {
+            "url": "https://www.huian.gov.cn/zwgk/rsxx/zkzp/202612/t20261215_3352296.htm",
+            "title": "关于2027年惠安县部分公办学校公开招聘编制内新任教师岗位开考情况的通知",
+            "status": "候选待逐条核验，不表示无新增"
+          }
+        ]
+      },
+      {
+        "excluded": [
+          {
+            "i": 7,
+            "url": "https://www.ndrc.gov.cn/fgsj/dfjgzs/lqscjgzs/202612/t20261216_1410657.html",
+            "reason": "正文日期不在三天窗口：2026-11-20"
+          },
+          {
+            "i": 8,
+            "url": "https://www.ndrc.gov.cn/fgsj/dfjgzs/bjncppfzs/202612/t20261216_1410655.html",
+            "reason": "正文日期不在三天窗口：2026-11-20"
+          },
+          {
+            "i": 9,
+            "url": "https://www.ndrc.gov.cn/fgsj/dfjgzs/hnlyxfjgzs/202612/t20261216_1410653.html",
+            "reason": "正文日期不在三天窗口：2026-11-20"
+          },
+          {
+            "i": 11,
+            "url": "https://www.moe.gov.cn/jyb_xwfb/s6052/moe_838/202612/t20261216_1462660.html",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 13,
+            "url": "https://www.moe.gov.cn/jyb_xwfb/moe_176/202612/t20261216_1462561.html",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 17,
+            "url": "https://www.moe.gov.cn/jyb_xwfb/moe_176/202612/t20261215_1462407.html",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 22,
+            "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_aaa217e631b34106923ca804be699d20.html",
+            "reason": "正文日期不在三天窗口：2026-10-23"
+          },
+          {
+            "i": 23,
+            "url": "https://www.miit.gov.cn/xwfb/szyw/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 24,
+            "url": "https://www.miit.gov.cn/xwfb/gxdt/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 25,
+            "url": "https://www.miit.gov.cn/xwfb/zxzc/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 26,
+            "url": "https://www.miit.gov.cn/xwfb/xwfbh/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 27,
+            "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_04f1aa651b2e46cc97b789d237cd95c6.html",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 30,
+            "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_86e92a6bba6e4655b7848bc7a49f032c.html",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 32,
+            "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_934ddb14d33e4cd5b787d88a15c5c0eb.html",
+            "reason": "正文日期不在三天窗口：2026-08-26"
+          },
+          {
+            "i": 33,
+            "url": "https://www.miit.gov.cn/xwfb/bldhd/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 34,
+            "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 35,
+            "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 36,
+            "url": "https://www.miit.gov.cn/xwfb/gxdt/bsdt/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 40,
+            "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_5abaccae3cd7428a87b736c11539e190.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 41,
+            "url": "https://www.miit.gov.cn/zwgk/wjgs/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 42,
+            "url": "https://www.miit.gov.cn/gzcy/yjzj/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 45,
+            "url": "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_ed4d99656cb8465688a6218b6f52b08c.html",
+            "reason": "正文日期不在三天窗口：2026-12-11"
+          },
+          {
+            "i": 47,
+            "url": "https://www.mca.gov.cn/n152/n164/c1662004999980015371/content.html",
+            "reason": "正文日期不在三天窗口：2026-12-11"
+          },
+          {
+            "i": 48,
+            "url": "https://www.mca.gov.cn/n152/n169/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 49,
+            "url": "https://www.mca.gov.cn/n152/n165/c1662004999980015168/content.html",
+            "reason": "正文日期不在三天窗口：2026-12-01"
+          },
+          {
+            "i": 55,
+            "url": "https://www.mca.gov.cn/n155/n182/n635/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 56,
+            "url": "https://www.gov.cn/home/toutu/202612/content_7089055.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 58,
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089113.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 65,
+            "url": "http://gi.mnr.gov.cn/202612/t20261216_2945135.html",
+            "reason": "正文日期不在三天窗口：2026-03-02"
+          },
+          {
+            "i": 66,
+            "url": "http://gi.mnr.gov.cn/202612/t20261215_2944977.html",
+            "reason": "正文日期不在三天窗口：2026-11-19"
+          },
+          {
+            "i": 72,
+            "url": "https://www.mohurd.gov.cn/xinwen/jsyw/art/2026/art_6ba3119ae8ba47c19feb942c82967d0c.html",
+            "reason": "正文日期不在三天窗口：2026-12-14"
+          },
+          {
+            "i": 73,
+            "url": "https://www.mohurd.gov.cn/xinwen/jsyw/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 74,
+            "url": "https://www.mohurd.gov.cn/zhengcefabu/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 77,
+            "url": "https://www.mohurd.gov.cn/xinwen/gzdt/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 83,
+            "url": "https://www.mohurd.gov.cn/xinwen/dfxx/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 84,
+            "url": "https://www.mohurd.gov.cn/gongkai/gkzn/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 85,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/xzgfxwjk/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 86,
+            "url": "https://www.mohurd.gov.cn/gongkai/fdzdgknr/zgzygwywj/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 89,
+            "url": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 90,
+            "url": "https://www.mohurd.gov.cn/gongkai/fdzdgknr/zcjd/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 91,
+            "url": "https://www.mohurd.gov.cn/gongkai/fdzdgknr/zqyj/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 92,
+            "url": "https://www.mohurd.gov.cn/gongkai/fdzdgknr/bzgg/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 94,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_2fc82b8369d14b518a3d21942bcdf8f4.html",
+            "reason": "正文日期不在三天窗口：2026-12-11"
+          },
+          {
+            "i": 95,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_7ed4848688694d208bf6783957fc5a63.html",
+            "reason": "正文日期不在三天窗口：2026-12-09"
+          },
+          {
+            "i": 96,
+            "url": "https://www.mohurd.gov.cn/gk/fdzdgknr/xzxk/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 97,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_39a11d3f8aa148eb83da6367744908bd.html",
+            "reason": "正文日期不在三天窗口：2026-12-07"
+          },
+          {
+            "i": 98,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_ca09fa660c9b4404bbb45c6d5e090ca9.html",
+            "reason": "正文日期不在三天窗口：2026-12-07"
+          },
+          {
+            "i": 99,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_2a095a4f914f4aa08667895a4346079e.html",
+            "reason": "正文日期不在三天窗口：2026-12-07"
+          },
+          {
+            "i": 100,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_8f6ad7bbb5ee4f7891b1aae248591524.html",
+            "reason": "正文日期不在三天窗口：2026-12-07"
+          },
+          {
+            "i": 101,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_c2386421d8d04761841271a9180a78d5.html",
+            "reason": "正文日期不在三天窗口：2026-12-07"
+          },
+          {
+            "i": 102,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_4b4766f4d3274cf3a7143b9767baaecb.html",
+            "reason": "正文日期不在三天窗口：2026-12-07"
+          },
+          {
+            "i": 103,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_2f4214bc77164cbdb7bf73e34286a475.html",
+            "reason": "正文日期不在三天窗口：2026-12-07"
+          },
+          {
+            "i": 104,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_ca5d75d6c17d4c2cb6c1cfb5a174d63d.html",
+            "reason": "正文日期不在三天窗口：2026-12-07"
+          },
+          {
+            "i": 105,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_995b80c600d84f2883ac961bee8e4e3b.html",
+            "reason": "正文日期不在三天窗口：2026-12-07"
+          },
+          {
+            "i": 106,
+            "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_fce2b18df7214017b19bbd22e1bb2132.html",
+            "reason": "正文日期不在三天窗口：2026-12-07"
+          },
+          {
+            "i": 107,
+            "url": "https://www.mohurd.gov.cn/gk/fdzdgknr/xzcf/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 110,
+            "url": "https://www.mot.gov.cn/xinwen/shizhengyaowen/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 111,
+            "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 112,
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089170.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 113,
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089167.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 114,
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089047.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 115,
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088858.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 127,
+            "url": "https://www.mot.gov.cn/gongkai/zcjd/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 128,
+            "url": "https://www.mot.gov.cn/fuwu/yujingtishi/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 129,
+            "url": "https://www.mot.gov.cn/fuwu/yujingtishi/jinhaihaiqutqyb/202612/t20261217_4230030.html",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 130,
+            "url": "https://www.mot.gov.cn/fuwu/yujingtishi/jinhaihaiqutqyb/202612/t20261217_4230029.html",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 133,
+            "url": "https://www.mot.gov.cn/fuwu/yujingtishi/haiyangtianqigb/202612/t20261217_4230028.html",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 135,
+            "url": "https://www.mot.gov.cn/fuwu/chaxunfuwu/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 136,
+            "url": "https://www.mot.gov.cn/fuwu/hangyefuwu/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 137,
+            "url": "https://www.mot.gov.cn/shuju/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 138,
+            "url": "https://www.mot.gov.cn/hudong/yijianzhengji/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 139,
+            "url": "https://www.moa.gov.cn/xw/zxfb/202612/t20261216_6490332.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 140,
+            "url": "https://www.moa.gov.cn/xw/zxfb/202612/t20261215_6490273.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 144,
+            "url": "http://www.gov.cn/pushinfo/v150203/index.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 145,
+            "url": "http://www.gov.cn/zhengce/zuixin.htm",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 147,
+            "url": "https://www.mofcom.gov.cn/zwgk/gztz/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 149,
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089061.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 151,
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089051.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 156,
+            "url": "https://www.mct.gov.cn/ggfw/cxts/glqxyb/202612/t20261216_967943.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 157,
+            "url": "https://www.audit.gov.cn/n10018889/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 158,
+            "url": "https://www.audit.gov.cn/n8/n28/index.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 159,
+            "url": "https://www.audit.gov.cn/n6/n10019363/c10839361/content.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 160,
+            "url": "https://www.audit.gov.cn/n6/n10019363/c10838788/content.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 161,
+            "url": "https://www.audit.gov.cn/n6/n10019363/c10838301/content.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 162,
+            "url": "https://www.samr.gov.cn/xw/df/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 163,
+            "url": "https://www.samr.gov.cn/xw/mtjj/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 164,
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088974.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 175,
+            "url": "https://www.samr.gov.cn/xw/mtjj/art/2026/art_214a8d99ce694ec8b514ff818935e98b.html",
+            "reason": "正文日期不在三天窗口：2026-12-14"
+          },
+          {
+            "i": 176,
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966094.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 177,
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966090.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 178,
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966089.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 179,
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966088.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 180,
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 181,
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 182,
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966082.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 183,
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 184,
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966080.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 185,
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966079.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 186,
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966077.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 187,
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966078.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 188,
+            "url": "https://www.nhsa.gov.cn/art/2026/9/4/art_14_22007.html",
+            "reason": "正文日期不在三天窗口：2026-09-04"
+          },
+          {
+            "i": 192,
+            "url": "https://www.nhsa.gov.cn/art/2026/12/16/art_14_23674.html",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 193,
+            "url": "https://www.nhsa.gov.cn/art/2026/12/16/art_14_23667.html",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 195,
+            "url": "https://www.nhsa.gov.cn/art/2026/12/15/art_14_23658.html",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 196,
+            "url": "https://www.nhsa.gov.cn/art/2026/12/15/art_14_23660.html",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 197,
+            "url": "https://www.fujian.gov.cn/sylm/szyw/202612/t20261217_7267940.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 202,
+            "url": "https://www.fujian.gov.cn/sylm/szyw/202612/t20261217_7267946.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 204,
+            "url": "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261215_7266178.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 212,
+            "url": "https://www.fujian.gov.cn/xwdt/mszx/202612/t20261217_7267970.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 216,
+            "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261217_7267990.htm",
+            "reason": "正文日期不在三天窗口：2026-12-12"
+          },
+          {
+            "i": 218,
+            "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfbgtwj/202612/t20261215_7266513.htm",
+            "reason": "正文日期不在三天窗口：2026-12-11"
+          },
+          {
+            "i": 220,
+            "url": "https://fgw.fujian.gov.cn/zwgk/xwdt/szyw/202612/t20261217_7268042.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 221,
+            "url": "https://fgw.fujian.gov.cn/zwgk/xwdt/bwdt/202612/t20261215_7267248.htm",
+            "reason": "正文日期不在三天窗口：2026-12-14"
+          },
+          {
+            "i": 222,
+            "url": "https://fgw.fujian.gov.cn/zwgk/xwdt/sxdt/202612/t20261216_7267726.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 226,
+            "url": "http://jyt.fujian.gov.cn/jyyw/ttxw/202612/t20261216_7267676.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 227,
+            "url": "https://jyt.fujian.gov.cn/jyyw/jyt/202612/t20261216_7267678.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 228,
+            "url": "https://jyt.fujian.gov.cn/jyyw/jyt/202612/t20261215_7267254.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 231,
+            "url": "https://jyt.fujian.gov.cn/gzcy/zxft/wqft/202612/t20261217_7267991.htm",
+            "reason": "正文日期不在三天窗口：2026-12-18"
+          },
+          {
+            "i": 239,
+            "url": "https://gxt.fujian.gov.cn/zwgk/xw/tpxw/202612/t20261215_7267257.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 244,
+            "url": "https://gxt.fujian.gov.cn/zwgk/xw/gjdt/202612/t20261216_7267906.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 245,
+            "url": "https://gxt.fujian.gov.cn/zwgk/xw/gjdt/202612/t20261216_7267905.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 246,
+            "url": "https://gxt.fujian.gov.cn/zwgk/xw/gjdt/202612/t20261216_7267904.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 247,
+            "url": "https://gxt.fujian.gov.cn/zwgk/xw/gjdt/202612/t20261216_7267902.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 248,
+            "url": "https://gxt.fujian.gov.cn/zwgk/xw/gjdt/202612/t20261216_7267901.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 249,
+            "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202612/t20261216_7267848.htm",
+            "reason": "正文日期不在三天窗口：2026-12-07"
+          },
+          {
+            "i": 250,
+            "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202612/t20261216_7267673.htm",
+            "reason": "正文日期不在三天窗口：2026-12-10"
+          },
+          {
+            "i": 252,
+            "url": "https://czt.fujian.gov.cn/zwgk/czxw/202612/t20261217_7268062.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 254,
+            "url": "https://rst.fujian.gov.cn/zw/xw/szyw/202612/t20261215_7266521.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 255,
+            "url": "https://rst.fujian.gov.cn/zw/xw/szyw/202612/t20261215_7266522.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 258,
+            "url": "https://rst.fujian.gov.cn/zw/zfxxgk/zfxxgkml/zyywgz/zynljs/202612/t20261215_7266300.htm",
+            "reason": "正文日期不在三天窗口：2026-12-09"
+          },
+          {
+            "i": 259,
+            "url": "https://rst.fujian.gov.cn/zw/rsxx/zcpd/202612/t20261216_7267795.htm",
+            "reason": "正文日期不在三天窗口：2026-12-09"
+          },
+          {
+            "i": 260,
+            "url": "https://rst.fujian.gov.cn/zw/rsxx/zcpd/202612/t20261216_7267788.htm",
+            "reason": "正文日期不在三天窗口：2026-12-09"
+          },
+          {
+            "i": 261,
+            "url": "https://rst.fujian.gov.cn/zw/rsxx/zcpd/202612/t20261216_7267756.htm",
+            "reason": "正文日期不在三天窗口：2026-12-08"
+          },
+          {
+            "i": 262,
+            "url": "https://rst.fujian.gov.cn/zw/rsxx/zcpd/202612/t20261216_7267746.htm",
+            "reason": "正文日期不在三天窗口：2026-12-08"
+          },
+          {
+            "i": 263,
+            "url": "https://rst.fujian.gov.cn/zw/rsxx/zcpd/202612/t20261216_7267735.htm",
+            "reason": "正文日期不在三天窗口：2026-12-08"
+          },
+          {
+            "i": 264,
+            "url": "https://mzt.fujian.gov.cn/yw/szyw/202612/t20261215_7266876.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 265,
+            "url": "https://mzt.fujian.gov.cn/yw/szyw/202612/t20261216_7267844.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 266,
+            "url": "https://mzt.fujian.gov.cn/yw/szyw/202612/t20261216_7267841.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 273,
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/tt/202612/t20261216_7267675.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 275,
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261216_7267680.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 276,
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261216_7267675.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 277,
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261216_7267670.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 282,
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/zfxxgkzl/zfxxgkml/jsxmydsp/202612/t20261216_7267539.htm",
+            "reason": "正文日期不在三天窗口：2026-12-14"
+          },
+          {
+            "i": 283,
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/zfxxgkzl/zfxxgkml/jsxmydsp/202612/t20261216_7267540.htm",
+            "reason": "正文日期不在三天窗口：2026-12-11"
+          },
+          {
+            "i": 284,
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/zfxxgkzl/zfxxgkml/jsxmydsp/202612/t20261216_7267541.htm",
+            "reason": "正文日期不在三天窗口：2026-12-14"
+          },
+          {
+            "i": 285,
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/zfxxgkzl/zfxxgkml/jsxmydsp/202612/t20261216_7267542.htm",
+            "reason": "正文日期不在三天窗口：2026-12-11"
+          },
+          {
+            "i": 286,
+            "url": "https://zrzyt.fujian.gov.cn/zwgk/zfxxgkzl/zfxxgkml/jsxmydsp/202612/t20261216_7267543.htm",
+            "reason": "正文日期不在三天窗口：2026-12-10"
+          },
+          {
+            "i": 288,
+            "url": "https://sthjt.fujian.gov.cn/zwgk/mtbd/tt/202612/t20261216_7267719.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 293,
+            "url": "https://sthjt.fujian.gov.cn/zwgk/mtbd/hbyw/202612/t20261215_7266272.htm",
+            "reason": "正文日期不在三天窗口：2026-12-14"
+          },
+          {
+            "i": 295,
+            "url": "https://sthjt.fujian.gov.cn/zwgk/ywxx/gtfwhjgl/202612/t20261216_7267527.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 296,
+            "url": "https://sthjt.fujian.gov.cn/zwgk/ywxx/gtfwhjgl/202612/t20261216_7267522.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 298,
+            "url": "https://sthjt.fujian.gov.cn/zwgk/wjjd/tpjd/202612/t20261216_7267877.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 300,
+            "url": "https://sthjt.fujian.gov.cn/zwgk/wjjd/tpjd/202612/t20261215_7266520.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 302,
+            "url": "https://zjt.fujian.gov.cn/inc/szyw/202612/t20261217_7268082.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 303,
+            "url": "https://zjt.fujian.gov.cn/inc/szyw/202612/t20261217_7268078.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 305,
+            "url": "https://zjt.fujian.gov.cn/inc/szyw/202612/t20261217_7268074.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 306,
+            "url": "https://zjt.fujian.gov.cn/xxgk/zfxxgkzl/xxgkml/dfxfgzfgzhgfxwj/qt_3796/202612/t20261215_7267279.htm",
+            "reason": "正文日期不在三天窗口：2026-12-10"
+          },
+          {
+            "i": 307,
+            "url": "https://zjt.fujian.gov.cn/xxgk/zfxxgkzl/xxgkml/dfxfgzfgzhgfxwj/fdcschgjj/202612/t20261215_7266487.htm",
+            "reason": "正文日期不在三天窗口：2026-12-11"
+          },
+          {
+            "i": 315,
+            "url": "http://nynct.fujian.gov.cn/szyw/202612/t20261215_7266445.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 316,
+            "url": "http://nynct.fujian.gov.cn/szyw/202612/t20261215_7266446.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 317,
+            "url": "http://nynct.fujian.gov.cn/szyw/202612/t20261215_7266455.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 318,
+            "url": "http://nynct.fujian.gov.cn/szyw/202612/t20261215_7266453.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 322,
+            "url": "https://nynct.fujian.gov.cn/xxgk/tjxx/tjsj/scpfscjg/202612/t20261217_7268089.htm",
+            "reason": "正文日期不在三天窗口：2026-12-10"
+          },
+          {
+            "i": 324,
+            "url": "http://swt.fujian.gov.cn/xxgk/swdt/zwdt/202612/t20261216_7267755.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 335,
+            "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/szyw/202612/t20261215_7266218.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 344,
+            "url": "https://wjw.fujian.gov.cn/jggk/wsjsfc/sp/202612/t20261216_7267429.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 351,
+            "url": "https://sjt.fujian.gov.cn/zwgk/szyw/202612/t20261216_7267461.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 359,
+            "url": "https://gzw.fujian.gov.cn/zwgk/gzdt/gzjg/tpkh/202612/t20261215_7267255.htm",
+            "reason": "正文日期不在三天窗口：2026-11-27"
+          },
+          {
+            "i": 360,
+            "url": "https://gzw.fujian.gov.cn/zwgk/gzdt/gzjg/tpkh/202612/t20261215_7267251.htm",
+            "reason": "正文日期不在三天窗口：2026-11-27"
+          },
+          {
+            "i": 361,
+            "url": "https://gzw.fujian.gov.cn/zwgk/gzdt/gzjg/tpkh/202612/t20261215_7267249.htm",
+            "reason": "正文日期不在三天窗口：2026-11-27"
+          },
+          {
+            "i": 362,
+            "url": "https://gzw.fujian.gov.cn/zwgk/gzdt/gzjg/tpkh/202612/t20261215_7267243.htm",
+            "reason": "正文日期不在三天窗口：2026-11-27"
+          },
+          {
+            "i": 363,
+            "url": "https://scjgj.fujian.gov.cn/yw/szyw/202612/t20261216_7267847.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 365,
+            "url": "https://ybj.fujian.gov.cn/xwzx/yw/202612/t20261215_7267190.htm",
+            "reason": "正文日期不在三天窗口：2026-12-11"
+          },
+          {
+            "i": 371,
+            "url": "https://www.quanzhou.gov.cn/bzzx/news/202612/t20261215_3352027.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 372,
+            "url": "http://yjdzx.qzcdi.gov.cn:8081/qqqzh5/index.html",
+            "reason": "unreadable_or_empty"
+          },
+          {
+            "i": 373,
+            "url": "https://www.quanzhou.gov.cn/qt/sylbt/202612/t20261215_3352229.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 376,
+            "url": "https://jyj.quanzhou.gov.cn/zwgk/rsxx/jszk/202612/t20261216_3352433.htm",
+            "reason": "正文日期不在三天窗口：2026-12-10"
+          },
+          {
+            "i": 377,
+            "url": "https://jyj.quanzhou.gov.cn/wsbs/bgxz/201911/t20191125_2103394.htm",
+            "reason": "正文日期不在三天窗口：2025-12-15"
+          },
+          {
+            "i": 381,
+            "url": "https://rsj.quanzhou.gov.cn/zwgk/zxdt/tzgg/202612/t20261216_3352686.htm",
+            "reason": "正文日期不在三天窗口：2026-09-25"
+          },
+          {
+            "i": 382,
+            "url": "https://rsj.quanzhou.gov.cn/zwgk/zxdt/tzgg/202612/t20261216_3352685.htm",
+            "reason": "正文日期不在三天窗口：2026-06-25"
+          },
+          {
+            "i": 383,
+            "url": "https://rsj.quanzhou.gov.cn/zwgk/zxdt/tzgg/202612/t20261216_3352684.htm",
+            "reason": "正文日期不在三天窗口：2026-03-25"
+          },
+          {
+            "i": 387,
+            "url": "https://zyghj.quanzhou.gov.cn/xwdt/gzdt/202612/t20261215_3351989.htm",
+            "reason": "正文日期不在三天窗口：2026-12-14"
+          },
+          {
+            "i": 388,
+            "url": "https://zyghj.quanzhou.gov.cn/xwdt/gzdt/202612/t20261215_3352003.htm",
+            "reason": "正文日期不在三天窗口：2026-12-11"
+          },
+          {
+            "i": 390,
+            "url": "https://zyghj.quanzhou.gov.cn/xxgk/zdxxgk/ghgs/jsxmpqgs/202612/t20261216_3352331.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 391,
+            "url": "https://sthjj.quanzhou.gov.cn/xxgk/tzgg/202612/t20261215_3352203.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 392,
+            "url": "https://sthjj.quanzhou.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wryjdgl/202612/t20261215_3352037.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 393,
+            "url": "https://sthjj.quanzhou.gov.cn/hjgl/hbsp/zchpspjdgk/202612/t20261215_3352203.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 400,
+            "url": "https://slj.quanzhou.gov.cn/zwgk/slxw/slxw/202612/t20261215_3352168.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 404,
+            "url": "https://slj.quanzhou.gov.cn/zwgk/zfxxgkzl/ml/rsxx/202612/t20261216_3352444.htm",
+            "reason": "正文日期不在三天窗口：2026-12-14"
+          },
+          {
+            "i": 405,
+            "url": "https://slj.quanzhou.gov.cn/zwgk/zfxxgkzl/ml/rsxx/202612/t20261216_3352438.htm",
+            "reason": "正文日期不在三天窗口：2026-11-30"
+          },
+          {
+            "i": 410,
+            "url": "https://nyncj.quanzhou.gov.cn/xxgk/czzj/zjfpgk/202612/t20261216_3352476.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 413,
+            "url": "https://qzbofcom.quanzhou.gov.cn/zwgk/tzgg/202612/t20261217_3352778.htm",
+            "reason": "正文日期不在三天窗口：2026-12-14"
+          },
+          {
+            "i": 418,
+            "url": "https://scjgj.quanzhou.gov.cn/xxgk/tzgg/202612/t20261216_3352565.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 419,
+            "url": "https://scjgj.quanzhou.gov.cn/xxgk/zcjd/202612/t20261216_3352611.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 421,
+            "url": "https://tjj.quanzhou.gov.cn/ztzl/nypc/gzdt/202612/t20261216_3352655.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 422,
+            "url": "https://tjj.quanzhou.gov.cn/ztzl/nypc/tpxwnp/202612/t20261216_3352656.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 426,
+            "url": "https://www.huian.gov.cn/zwgk/xwzx/szyw/202612/t20261215_3352156.htm",
+            "reason": "近十四天已有相同主题"
+          },
+          {
+            "i": 428,
+            "url": "https://www.huian.gov.cn/zwgk/xwzx/haxw/202612/t20261216_3352549.htm",
+            "reason": "栏目或正文不足"
+          },
+          {
+            "i": 429,
+            "url": "https://www.huian.gov.cn/zwgk/xwzx/haxw/202612/t20261216_3352544.htm",
+            "reason": "同主题重复发布"
+          },
+          {
+            "i": 433,
+            "url": "https://www.huian.gov.cn/zwgk/zfxxgkzl/zfxxgkml/fpjyylshbzcjjydfmdzccsjqssqk/202612/t20261216_3352582.htm",
+            "reason": "正文日期不在三天窗口：2026-12-08"
+          },
+          {
+            "i": 434,
+            "url": "https://www.huian.gov.cn/zwgk/xwzx/gggs/tzgg/202612/t20261215_3352162.htm",
+            "reason": "正文日期不在三天窗口：2026-12-10"
+          }
+        ]
+      },
+      "PDF、Excel、图片名单、视频等附件未逐项核验，仅写入可读正文有据的信息。"
+    ],
+    "fupan": [
+      "周四仅编写每日成长复盘 3 条。按当前会话实际使用的模式记录为 current_session，未调用 Luna。"
+    ]
+  },
+  "ai": [
+    {
+      "subcategory": "AI Builder",
+      "title": "Swyx · 2026-12-16 · builder-follow",
+      "body": "Swyx 期待在播客里聊 TerminalBench、Harbor 和 ManifestHQ 的发展。",
+      "urls": [
+        "https://x.com/swyx/status/2132969891343090109"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Josh Woodward · 2026-12-16 · builder-follow",
+      "body": "Josh 宣布开始推出 Gemini Decision 2，可用一次请求对文本、音频和 PDF 等输入进行分类或评分，上下文为 256K。他称，新模型的决策准确率更高、中位延迟为 143 毫秒，可以在 Gemini API 中选择 gemini-decision-2。",
+      "urls": [
+        "https://x.com/joshwoodward/status/2132967719947633087"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Thibault Sottiaux · 2026-12-16 · builder-follow",
+      "body": "Thibault 提到在持久模式中使用 Skydive 与 GPT-6.3 Astra 的组合。",
+      "urls": [
+        "https://x.com/thsottiaux/status/2132943121143239029"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Peter Yang · 2026-12-16 · builder-follow",
+      "body": "Peter 希望电影走出超级英雄时代，重新拍出《角斗士》《最后的武士》《墓碑镇》那样的作品。他厌倦了堆砌 AI 与电脑特效的超级英雄电影，称自己看过的上一部好作品是《金刚狼 3：殊死一战》。",
+      "urls": [
+        "https://x.com/petergyang/status/2133026644139106697"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Thariq · 2026-12-16 · builder-follow",
+      "body": "Thariq 发帖称，Twitch 当时排名前两位的直播都在做 vibe coding。",
+      "urls": [
+        "https://x.com/trq212/status/2133000468104413515"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Google Labs · 2026-12-16 · builder-follow",
+      "body": "Google Labs 宣布 Lyria 4 已在 Google Flow Music 中可用，并用适合唱出来的口吻邀请大家试用。",
+      "urls": [
+        "https://x.com/GoogleLabs/status/2132900886397796709"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Amjad Masad · 2026-12-16 · builder-follow",
+      "body": "Amjad 说，从创建 Replit 起，人们最常问它是不是用 Replit 自己做出来的。如今更进一步，团队几乎所有工作都在 Replit 中进行。",
+      "urls": [
+        "https://x.com/amasad/status/2132897122131612024"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Aaron Levie · 2026-12-16 · builder-follow",
+      "body": "Aaron 认为，目前大部分 Agent 仍在使用为人设计的工具，连同许多串行操作的摩擦一并继承下来。面向 Agent 主要使用的工具会围绕并发和吞吐重新设计，搜索、金融、基础设施、编程及 3D 建模已出现迹象。他预计这种变化会逐步扩展到更多软件。",
+      "urls": [
+        "https://x.com/levie/status/2133084083085312409"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Matt Turck · 2026-12-16 · builder-follow",
+      "body": "Matt 用词典释义的口吻调侃：“企业销售”是向大公司证明 Anthropic 开箱即用的产品做不了你正在卖的事。",
+      "urls": [
+        "https://x.com/mattturck/status/2132889776088817790"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Nikunj Kothari · 2026-12-16 · builder-follow",
+      "body": "Nikunj 说，如果接受收件箱里所有付费引用帖邀约，收入可能超过自己一年的所得。但他不想靠借扩音器做短期交易，认为声誉才是长久能留下来的东西。",
+      "urls": [
+        "https://x.com/nikunj/status/2133047400021565891"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Dan Shipper · 2026-12-16 · builder-follow",
+      "body": "Dan 说自己参加了 Greg Isenberg 的播客，聊了 Skydive。",
+      "urls": [
+        "https://x.com/danshipper/status/2133008825062162606"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "AI Builder",
+      "title": "Claude · 2026-12-16 · builder-follow",
+      "body": "Claude 中的 Salesforce 集成正式开放。除 Sales 外，还新增 Marketing、Revenue Cloud 和 B2B Commerce 技能，面向 Team 与 Enterprise 套餐。",
+      "urls": [
+        "https://x.com/claudeai/status/2132962348159676551"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "GitHub 精选",
+      "title": "openai/plugins：Codex 插件示例与目录配置",
+      "body": "OpenAI 的公开仓库提供可阅读的 Codex 插件示例，按插件目录组织清单，以及可选的技能、MCP 配置、命令、钩子和资源。默认插件目录有统一的市场索引，API Key 登录方式使用单独索引。示例覆盖 Figma、Notion、SwiftUI、macOS、Web 和 Expo 等场景。独立开发者可以参考它怎样将工作说明、工具声明和触发配置放进同一插件，并对比不同复杂度的目录结构。此次依据 Trending 与仓库 README 收录，未安装插件，也未将上榜当成特定版本发布。",
+      "urls": [
+        "https://github.com/openai/plugins"
+      ],
+      "metadata": "信息日期：2026-12-17；来源主体：openai/plugins；内容类型：开源项目"
+    },
+    {
+      "subcategory": "产品灵感",
+      "title": "Vercel Flags：撤销密钥前先展示真实使用情况",
+      "body": "产品做法：控制台和 CLI 按 SDK 密钥展示近期功能开关求值记录。撤销时若过去三天还有使用，会给出提醒。采集依赖新版客户端，旧版本无上报记录。\n可抄作业：将使用来源、观察窗口和撤销影响放在同一决策页面。标清哪些客户端已经上报，让使用记录有可判断的覆盖范围。\n适用位置：API 密钥轮换、旧配置清理和依赖治理。",
+      "urls": [
+        "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "产品灵感",
+      "title": "Vercel Sandbox：为单个沙盒指定仓库访问范围",
+      "body": "产品做法：连接 GitHub 后，控制台可按沙盒查看已授予的仓库和操作。团队所有者可设置项目级限制。凭据留在沙盒外，由出站层处理允许的请求。功能处于公开测试。\n可抄作业：把授权对象和可执行动作显式列出，再提供集中审查入口。设置时应考虑能够连接该沙盒的项目成员也可使用授权。\n适用位置：团队编程助手的私有仓库接入与权限管理。",
+      "urls": [
+        "https://vercel.com/changelog/vercel-sandbox-adds-managed-github-access-in-public-beta"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "产品灵感",
+      "title": "Vercel 登录：分开验证身份和审批应用连接",
+      "body": "产品做法：Claude 用户连接 Vercel 插件时，先登录，再确认连接。首次将 Claude 加入已有账户时要用账户邮箱验证码确认。连接后可通过账户的认证设置重新认证或断开。\n可抄作业：把登录结果、应用授权和撤销入口做成明确可见的独立状态。\n适用位置：已有账户绑定第三方身份与插件接入。",
+      "urls": [
+        "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "技术资讯",
+      "title": "Agent Plugins 1.1：把编辑检查随插件分发",
+      "body": "新增能力：插件可与技能、MCP 声明一起带上钩子。在兼容客户端里，统一的工具描述可表示不同客户端的文件编辑动作。\n怎么接入：在插件根目录 hooks.json 注册如 PostToolUse 的处理程序。处理程序从 JSON 输入读取本地工具信息及 file.modify 等通用描述，按实际客户端能力验证兼容性。\n适用场景：跨客户端复用文件编辑后的 lint 检查与项目约定。",
+      "urls": [
+        "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "技术资讯",
+      "title": "HarnessAgent v2：让长任务从中断中恢复",
+      "body": "新增能力：连接持久后端后，Agent 运行可从崩溃和暂时错误中恢复，已有会话可跨进程控制。v2 支持多种编程 Agent 适配器。\n怎么接入：为 HarnessAgent 指定稳定 id，并在 world 选项传入持久 World。配置沙盒创建和重新连接，使用 prompt、steer、cancel 继续控制共享会话。\n适用场景：可恢复的长时间开发任务及人工接手后的继续执行。",
+      "urls": [
+        "https://vercel.com/changelog/harnessagent-v2-durable-execution"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "技术资讯",
+      "title": "Gemini Live：用短时凭证连接实时音视频会话",
+      "body": "新增能力：Gemini Live 1 面向多语言轮流对话，Gemini Live Duplex 1 支持英语会话中同时听、看、说。两个型号均通过 AI Gateway 提供。\n怎么接入：由服务器调用 gateway.experimental_realtime.getToken 签发短时令牌，浏览器使用 @ai-sdk/react 的实时会话 API。型号分别为 google/gemini-live-1 和 google/gemini-live-duplex-1。\n适用场景：实时语音客服、屏幕引导和英语音视频协作。",
+      "urls": [
+        "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway"
+      ],
+      "metadata": ""
+    }
+  ],
+  "zhengce": [
+    {
+      "subcategory": "全国视野",
+      "title": "国家发展和改革委员会：重庆发布进一步促进民间投资发展若干措施",
+      "body": "重庆市政府办公厅印发促进民间投资的若干措施，围绕改善民间资本进入重大项目的机制，明确对具有收益的铁路、水电、输电通道、油气管道、供水等项目开展专项论证和常态化推介。需由国家或市级审批核准的事项分别按相应程序办理，由各区县及市级部门组织落实。文件落款十一月二十八日，页面十二月十五日发布。企业可结合后续推介清单核实投资条件、收益安排和参与程序。",
+      "urls": [
+        "https://new.tzxm.gov.cn/zckd/gfxwj/202612/t20261216_1410640.shtml"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-15；来源主体：国家发展和改革委员会；内容类型：官方发布；政策状态：正式印发；适用主体：拟参与重庆重大项目的民间投资主体及有关部门；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家发展和改革委员会：国家粮食和物资储备局向甘肃增调500套救灾板房支持做好受灾群众过渡期安置",
+      "body": "国家粮食和物资储备局于十二月十六日向甘肃增调五百套中央救灾板房，用于会宁地震后受灾群众的过渡期安置。这批板房是在此前向甘肃、宁夏调运约一点四万件救灾物资之后追加，依据应急管理部调令组织，重点保障受灾群众安全温暖过冬。十二月十七日发布的消息记录的是中央物资调拨进度，居民可通过当地救灾安置安排核实具体分配地点和时间。",
+      "urls": [
+        "https://www.ndrc.gov.cn/fggz/202612/t20261217_1410676.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-17；来源主体：国家发展和改革委员会；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "教育部：习近平对高校思想政治工作作出重要指示",
+      "body": "全国高校思想政治工作会议十二月十六日在北京召开，传达关于高校思政工作的指示并部署新时代立德树人工程。指示要求改进思政课、拓展实践和网络育人空间、加强工作队伍，健全全员、全过程、全方位的育人机制。会议将课程建设、学生实践、网络阵地和队伍能力纳入同一工作部署，各高校需要结合自身教学与学生工作安排推动落实。报道同时记录全国会议传达及出席情况。",
+      "urls": [
+        "http://www.moe.gov.cn/jyb_xwfb/s6052/moe_838/202612/t20261216_1462660.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：教育部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "教育部：二十国集团峰会第三阶段创新议题讲话公布",
+      "body": "十二月十五日，习近平在迈阿密二十国集团峰会第三阶段就创新发表讲话，提出以宏观政策支持科技创新、产业创新和发展方式创新，借助数字化、智能化与绿色化升级传统产业，布局新兴与未来产业。讲话呼吁以平等开放方式建立创新伙伴关系，帮助发展中国家提高创新能力，并把历次多边机制形成的原则与共识转为行动。教育部转载的讲话全文于北京时间十二月十六日公开。",
+      "urls": [
+        "https://www.moe.gov.cn/jyb_xwfb/moe_176/202612/t20261216_1462563.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：教育部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话",
+      "body": "教育部公布全国硕士研究生招生考试违法违规举报电话，供考生与公众在十二月十七日至二十二日期间反映涉考问题。原公告按省份列出号码，便于按考点所在地联系相应渠道。国家教育统一考试工作部际联席会议有关成员单位已联合部署查处涉考违法违规活动，保障考试公平和考生权益。举报时应核对省份、公布时段及联系方式，具体号码以原页面名单为准。",
+      "urls": [
+        "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202612/t20261217_1462719.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-17；来源主体：教育部；内容类型：官方发布；政策状态：考试监督渠道开放；适用主体：考生及公众；截止日期：2026-12-22"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "教育部简报介绍西北农林科技大学一站式学生社区",
+      "body": "西北农林科技大学把机制、党建、队伍和服务四个方面纳入一站式学生社区建设，由专项领导小组统筹场地、经费和人员，将组织与育人资源延伸至楼栋和社区。学校以建设方案联动学生工作、教务、研究生培养与服务保障，使成长支持贯穿培养过程。教育部简报将这一做法作为高校案例介绍，重点在于把部门协同与便于学生使用的日常服务放在同一社区。",
+      "urls": [
+        "https://www.moe.gov.cn/jyb_sjzl/s3165/202612/t20261216_1462634.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-17；来源主体：教育部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "教育部简报介绍天津大学以工程问题牵引基础研究",
+      "body": "天津大学公布加强基础研究的举措，以战略需求、自由探索和工程问题为牵引，对基础研究、应用基础研究和应用研究作协同安排。学校通过一学科一策的规划，组合培育方向、学术带头人和标志性成果，推动应用数学、量子信息、新能源、柔性电子等方向交叉，牵头开展两项教育部学科先导项目。简报展示的是高校统筹研究资源与形成突破方向的做法。",
+      "urls": [
+        "https://www.moe.gov.cn/jyb_sjzl/s3165/202612/t20261216_1462630.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：教育部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "教育部简报介绍华中农业大学的新农科产教融合平台",
+      "body": "华中农业大学牵头建设国家生物育种产教融合创新平台，围绕教学改革、师资、产业协同和人工智能应用改进新农科培养。学校设立专职团队并统筹教学科研场地，组织校企合作，搭建配套科教和数据计算设施，完善成果转让、许可及横向科研经费管理。简报讨论从产业实际需求组织人才培养与科研协作的方式，读者可查原文了解平台治理和教学组织。",
+      "urls": [
+        "https://www.moe.gov.cn/jyb_sjzl/s3165/202612/t20261216_1462628.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-15；来源主体：教育部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：关于涉诈情况突出APP的通报（2026年第四批）",
+      "body": "工业和信息化部通报第四批涉诈情况突出应用，公安机关发现二十六款应用被不法分子用于电信网络诈骗。主管部门要求互联网服务提供者依法开展风险防控与整改，持续突出且整改不到位的依法处理。此前三批次中，终端厂商和分发平台采用风险提示、下架等措施，部分备案主体受到行政约谈。具体应用以官方附件为准，本轮未核对附件中的各应用名称或版本。",
+      "urls": [
+        "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：工业和信息化部；内容类型：官方发布；政策状态：风险通报及整改要求；适用主体：相关互联网服务提供者及应用分发平台；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：工信部公布新一批机动车产品与两项税收优惠车型目录",
+      "body": "工业和信息化部公布第四百一十四批道路机动车辆生产企业及产品，以及第九十三批车船税减免车型目录和第三十八批新能源汽车购置税减免目录。新批次分别涉及产品许可、节能及新能源车船税、购置税三项管理，适用条件来自对应公告与技术要求。购车或办理税费时，可按产品型号逐项查阅原目录和当期税收规则，车型名单及具体适用参数以正式附件为准。",
+      "urls": [
+        "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_3f688e4f0f6a4aa79eea51db469c7b80.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：工业和信息化部；内容类型：官方发布；政策状态：目录正式公布；适用主体：目录所列生产企业、产品与相应办理主体；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：2026年度重点行业能效、碳效领跑者企业名单公示",
+      "body": "工信部公示重点行业能效、碳效领跑者企业名单征求意见稿。名单经企业自愿申报、省级部门推荐和专家评审形成，公示时间为十二月十六日至二十二日，有异议的单位或个人可在期内向节能与综合利用司递交书面意见。此次公开用于结果监督和异议处理，企业名单保存在附件中。后续认定以主管部门正式结果为准，相关企业可核对原文附件及反馈方式。",
+      "urls": [
+        "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_6b72e4ed28f34c66ad6f3283e8f2fc21.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：工业和信息化部；内容类型：官方发布；政策状态：拟入选名单公示；适用主体：有关企业及异议反馈人；截止日期：2026-12-22"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "工业和信息化部：2026年度节水技术装备、汽车行业绿色制冷装备创新任务揭榜挂帅入围项目名单公示",
+      "body": "工信部公布节水技术装备与汽车绿色制冷装备创新任务入围项目，经过单位申报、地方工信主管部门或央企推荐和专家评审，形成揭榜挂帅名单。十二月十六日至二十二日为公示期，异议应向节能与综合利用司反馈并附证明材料。公告处于入围名单公示阶段，具体项目见附件，后续任务实施与支持条件须查询正式安排。参与单位可据原公告核实名单和异议渠道。",
+      "urls": [
+        "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_8c8ba76d2faa4638a192cd4e9907b3fb.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：工业和信息化部；内容类型：官方发布；政策状态：创新任务入围名单公示；适用主体：相关项目申报单位及异议反馈人；截止日期：2026-12-22"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "民政部：“全国老年普法教育万里行”活动在泰安收官",
+      "body": "全国老年普法教育万里行在山东泰安收官，主办单位总结自九月开展以来的地方实践与特色活动。民政部、全国老龄办和中国老龄协会提出推进老年普法常态化，山东结合当地经验，要求继续将适老化普法送进社区和乡村，统筹多方力量并衔接权益保障服务。此次报道记录活动阶段成果及下一步组织方向，社区后续有何具体讲座或咨询，可关注属地民政及司法服务机构安排。",
+      "urls": [
+        "https://www.mca.gov.cn/n152/n164/c1662004999980015515/content.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：民政部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "民政部：《山西省地名管理办法》修订出台",
+      "body": "山西修订地名管理办法，将于二〇二七年二月一日施行。新办法共二十七条，明确县级以上民政部门的地名管理职责，要求地名方案与本地规划衔接，使用依法批准的标准地名并按规范设置标志。办法鼓励通过二维码等方式提供公共服务和地名文化信息，推动标准地址库、信息资源共享及地名保护名录建设。当地有关部门可据正式全文安排命名、标志更新与历史地名调查。",
+      "urls": [
+        "https://www.mca.gov.cn/n152/n166/c1662004999980015533/content.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-17；来源主体：民政部；内容类型：官方发布；政策状态：已发布，将于2027-02-01施行；适用主体：山西省有关行政主管部门及地名使用主体；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "自然资源部：国务院原则同意太湖流域防洪规划",
+      "body": "国务院原则同意太湖流域防洪规划，要求上海、江苏、浙江、安徽及有关部门组织实施。规划统筹流域和区域、防洪和治涝、工程和非工程措施，着力增强洪涝水外排能力，提高雨水情监测预报水平，加强圩区管理。批复成文于十二月十一日，网站标注十二月十五日发布且现行有效。后续工程和管理措施由相关地区部门按规划推进，实施进度可继续查询主管部门公告。",
+      "urls": [
+        "https://f.mnr.gov.cn/202612/t20261216_2945074.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-15；来源主体：自然资源部；内容类型：官方发布；政策状态：规划获批，现行有效；适用主体：流域有关省市及主管部门；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "住房和城乡建设部：住建部发布建筑师、勘察设计和造价工程师电子执业印章标准",
+      "body": "住房城乡建设部印发两项一体化政务服务平台标准，统一注册建筑师、勘察设计注册工程师及注册造价工程师电子执业印章要求，自二〇二七年一月一日起实施。前一项覆盖技术、样式、管理、业务流程及应用，后一项涉及土建、安装、交通运输和水利工程造价领域的申领、制作、使用、验证及管理。执业人员和平台单位可按对应专业查阅标准，安排印章申请和系统适配。",
+      "urls": [
+        "https://www.mohurd.gov.cn/xinwen/gzdt/art/2026/art_e64f950c4b014a72a002c7f06c281961.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-15；来源主体：住房和城乡建设部；内容类型：官方发布；政策状态：正式发布，将于2027-01-01实施；适用主体：相关注册执业人员及政务服务平台单位；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "住房和城乡建设部：部建筑市场监管司召开2026年治理欠薪冬季行动视频会议",
+      "body": "住房城乡建设部建筑市场监管司部署治理欠薪冬季行动，要求各地重点排查政府和国企项目风险，集中处理存量欠薪、加强源头防控和数字监管，避免违法承包或拖欠工程款传导为工资拖欠。会议要求加强案件查办与部门联动，细化岁末年初建筑农民工工资保障措施。各地住建主管部门需结合项目进度和投诉线索推动处置，劳动者可按当地公布渠道反映具体案件。",
+      "urls": [
+        "https://www.mohurd.gov.cn/xinwen/gzdt/art/2026/art_509a3f428a824e0b9a13b8f3a91a3e90.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-15；来源主体：住房和城乡建设部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "住房和城乡建设部：《黑龙江省城市更新“十五五”规划》印发",
+      "body": "黑龙江发布城市更新“十五五”规划，提出以重点城市带动、按五类城市特点推进并加强双向协同，衔接全省国土空间开发格局。规划围绕人口变化、产业需求和城市功能调整开发边界，推动存量空间集约利用。到二〇三〇年，目标涉及改善寒地人居环境、巩固安全韧性、完善基础设施、加强防灾应急及历史文化保护。有关地市将据规划确定具体更新项目和建设条件。",
+      "urls": [
+        "https://www.mohurd.gov.cn/xinwen/dfxx/art/2026/art_094c6e0838044b39812cfeb7f81f0dcf.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：住房和城乡建设部；内容类型：官方发布；政策状态：规划正式印发；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "住房和城乡建设部：青岛发布住房发展规划，提出五年新增城镇住房 15.7 万套",
+      "body": "青岛公布住房发展“十五五”规划，提出到二〇三〇年新增城镇住房十五点七万套、建设或筹集保障性租赁住房二千五百套、完成回迁安置八点五万套，人均住房面积目标为三十七点三平方米。规划按优化拓展、重点发展和远郊协同三个区域配置供给，围绕人口与产业布局提高匹配度，兼顾存量提质。居民办理安置或保障性租赁申请时应核对具体项目的实施公告。",
+      "urls": [
+        "https://www.mohurd.gov.cn/xinwen/dfxx/art/2026/art_4fd808ab607449efaad19a5895e2de4d.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：住房和城乡建设部；内容类型：官方发布；政策状态：规划正式印发；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：关于交通运输部科技创新平台（第二批） 拟建设名单的公示",
+      "body": "交通运输部公示第二批拟建设科技创新平台名单，经过形式审查、现场核查和专家评议，涉及重点实验室、工程研究与技术创新中心、野外科学观测研究站三类。公示期为五个工作日，单位或个人如有异议，可按通知要求实名提交书面材料。单位反馈须加盖公章并提供联系人，个人需签署真实姓名。平台具体名称和建设单位见附件，本轮仅核对公告正文及程序要求。",
+      "urls": [
+        "https://xxgk.mot.gov.cn/jigou/kjs/202612/t20261217_4230023.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-17；来源主体：交通运输部；内容类型：官方发布；政策状态：第二批拟建设名单公示；适用主体：有关建设单位及异议反馈人；截止日期：公示五个工作日，原文未列截止时刻"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部办公厅关于开展2027年水路运输及辅助业核查工作的通知",
+      "body": "交通运输部部署二〇二七年水路运输及辅助业核查，集中核查截至今年十二月三十一日已取得经营资格或备案的国内、国际及内地与港澳间经营者及相关船舶。工作检查经营资质、营运资格、备案和生产经营情况，也关注违法违规及安全事件。通知明确集中核查工作持续至二〇二七年五月三十一日，企业应按属地主管部门的材料要求和办理安排配合，区别集中核查终期与当地报送期限。",
+      "urls": [
+        "https://xxgk.mot.gov.cn/jigou/syj/202612/t20261216_4229985.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：交通运输部；内容类型：官方发布；政策状态：正式印发年度核查通知；适用主体：符合通知范围的水路运输与辅助业经营者及船舶；截止日期：集中核查至2027-05-31"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "交通运输部：关于2026年度水运工程工法评审结果的公示",
+      "body": "交通运输部水运局公示本年度水运工程工法评审结果，协会接受委托组织评审，从一百三十九个符合申报条件的项目中评出一级工法二十九项、二级工法五十六项。公示期十个工作日，截止十二月二十九日，任何单位和个人可提交书面异议及证明材料，并按公告注明联系人与电话。具体项目在两份表格中，后续正式结果可依据主管部门发布核对。",
+      "urls": [
+        "https://xxgk.mot.gov.cn/jigou/syj/202612/t20261216_4229956.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：交通运输部；内容类型：官方发布；政策状态：评审结果公示；适用主体：相关申报单位和异议反馈人；截止日期：2026-12-29"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "农业农村部启动中美农企交流月",
+      "body": "农业农村部在北京启动中美农企交流月，四十三家两国涉农企业及商协会的代表参加，讨论企业如何参与双边农业交流。活动为政企和企业间建立沟通平台，议题包括稳定双向贸易、加强农业食品产业链配合、协同科技创新。代表提出发挥企业与协会沟通桥梁作用，挖掘互补合作机会。启动会于十二月十五日举行，具体后续活动及参与条件可关注组织方安排。",
+      "urls": [
+        "https://www.moa.gov.cn/xw/zwdt/202612/t20261217_6490371.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-17；来源主体：农业农村部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "农业农村部发布二〇二七年主要粮油作物优良品种和技术模式",
+      "body": "农业农村部遴选水稻、小麦、玉米、大豆、油菜五类主要粮油作物的一百个优良品种与三十三项配套技术模式，服务大面积单产提升。通知要求各地因地制宜组织推广，保质保量做好供种，并将良种、良田、良机和良法结合，加强指导和落地应用。文件十二月十六日发布生效。相关生产主体可按当地适种区域及技术指导选择品种，具体品种清单以原通知所附文件为准。",
+      "urls": [
+        "https://www.moa.gov.cn/govpublic/nybzzj1/202612/t20261216_6490357.htm"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：农业农村部；内容类型：官方发布；政策状态：已发布并生效；适用主体：各地农业主管部门、种业和生产主体；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "商务部办公厅关于公布绿色消费试点单位名单的通知",
+      "body": "商务部公布三十六个绿色消费试点单位，经地方推荐、专家评审和公示后正式确定。试点围绕绿色产品与服务供给、消费模式创新、循环回收、消费环境及基础建设等任务，探索可推广的政策和服务安排。省级商务主管部门负责统筹、指导及协调困难，试点单位需结合建设方向完善实施方案。消费者和商户可查试点名单及各单位后续行动，具体激励措施以当地正式细则为准。",
+      "urls": [
+        "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_266436c73dc441378f6600fcb2c264ee.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-17；来源主体：商务部；内容类型：官方发布；政策状态：试点单位正式公布；适用主体：入选单位及有关省级商务部门；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "文化和旅游部：第三届全国优秀音乐剧展演在深圳开幕",
+      "body": "第三届全国优秀音乐剧展演在深圳开幕，由文化和旅游部与广东省政府主办。十五部入选剧目将在今年十二月至明年一月于深圳七个区、八家剧院演出，另安排创作与人才培养圆桌对谈，以及城市快闪和票根活动。开幕以中外优秀音乐剧选段荟演呈现，展演把剧场演出与公共空间、商旅活动连接起来。观众可据具体剧院的场次、票价及活动规则安排参与。",
+      "urls": [
+        "https://www.mct.gov.cn/whzx/bnsj/yss/202612/t20261216_967946.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：文化和旅游部；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：《河南省消费者权益保护条例》审议通过",
+      "body": "河南新修订的消费者权益保护条例已审议通过，将于二〇二七年三月一日施行。条例八章七十一条，涉及权利义务、监管、救济和消费环境，对健康讲座等方式诱导老年人购买保健产品的情形设置冷静期，对网络服务中的未成年人保护作出要求，并遏制滥用维权程序。办理退货或投诉时，应按正式法规查验适用条件、冷静期起算和具体程序。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/df/art/2026/art_e2059adc8812432a991c7bc13076bdff.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：已审议通过，将于2027-03-01施行；适用主体：河南消费者、经营者和有关监管部门；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：福建泉州深化全链条信用治理赋能经营主体高质量发展",
+      "body": "泉州市场监管部门推进信用风险分类、事前提醒与线上修复，今年累计移出经营异常名录二十一万条次、严重违法失信名单二百五十三条，依风险分类实施差异化抽查占比达百分之九十七。当地在列入异常前提醒整改，配套处罚决定、信用修复告知、合规提示三份说明，并通过国家企业信用信息公示系统受理修复申请。企业可按官方指南核对自身事项所需证明和处理期限。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/df/art/2026/art_8b271dbee26442c9b60294c91904c774.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：《认证认可检验检测优质高效发展“十五五”规划》发布",
+      "body": "市场监管总局发布认证认可检验检测发展“十五五”规划，面向集成电路、新能源、生物医药和低空经济等产业开发检测方法与认证制度，提出新建不少于三十家国家质检中心、三百个检验检测公共服务平台，新兴产业相关国家质检中心占比提高至百分之四十以上。规划也强调证书报告在监管、采购和招投标中的采信，具体建设项目和支持政策将通过后续制度落实。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/mtjj/art/2026/art_8a6dc3ddc5e8419fb2ea86d63fd55a4d.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：规划正式发布；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家市场监督管理总局：《循环经济 循环性绩效的测量和评估》 国家标准发布",
+      "body": "市场监管总局批准发布国家标准 GB/T 48530-2026，为组织、区域和产品等层级测量循环性绩效提供统一框架。标准覆盖原料获取、生产、使用和报废回收，设置资源流入流出、能源、水及经济等指标，关注再使用部件、再生材料、可再生原料和实际回收。评估报告须披露数据缺口与不确定性，便于追溯核查和比较。标准将于二〇二七年三月一日起实施。",
+      "urls": [
+        "https://www.samr.gov.cn/xw/mtjj/art/2026/art_dcef0075e6b14223958c97cde9fa8590.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-16；来源主体：国家市场监督管理总局；内容类型：官方发布；政策状态：国家标准已发布，将于2027-03-01实施；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "全国视野",
+      "title": "国家医疗保障局：医保钱包2.0支持被共济人跨省异地就医购药",
+      "body": "国家医保局介绍医保钱包 2.0 的跨省异地就医购药功能。职工医保参保人可通过国家医保服务平台绑定亲属关系，把个人账户余额共济给亲属。跨省居住的被共济人按要求完成异地备案后，可在符合条件的定点医药机构用共济额度支付医药费个人负担部分。报道列举河北参保人在北京结算的案例，实际使用前可核对两地开通情况、备案方式及定点机构支持范围。",
+      "urls": [
+        "https://www.nhsa.gov.cn/art/2026/12/17/art_14_23678.html"
+      ],
+      "metadata": "地区层级：全国视野；信息日期：2026-12-17；来源主体：国家医疗保障局；内容类型：官方发布；政策状态：既有功能更新与使用案例；适用主体：符合开通条件的职工医保参保人及被共济亲属；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：省委常委会召开会议",
+      "body": "福建省委常委会研究防灾减灾、老龄事业和党内法规工作落实。会议要求加强气象、水文和地灾监测预警，排查基础设施隐患，前置应急物资与力量，做好极端天气及冬季生活保障。老龄方面提出健全多层次养老保障，加强健康促进和精神文化服务，培育银发经济并建设老年友好社会。相关部门按照会议部署细化措施，具体待遇及事项办理可查后续正式政策。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261216_7267930.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-16；来源主体：福建省人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：省政府党组会议和省政府常务会议召开",
+      "body": "福建省政府党组会和常务会讨论二〇二七年政府工作报告稿，研究拜访国家部委和央企有关事项的落实。会议要求提高养老保障和服务水平，培育银发经济、家政服务等消费增长点，整治养老领域群众身边的不正之风，并推进闽派文艺精品工程和法治政府建设。此次报道记录政府工作研究和政策方向，政府工作报告稿及各专项任务应以正式发布版本为准。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261217_7267937.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-17；来源主体：福建省人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：全国首批纺织服装创意设计领航集聚区公布 我省一集聚区入选",
+      "body": "福州纺服闽江大学科创湾进入全国首批纺织服装创意设计领航集聚区，共八个集聚区入选。闽江大学牵头联动高校、研究机构与企业，提供设计研发、人才实训、成果转化和品牌孵化服务，推动高校研发、企业试制与市场转化衔接。重点涉及纤维面料、智能制造、服饰设计和非遗技艺，报道列出累计七十余项横向技术转化和二十余项专利成果转化，反映平台既有进展。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261217_7267942.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-17；来源主体：福建省人民政府；内容类型：官方发布；政策状态：首批集聚区名单公示；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：京闽（三明）科技成果对接活动举行",
+      "body": "京闽科技成果对接活动在三明举行，五个合作项目现场签约，企业发布技术需求，服务机构展示科技服务平台小程序。高校院所介绍新型材料、传感系统及固废利用等成果，两地继续通过科技特派员、产业培育和园区共建推动对接。报道公布一百三十七人次北京专家参与与累计一百五十七个科技开发项目等既有成果。项目后续合作和支持条件以具体签约及主管部门安排为准。",
+      "urls": [
+        "https://www.fujian.gov.cn/xwdt/fjyw/202612/t20261217_7267943.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-17；来源主体：福建省人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省人民政府：上海与福建印发上海市、三明市“十五五”对口合作实施方案",
+      "body": "上海、福建公布对口合作实施方案，围绕红色文化传承、农业产业和农文旅协作、园区共建、人员技术交流推进上海与三明合作。方案提出建设长征国家文化公园三明段、壮大沙县小吃等产业，推动生物医药、数据服务等领域对接上海产业链。文件十一月十日落款、十二月十六日公开，提出到二〇三〇年的合作目标，具体项目启动和参与条件由后续落实安排明确。",
+      "urls": [
+        "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261216_7267741.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-16；来源主体：福建省人民政府；内容类型：官方发布；政策状态：正式印发合作实施方案；适用主体：上海、福建和三明有关单位；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省发展和改革委员会：福建发布二〇二七年电力中长期市场交易方案",
+      "body": "福建明确年度、月度及月内电力中长期交易组织方式，采用协商、挂牌、集中竞价与滚动撮合。十千伏及以上工商业用户原则上直接入市，暂未直接交易的由电网企业代理购电，新增同电压等级用户原则上在并网六个月内全电量直接交易。独立储能和虚拟电厂可按规则参与。工商业用户可在批发和零售方式之间选择，售电公司需按交易规则完成套餐和履约保障安排。",
+      "urls": [
+        "https://fgw.fujian.gov.cn/zfxxgkzl/zfxxgkml/bwgfxwj/202612/t20261217_7268036.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-17；来源主体：福建省发展和改革委员会；内容类型：官方发布；政策状态：正式印发二〇二七年交易方案；适用主体：符合方案的发电企业、工商业用户、售电公司及新型经营主体；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省科学技术厅：省科技信息研究所AI视频荣获福建省科普创作大赛一等奖",
+      "body": "福建省科技信息研究所作品《Token 来了》获得省科普作品创作大赛科普视频类一等奖。活动征集三千五百余件作品，报道将该项获奖与研究所探索 AI 辅助科普创作联系起来。研究所已在政策解读、科研成果推广和科学知识普及场景使用数字主播、长图、短视频，并面向相关医疗系统和院校开展专题讲座与影像技术指导。消息记录本届获奖与应用情况，后续活动可关注主管部门。",
+      "urls": [
+        "https://kjt.fujian.gov.cn/xxgk/kjyw/zsdwdt/202612/t20261216_7267805.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-16；来源主体：福建省科学技术厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省科学技术厅：2026年福建省高级技术经理人培训顺利举办",
+      "body": "福建省科技厅举办高级技术经理人培训，来自高校、科研院所、国企、技术转移及投资机构等七十余人参加。课程参照国家技术转移专业人员能力培训大纲，涵盖商业计划书、知识产权资本化、国际技术转移、中试及概念验证。培训采用理论学习、圆桌讨论、案例汇报及导师评议，重点提高成果转化的实务能力。本次活动已于十二月九日至十日举行，页面为本轮发布的工作总结。",
+      "urls": [
+        "https://kjt.fujian.gov.cn/xxgk/kjyw/stdt/202612/t20261215_7266270.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-15；来源主体：福建省科学技术厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省科学技术厅转发中国科学院关于发布国家重点研发计划“科技基础条件自主保障能力提升”重点专项2026年度项目申报指南的通知",
+      "body": "福建省科技厅转发中国科学院国家重点研发计划相关专项申报指南，要求拟由省厅推荐的单位通过国家科技管理信息系统提交，并对材料真实性、避免重复申报负责。网页发布时间为十二月十六日，但正文把提交截止写成二〇二六年一月五日十六时，存在时间矛盾。申报单位应回查中国科学院原通知、系统状态或主管部门更正，本轮仅记录转发事项与原文日期风险，未推定更新后的截止日。",
+      "urls": [
+        "https://kjt.fujian.gov.cn/xxgk/tzgg/202612/t20261216_7267754.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-16；来源主体：福建省科学技术厅；内容类型：官方发布；政策状态：转发申报指南，正文时限异常待核；适用主体：拟通过福建省科技厅推荐的申报单位；截止日期：原文2026-01-05 16:00，与发布日期冲突"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省科学技术厅关于开展2027年福建省科技特派团服务重点产业链专项项目申报工作的通知",
+      "body": "福建省科技厅组织科技特派团服务县域重点产业链专项，采用揭榜挂帅遴选。牵头单位须为省内高校或科研院所，发起人须具高级职称，团队不少于六人，企业可作为合作单位。单项目申请省级财政资助不超过一百万元，实施期为二〇二七年五月至二〇三〇年四月。网上申报截止二〇二七年一月十日，推荐截止一月二十五日。应同时核对需求榜单、在研及到期未验收项目等限制。",
+      "urls": [
+        "https://kjt.fujian.gov.cn/xxgk/tzgg/202612/t20261216_7267738.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-16；来源主体：福建省科学技术厅；内容类型：官方发布；政策状态：专项申报中；适用主体：福建省内高校与科研院所牵头的合格团队；截止日期：2027-01-10申报，2027-01-25推荐，原文未列具体时刻"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省工业和信息化厅：2025年度福建省工艺美术系列高级职称评审工作顺利完成",
+      "body": "福建完成二〇二五年度工艺美术系列高级职称评审，七人获正高级工艺美术师、九人获高级工艺美术师。此次首次把现场实操纳入评审，参评者在所选类别内抽题，用原材料完成核心工序和基础技法考核，并加强任现职以来业绩证明的审核。结果体现评价向实际技艺和工作成效倾斜。后续申报者可持续关注新一轮评审通知及正式材料和操作要求。",
+      "urls": [
+        "https://gxt.fujian.gov.cn/zwgk/xw/jxyw/202612/t20261215_7267696.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-15；来源主体：福建省工业和信息化厅；内容类型：官方发布；政策状态：职称评审已完成；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省财政厅：我省九成钢铁行业差别电价资金用于支持转型升级、节能降碳",
+      "body": "福建财政、工信和发改部门发布钢铁行业差别电价资金使用规定，将收入的百分之十用于弥补电网执行成本，其余支持装备升级、低碳冶炼和短流程改造。完成产能置换一致性核验并退出限制类装备的企业，一次性奖励上限二千万元，符合条件的低碳冶炼和电炉短流程改造项目上限各五百万元。企业应对照装置退出、产能利用率及持续生产等条件核验资格。",
+      "urls": [
+        "https://czt.fujian.gov.cn/zwgk/czxw/202612/t20261216_7267532.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-16；来源主体：福建省财政厅；内容类型：官方发布；政策状态：资金使用规定已印发；适用主体：达到相应升级、低碳或短流程改造条件的钢铁企业；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省自然资源厅：李强签署国务院令 公布《生产安全事故隐患排查治理条例》",
+      "body": "国务院公布生产安全事故隐患排查治理条例，自二〇二七年一月一日起施行。条例六章六十条，明确生产经营单位主体责任与行业监管职责，要求健全隐患排查治理制度、实行闭环管理，规范外包安全。对重大事故隐患需重点排查，并按规定报告、治理及验收，同时建立内部报告奖励和自我监督机制。福建自然资源部门转载此次发布消息，实施中的细节以条例正式文本为准。",
+      "urls": [
+        "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261216_7267681.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-16；来源主体：福建省自然资源厅；内容类型：官方发布；政策状态：已公布，将于2027-01-01施行；适用主体：生产经营单位及依法负有安全生产监督职责的部门；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省自然资源厅：件件有着落！三明局推行包片联系下沉服务机制",
+      "body": "三明自然资源局由局领导带队组建包片下沉服务组，面向十一县市区梳理高风险、跨业务和进度滞后的问题，开展现场核查与指导。报道以尤溪一处建房切坡为例，工作人员现场研判风险、协助制定临时管控措施，并指导将点位纳入地灾治理项目储备。该机制把上级业务指导与基层实地排查结合起来，治理工程能否实施还要依据风险评估和项目审批。",
+      "urls": [
+        "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202612/t20261216_7267605.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-16；来源主体：福建省自然资源厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省生态环境厅：闽赣携手联防共治 守护横江一汪清水",
+      "body": "福建与江西生态环境部门在横江省际流域组织联合执法监测，对养殖场污染防治、饮用水水源地保护、入河排污口及省界自动监测站开展检查。两地混合编组、同步采样，并交流设备运行和数据质量管理，提出通过联络员共享信息、定期排查跨界河道和风险污染源。报道反映协同检查和监管机制建设，具体排放或水质结果须查独立监测数据。",
+      "urls": [
+        "https://sthjt.fujian.gov.cn/zwgk/sthjyw/stdt/202612/t20261216_7267718.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-16；来源主体：福建省生态环境厅；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省生态环境厅：漳州微水环保科技有限公司申请危险废物经营许可证《危险废物经营许可证》的公示（2026.12.16） 2026-12-16",
+      "body": "福建生态环境厅公示拟向漳州微水环保科技有限公司颁发危险废物经营许可证，公司及设施位于漳浦县赤湖皮革工业园区。拟许可内容包括指定类别含铬废物的收集、贮存与利用，规模为每年九千九百吨、有效期一年。公示为十二月十七日至二十三日，公众可按原公告向省生态环境厅提出意见。当前处于拟发证阶段，最终经营范围和期限以许可证为准。",
+      "urls": [
+        "https://sthjt.fujian.gov.cn/zwgk/ywxx/gtfwhjgl/202612/t20261216_7267517.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-16；来源主体：福建省生态环境厅；内容类型：官方发布；政策状态：拟颁发许可证公示；适用主体：相关经营单位和公众；截止日期：2026-12-23"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省生态环境厅：福建解读 2026 至 2030 年应对气候变化行动方案",
+      "body": "福建十八部门联合印发应对气候变化行动方案，解读提出二〇三〇年前碳排放总量达峰，碳市场覆盖行业单位产品二氧化碳排放比二〇二五年下降约百分之三。方案安排二十七项任务与十三个重大工程，覆盖能源、产业和交通降碳、非二氧化碳温室气体管控、碳足迹管理、风险观测和气候适应，也重视蓝绿碳汇与两岸合作。指标及实施责任应按正式方案核对。",
+      "urls": [
+        "https://sthjt.fujian.gov.cn/zwgk/wjjd/wzjd/202612/t20261216_7267869.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-16；来源主体：福建省生态环境厅；内容类型：官方发布；政策状态：正式方案已印发，本文为政策解读；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "福建视野",
+      "title": "福建省生态环境厅：福建解读土壤、地下水和农业农村生态环境保护方案",
+      "body": "福建生态环境厅解读二〇二六至二〇三〇年保护实施方案，从建设用地风险、农用地分类治理、地下水源头防控、美丽乡村建设和监管能力五方面部署二十七项任务。方案提出到二〇三〇年土壤与地下水环境稳中向好，并细化农村污水、生活垃圾及农业废弃物治理。指标表和二十五项工程清单列在附件，各地须分解目标、组织项目，省厅将开展进展调度和评估。",
+      "urls": [
+        "https://sthjt.fujian.gov.cn/zwgk/wjjd/wzjd/202612/t20261215_7266350.htm"
+      ],
+      "metadata": "地区层级：福建视野；信息日期：2026-12-15；来源主体：福建省生态环境厅；内容类型：官方发布；政策状态：正式方案政策解读；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人民政府：正式获批！我市市县两级国土空间总体规划动态维护方案启用",
+      "body": "泉州市本级和下辖七县市的国土空间总体规划动态维护方案获批启用，结合规划“一张图”调整管控边界、用地结构与重点项目清单。全市耕地保有量保持不低于一百四十六点八万亩，生态保护红线不低于六百三十三点九三万亩。工作补齐教育、医疗、养老等服务空间，保护古城和文化遗产，并对交通、能源水利和生态修复项目进行分类上图。用地安排应依正式规划图件和审批结果核对。",
+      "urls": [
+        "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/202612/t20261217_3352695.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-17；来源主体：泉州市人民政府；内容类型：官方发布；政策状态：市县动态维护方案获批启用；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人民政府：泉州市与三明市新时代山海协作工作座谈会召开",
+      "body": "泉州与三明于十二月十五日至十六日开展山海协作交流，座谈提出推进飞地园区提质、交通物流互联、文旅合作和利益共享。泉州代表团考察泉三高端装备产业园、相关制造企业和无人机试飞基地，了解产业链配套、科技合作与项目建设。会议强调两地以既有对口协作机制推进事项落实，结合山区资源与沿海产业优势搭建合作平台，后续可跟踪园区具体项目与合作进度。",
+      "urls": [
+        "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/202612/t20261217_3352696.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市教育局：泉州在晋江交流幼儿园科技教育与人工智能启蒙实践",
+      "body": "泉州市教育局统筹省级教育教学开放和示范幼儿园展示活动，由晋江三所幼儿园共同承办，吸引省内各地三百余名园长和骨干教师参与。活动结合闽南文化、户外自主游戏及探究实践，展示怎样把科技教育与适龄人工智能启蒙融入幼儿园日常，并通过开放观摩促进区域交流。报道记录教学实践及展示活动，具体课程设置仍由园所依年龄特点和教学要求安排。",
+      "urls": [
+        "https://jyj.quanzhou.gov.cn/zwgk/zwdt/zhxw/202612/t20261216_3352439.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市教育局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期；主题：数字经济"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市教育局：走出园门第一课 学礼观赛长见识",
+      "body": "泉州幼师附属幼儿园组织孩子到泉州六中观摩运动会开幕式，作为班级常态化校外实践的一项安排。活动前教师带领孩子学习外出安全规则和文明礼仪，现场练习按时出发、有序落座、安静观看，通过队列和表演感受体育合作与中学校园环境。市教育局转载这一案例，说明将公共秩序训练与真实场景体验结合的方法，后续实践可由园所结合班级教学安排开展。",
+      "urls": [
+        "https://jyj.quanzhou.gov.cn/zwgk/zwdt/xqxw/202612/t20261216_3352447.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市教育局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市财政局代管资金财政专户开户银行招标项目公开招标公告",
+      "body": "泉州市财政局就代管资金财政专户开户银行组织公开招标，项目编号 CXQZGK2026181。邀请境内依法设立并符合财政专户管理要求的市级商业银行等合格机构参与，同一行别按项目所在地最高层级机构投标。密封文件递交和开标均为二〇二七年一月七日九时整，北京时间。参与银行应查招标文件第二部分、服务一览表及资质证明要求，并按公告载明地点递交。",
+      "urls": [
+        "https://czj.quanzhou.gov.cn/zwgk/tzgg/202612/t20261217_3352710.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-17；来源主体：泉州市财政局；内容类型：官方发布；政策状态：公开招标中；适用主体：满足财政专户管理与招标资质要求的银行机构；截止日期：2027-01-07 09:00 Asia/Shanghai"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市人力资源和社会保障局：政府网站与政务新媒体自查整改情况表（2026年第四季度）",
+      "body": "泉州市人社局公布第四季度政府网站与政务新媒体自查表，检查时间为十二月十六日。检查对象为局政府网站和“泉州人社”微信公众号，表中均标为合格，突出问题和整改内容栏未列具体事项。本次公示对应本部门两个信息发布入口，便于公众核对官方服务渠道及本期检查结论。后续问题和整改进展由主管部门按各期自查表或相关通报更新。",
+      "urls": [
+        "https://rsj.quanzhou.gov.cn/zwgk/zxdt/tzgg/202612/t20261216_3352687.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市人力资源和社会保障局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市民政局：寒冬送温暖--泉州市救助站筑牢街头温暖防线",
+      "body": "寒潮期间，泉州市救助站根据民政部门部署开展中心城区街面专项救助，重点巡查车站码头、地下通道、桥梁涵洞和废弃房屋等可能露宿区域。工作人员结合发现人员情况提供棉衣棉被、救助联络方式及就业信息，并引导有需要者联系救助站。报道记录现阶段救助安排和实地服务案例，市民发现生活无着人员时可查市救助站官方联系渠道，转告具体位置与求助需求。",
+      "urls": [
+        "https://mzj.quanzhou.gov.cn/mzyw/tpxw/202612/t20261215_3352263.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-15；来源主体：泉州市民政局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市自然资源和规划局：蓝图点亮少年梦 科普厚植家乡情--我市举办“启梦者”基层科普巡展进校园志愿服务活动",
+      "body": "泉州“启梦者”基层科普巡展走进永春五里街中心小学，由市科协、教育局等单位主办，城市规划展示馆参与。志愿服务以城市规划启蒙为主线，通过图文展区展示城市总体格局、古城与生态保护、重点片区建设及综合交通，把日常生活和规划知识联系起来。活动将城市展馆内容带到县域校园，为学生理解家乡建设提供可参照的材料，报道记录的是本期已举办活动。",
+      "urls": [
+        "https://zyghj.quanzhou.gov.cn/xwdt/gzdt/202612/t20261216_3352557.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市自然资源和规划局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市自然资源和规划局关于注销永春县宏业矿产有限公司壶山矿区铅锌矿采矿许可证的公示",
+      "body": "泉州自然资源和规划局发布拟注销永春宏业矿产壶山矿区铅锌矿采矿许可证的公示。公告说明许可证已到期，采矿权人未按要求申请延续或经告知后办理注销。正文列明十二月十六日至二〇二七年一月二十七日的公示期，抓取页面同时含“公示已结束”提示，当前受理状态需要直接向主管部门核对。企业与利害关系人处理异议应以原公告的书面反馈方式和实际受理状态为准。",
+      "urls": [
+        "https://zyghj.quanzhou.gov.cn/xxgk/zdxxgk/ghgs/jsxmpqgs/202612/t20261216_3352332.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市自然资源和规划局；内容类型：官方发布；政策状态：拟注销公示，抓取状态与正文时段有冲突；适用主体：相关采矿权人及利害关系人；截止日期：正文2027-01-27，实际受理状态待核"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市住房和城乡建设局：关于2026年11月泉州市中心市区青年人才租赁住房试点申请审核结果的公示",
+      "body": "泉州市住建局公布中心市区青年人才租赁住房试点十一月申请的审核结果，依据人才人口“双增”行动及租赁住房试点方案办理。公示从十二月十七日持续至二十三日，申请人可查看原公告附件，并在公示期内向市住建局住房保障科反馈异议。页面含办公地址、邮箱和电话，具体名单及个人审核结果保存在附件中，本轮仅记录结果公示的适用申请批次、期限和办理入口。",
+      "urls": [
+        "https://zfjsj.quanzhou.gov.cn/xygl/bzxzf/bzxzf/202612/t20261216_3352610.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市住房和城乡建设局；内容类型：官方发布；政策状态：十一月申请结果公示；适用主体：十一月青年人才租赁住房试点申请人和异议反馈人；截止日期：2026-12-23"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市住房和城乡建设局：关于泉州发展依云轩、格澜郡 项目人才限价房销售资格申请常态化受理11月审核通过名单的公示",
+      "body": "泉州住建局公布依云轩、格澜郡人才限价房销售资格十一月常态化受理结果。十一月一日至三十日共收到十一人申请，均通过审核。通过名单于十二月十七日至十九日公示，有异议可在公示期联系市住建局住房保障科。此次公开的是已受理批次的资格审核，购房办理、房源选择与销售流程仍按项目方案及后续通知执行。个人是否在列应核对正式名单附件。",
+      "urls": [
+        "https://zfjsj.quanzhou.gov.cn/xygl/bzxzf/bzxzf/202612/t20261216_3352609.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市住房和城乡建设局；内容类型：官方发布；政策状态：人才限价房资格审核结果公示；适用主体：十一月相关项目销售资格申请人及异议反馈人；截止日期：2026-12-19"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市交通运输局：2026年承担道路运输车辆达标核查检验检测机构“双随机、一公开”抽查结果公示",
+      "body": "泉州市交通运输局公开承担道路运输车辆达标核查的检验检测机构随机抽查结果，正文按机构列示抽查日期和合格结论。多家机构于十一月十八日至二十五日期间受检，涉及中心城区及永春、石狮、泉港、惠安、晋江等地。公告发布于十二月十七日，用于披露特定检查对象与当次结论。需要核对某站点时可按机构全称和检查日期查正文表格。",
+      "urls": [
+        "https://jtj.quanzhou.gov.cn/zwgk/gsgg/202612/t20261217_3352809.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-17；来源主体：泉州市交通运输局；内容类型：官方发布；政策状态：抽查结果公示；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市交通运输局：2026年在营网约车平台公司“双随机、一公开”抽查结果公示",
+      "body": "泉州市交通运输局公示在营网约车平台公司的双随机抽查结果。四家平台分别于十一月十八日和十九日接受运输科抽查，公告逐家列出检查对象和当次结论，均为合格。公示面向被抽查对象及社会公众，反映这次检查时点和适用范围。乘客、驾驶员或经营单位如需核对具体平台，可按企业全称查原表，并以交通部门后续公布的经营信息判断当前情况。",
+      "urls": [
+        "https://jtj.quanzhou.gov.cn/zwgk/gsgg/202612/t20261217_3352806.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-17；来源主体：泉州市交通运输局；内容类型：官方发布；政策状态：抽查结果公示；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市交通运输局：2026年危货、网络货运“双随机、一公开”抽查结果公示",
+      "body": "泉州市交通运输局公布道路危险货物运输企业和网络货运平台抽查结果，列出四个检查对象。检查记录包括未发现明显问题、未实际经营，以及停车场设置、应急预案、风险评估、经营范围和运价公示等需关注情形。抽查发生于十一月下旬，结果十二月十七日公开。相关企业可按明确的问题逐项核对整改要求，后续处理进展以主管部门记录为准。",
+      "urls": [
+        "https://jtj.quanzhou.gov.cn/zwgk/gsgg/202612/t20261217_3352805.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-17；来源主体：泉州市交通运输局；内容类型：官方发布；政策状态：抽查结果公示；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市水利局：泉州市龙门滩水资源调配中心2027年职工食堂餐饮服务采购结果公告（采购包1）",
+      "body": "泉州市龙门滩水资源调配中心公布二〇二七年职工食堂餐饮服务采购结果，项目编号 [350501]CJX[CS]2026002。第一采购包由福建中食惠食品科技有限公司成交，金额五十四万七千零七十四元，评审总得分九十九点三九。公告披露服务范围、要求、时间和标准按竞争性磋商文件执行。供应商及相关方可按采购结果公告查阅标的信息及异议流程。",
+      "urls": [
+        "https://slj.quanzhou.gov.cn/zwgk/tzgg/202612/t20261217_3352788.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-17；来源主体：泉州市水利局；内容类型：官方发布；政策状态：采购成交结果已公布；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市水利局：泉州市龙门滩水资源调配中心2027年物业管理社会化服务采购结果公告（采购包1）",
+      "body": "泉州市龙门滩水资源调配中心公布二〇二七年物业管理社会化服务采购第一包结果，项目编号 ZXCG-350501-CJX-20260001。福州汇成生态环境有限公司成交，成交金额和评审价格均为二十六万七千六百元。公告列明供应商、采购标的和服务要求等信息，履约具体范围与服务时间需结合采购文件和合同核对。该页面用于公开本包已经确定的成交结果。",
+      "urls": [
+        "https://slj.quanzhou.gov.cn/zwgk/tzgg/202612/t20261217_3352784.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-17；来源主体：泉州市水利局；内容类型：官方发布；政策状态：采购成交结果已公布；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市水利局：2026年度泉州市水利局关于泉州开发区医院项目（一期）和浔美湾沿岸景观提升项目1标-通海段水土保持设施自主验收备案公示",
+      "body": "泉州市水利局公示泉州开发区医院一期和浔美湾沿岸景观提升项目通海段的水土保持设施自主验收备案。两项目提交的申请表、水土保持设施验收鉴定书符合备案要求，主管部门同意备案，水土保持补偿费栏列为免征。原表分别列明建设单位、第三方机构、自主验收和报备时间。此次公示对应水土保持设施备案环节，其他工程验收事项按各主管部门程序另行核对。",
+      "urls": [
+        "https://slj.quanzhou.gov.cn/zwgk/tzgg/202612/t20261216_3352625.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市水利局；内容类型：官方发布；政策状态：自主验收资料符合要求并同意备案；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市农业农村局：泉州市财政局 泉州市农业农村局关于下达2026年市级财政乡村振兴专项资金（特色畜牧业发展）的通知",
+      "body": "泉州市财政局、农业农村局下达市级乡村振兴特色畜牧业发展专项资金三百六十万元，包括草食动物养殖一百三十五万元、畜牧业新技术等推广二十五万元、畜禽屠宰转型升级二百万元。资金分配、任务清单及绩效目标随附件下达，各地按专项管理规定和国库管理制度办理支付，做好专款专用及绩效跟踪。经营主体可向县级部门核对具体项目和执行条件。",
+      "urls": [
+        "https://nyncj.quanzhou.gov.cn/xxgk/czzj/zjfpgk/202612/t20261216_3352584.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市农业农村局；内容类型：官方发布；政策状态：市级资金已下达；适用主体：有关县级财政农业部门及专项任务承担单位；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市农业农村局：泉州市财政局 泉州市农业农村局关于下达2026年市级财政乡村振兴专项资金（整镇推进产业提升项目）的通知",
+      "body": "泉州下达市级财政乡村振兴整镇推进产业提升专项资金三千万元，列入农村生产发展支出，并同步下达资金分配、任务清单和绩效目标。文件发至县市区及泉州台商投资区相关部门，要求按资金使用范围和国库规则支付，落实用途监管与绩效管理。各地具体获配金额和执行任务应核对附件，企业、合作社或农户的参与条件由相应项目安排明确。",
+      "urls": [
+        "https://nyncj.quanzhou.gov.cn/xxgk/czzj/zjfpgk/202612/t20261216_3352482.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市农业农村局；内容类型：官方发布；政策状态：市级资金已下达；适用主体：相关县区及台商投资区主管部门、项目实施单位；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市农业农村局：泉州市财政局 泉州市农业农村局关于下达2026年市级财政衔接推进乡村振兴补助（第二批产业发展项目）资金的通知",
+      "body": "泉州向南安、安溪、永春、德化下达第二批产业发展项目乡村振兴衔接补助一千八百三十九点五二万元，采用因素法切块，从晋江洛阳江上游水资源保护补偿专项资金安排。款项用于产业发展，优先保障低收入农户产业需求及公益性岗位开发。分配表、任务清单与绩效目标同步下达，具体项目资金、到户条件和岗位安排应以县级正式执行文件为准。",
+      "urls": [
+        "https://nyncj.quanzhou.gov.cn/xxgk/czzj/zjfpgk/202612/t20261216_3352479.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市农业农村局；内容类型：官方发布；政策状态：第二批补助资金已下达；适用主体：南安、安溪、永春、德化主管部门及合格项目主体；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市农业农村局：关于拟推荐申报2027年度省级乡村振兴示范村创建对象名单的公示",
+      "body": "泉州农业农村局公示拟推荐的二〇二七年度省级乡村振兴示范村创建对象，经县级申报和市级审核，拟推荐柏山村等七十五个村，含两个备选对象。公示自十二月十六日至二十二日，群众可来信、来电或来访反映情况。名单属于市级拟推荐阶段，后续还要经过省级程序。相关村及公众可查公告附件核对名称，并按公示联系方式提交意见。",
+      "urls": [
+        "https://nyncj.quanzhou.gov.cn/xxgk/czzj/xmqkgk/202612/t20261216_3352474.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市农业农村局；内容类型：官方发布；政策状态：拟推荐创建对象公示；适用主体：相关村及异议反馈人；截止日期：2026-12-22"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市商务局关于征集2026年“品质数码 惠八闽”活动参与商户的公告",
+      "body": "泉州商务局征集品质数码惠八闽参与商户，适用于泉州注册并满足活动承办条件的商户，报名至十二月十八日十六时三十分。活动面向实付价格超过六千元的手机、平板、智能手表手环及眼镜，按扣除其他优惠后的销售价补贴百分之十，单件上限一千元、每人每类一件，与全国数码购新补贴不可叠加。本公告开放商户征集，消费者购买时间和渠道应核对后续活动安排。",
+      "urls": [
+        "https://qzbofcom.quanzhou.gov.cn/zwgk/tzgg/202612/t20261216_3352580.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市商务局；内容类型：官方发布；政策状态：参与商户征集中；适用主体：泉州依法注册并符合活动条件的数码商户；截止日期：2026-12-18 16:30 Asia/Shanghai"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市统计局：泉州市迅速贯彻全省第四次全国农业普查工作视频会议精神",
+      "body": "泉州组织收看福建第四次全国农业普查视频会后，进一步部署本市普查工作。入户登记计划自二〇二七年一月一日开始，市、县、乡、村四级需逐层压实责任，将任务落实到普查小区、普查员与指导员，并按日程和标准落实登记。会议要求统计、农业农村等部门加强协调，以组织保障、宣传动员和过程管理提高登记质量。具体入户安排由属地机构按普查计划公布。",
+      "urls": [
+        "https://tjj.quanzhou.gov.cn/zwgk/gzdt/202612/t20261216_3352445.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-16；来源主体：泉州市统计局；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "泉州市医疗保障局：关于开展腔静脉滤器全省性联盟采购中选产品信息维护的通知",
+      "body": "泉州医保局转发腔静脉滤器全省联盟采购中选产品信息维护安排，填报期为十二月十八日至二十六日。有关企业须登录福建医保信息平台招采交易子系统，先填写企业基础资料，审核通过后补充注册证等中选产品信息，按公告栏目和要求完成数据维护。范围为本次联盟采购已经中选的产品，企业办理时可对照中选名单、审核状态及系统开放时间，避免误读为新一轮招标。",
+      "urls": [
+        "https://qzybj.quanzhou.gov.cn/xwzx/tzgg/202612/t20261217_3352729.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-17；来源主体：泉州市医疗保障局；内容类型：官方发布；政策状态：中选产品落地执行前信息维护；适用主体：本次腔静脉滤器联盟采购中选产品相关企业；截止日期：2026-12-26"
+    },
+    {
+      "subcategory": "泉州视野",
+      "title": "惠安县人民政府：惠安第十九届人民代表大会第一次会议开幕",
+      "body": "惠安县第十九届人民代表大会第一次会议十二月十六日在县文化中心开幕，应到代表三百五十四人、实到三百四十六人。代县长代表县政府作工作报告，内容包括过去五年及二〇二六年工作回顾、未来五年总体要求和目标、二〇二七年主要安排与政府建设。报告围绕县域产业升级、营商环境、城乡融合与民生改善回顾阶段工作，具体年度任务和配套措施可继续查阅大会正式报告与后续文件。",
+      "urls": [
+        "https://www.huian.gov.cn/zwgk/xwzx/haxw/202612/t20261217_3352715.htm"
+      ],
+      "metadata": "地区层级：泉州视野；信息日期：2026-12-17；来源主体：惠安县人民政府；内容类型：官方发布；政策状态：官方工作动态、数据或科普发布；不推定新增申报资格；适用主体：原文所涉单位、行业与公众；不推定个人符合资格；截止日期：非申报事项或原文未列统一截止日期"
+    }
+  ],
+  "fupan": [
+    {
+      "subcategory": "每日成长复盘",
+      "title": "撤销旧密钥前如何确认没有遗留调用",
+      "body": "Vercel Flags 为 SDK 密钥提供使用情况。复盘一次已有的密钥轮换流程，检查是否能区分各环境、各消费端和最后使用时间。试跑时可以先用预发布环境核对新钥验证和旧钥观测，给低频批任务保留一个完整运行周期，在能够定位旧调用方后再决定撤销窗口。",
+      "urls": [
+        "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "每日成长复盘",
+      "title": "长任务恢复时，哪些操作要确保只执行一次",
+      "body": "HarnessAgent v2 提供持久执行与恢复。可用它对照简报链路，把抓取、生成、提交和公开部署分别标记为可重试或需先读远端状态的步骤。发生中断时，先用日期、提交哈希和远端数据判断已完成环节，尤其检查重启后会不会重复提交、覆盖工件或跳过实际部署。",
+      "urls": [
+        "https://vercel.com/changelog/harnessagent-v2-durable-execution"
+      ],
+      "metadata": ""
+    },
+    {
+      "subcategory": "每日成长复盘",
+      "title": "活动报名、商品上线和消费者补贴要分三个时间点",
+      "body": "泉州商务部门的手机补贴活动先征集供应商和商品。可在做活动页或资讯卡时分别保存商家申报截止、商品开售时间和消费者申请条件，仅对已经有依据的字段显示时间，并将尚待发布的节点标为待确认，避免用户把商家报名截止误读成个人福利领取截止。",
+      "urls": [
+        "https://qzbofcom.quanzhou.gov.cn/zwgk/tzgg/202612/t20261216_3352580.htm"
+      ],
+      "metadata": ""
+    }
+  ]
+}
